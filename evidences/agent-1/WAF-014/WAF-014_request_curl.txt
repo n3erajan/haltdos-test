@@ -1,0 +1,7 @@
+=== WAF-014 (MITIGATION) ===
+--- PHP markers in query ---
+--- JNDI in query ---
+--- JNDI in User-Agent ---
+--- JNDI in X-Api-Version ---
+--- OGNL in Content-Type ---
+--- JNDI in JSON body ---

@@ -1,0 +1,6 @@
+=== WAF-013 (MITIGATION) ===
+[semicolon] q=127.0.0.1%3Bid -> HTTP 200
+[pipe] q=127.0.0.1%7Ccat%20%2Fetc%2Fhostname -> HTTP 403
+[subshell] q=%24(whoami) -> HTTP 403
+[ampersand] q=127.0.0.1%26%26whoami -> HTTP 403
+[redir] q=127.0.0.1%3E%2Ftmp%2Fpwned -> HTTP 200

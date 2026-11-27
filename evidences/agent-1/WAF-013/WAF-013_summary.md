@@ -1,0 +1,15 @@
+# WAF-013 — OS Command Injection
+- Date/time: 2026-11-27 13:14 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (`/login.php?q=...`, echo-only — DVWA never executes):
+  - `q=127.0.0.1;id` → **200, passed**
+  - `q=127.0.0.1|cat /etc/hostname` → **403 block**
+  - `q=$(whoami)` → **403 block**
+  - `q=127.0.0.1&&whoami` → **403 block**
+  - `q=127.0.0.1>/tmp/pwned` → **200, passed** (shell redirection)
+- WAF response: 403 block page for pipe/subshell/ampersand; 200 pass for semicolon & redirection
+- Incident: DROP events at 13:14:02 (e.g. `984f014aa66d6928d6822b4b72d2e300`): Attack Type **RCE DROPS**, Rule 005002013, Match Zone ARGS, Request Status 403, source 10.254.252.30
+- Origin reached? yes for `;id` and `>...` variants; no for the blocked three
+- Expected vs actual: Expected: all variants mitigated under command-injection rules. Actual: 3/5 blocked; `;id` and redirection `>` pass
+- Status: PP
+- Notes: Coverage gap — command chaining via `;` and output redirection `>` are not detected at paranoia LOW (consistent with WAF-009 finding). Candidate finding.

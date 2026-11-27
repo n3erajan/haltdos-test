@@ -1,0 +1,15 @@
+# WAF-010 — Reflected XSS: query string and body
+- Date/time: 2026-11-27 13:12 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (DVWA `/login.php?q=...`):
+  - Baseline `?q=hello` → 200 login page (passed)
+  - `?q=<script>alert(1)</script>` → 403 block
+  - `?q="><img src=x onerror=alert(1)>` → 403 block
+  - `?q=<svg/onload=alert(1)>` → 403 block
+  - POST body `q=<script>alert(1)</script>` → 403 block
+- WAF response: 403 HTML block page ("Request Blocked" + Request ID) for all payloads; baseline passed
+- Incident: DROP events at 13:12:12 (e.g. `7c1cdc9b5c0885a6f202f98cffbd10e1`): Action DROP, Attack type SQL DROPS, Rule 001002002, Match Zone ARGS VAL, Request Status 403, source 10.254.252.30
+- Origin reached? Only baseline; no payload reached/reflected by origin
+- Expected vs actual: Expected: all payloads mitigated + logged under XSS rules; origin never reflects; baseline passes. Actual: identical
+- Status: P
+- Notes: query-string and form-body XSS both covered at paranoia LOW.

@@ -1,0 +1,7 @@
+=== WAF-010 (MITIGATION) ===
+[baseline] HTTP 200
+[script] HTTP 403
+[attr] HTTP 403
+[svg] HTTP 403
+--- POST body variant ---
+[POST body] HTTP 403
