@@ -1,0 +1,1 @@
+TLS appconnect https x20: avg=0.0222s min=0.0136 max=0.0488
