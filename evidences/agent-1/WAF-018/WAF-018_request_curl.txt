@@ -1,0 +1,5 @@
+=== WAF-018 limits ===
+[deep10] HTTP 200
+[deep150] HTTP 403
+[children200] HTTP 403
+[attrs150] HTTP 403

@@ -1,0 +1,5 @@
+=== WAF-019 (MITIGATION) ===
+[baseline] HTTP 200
+[nosql] HTTP 200
+[keyinj] HTTP 200
+[js_sqli] HTTP 403

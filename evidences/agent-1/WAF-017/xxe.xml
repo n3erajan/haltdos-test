@@ -1,0 +1,1 @@
+<!DOCTYPE d [<!ENTITY x SYSTEM "http://lab-host.example/x">]><d>&x;</d>

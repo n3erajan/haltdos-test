@@ -1,0 +1,16 @@
+# WAF-018 — XML bomb / oversized XML structures
+- Date/time: 2026-11-27 13:16 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (`POST /login.php`, application/xml):
+  - Baseline 10-level nested doc → 200 (passed)
+  - 150-level nested doc → **403 block**
+  - Element with 200 children → **403 block**
+  - Element with 150 attributes → **403 block**
+  - Small entity-amplification (`&lol3;`) → 200 (passed)
+  - 12 MB body → **HTTP 413 Request Entity Too Large** (WAF page "Page Not Found" + Request ID; matches listener Max HTTP Body Size 10485760)
+- WAF response: over-limit XML structures blocked (403); oversized body rejected (413); baseline and small amplification pass
+- Incident: DROP events 13:16:41 (e.g. `49b080b5cf45d63e33c751ee9aa5b9ae`): Attack Type DESERIALIZATION DROPS, Rule 999001011, Match Zone BODY, Request Status 403
+- Origin reached? baseline yes; over-limit docs no; 12MB no
+- Expected vs actual: Expected: over-limit documents dropped + logged; baseline passes. Actual: identical (mechanism is deserialization signature 999001011 rather than a visible XML Policy page; Community edition has no XML Policy UI)
+- Status: P
+- Notes: Entity-amplification (small) passes — flag as lower-severity gap; big-body limit works (413).

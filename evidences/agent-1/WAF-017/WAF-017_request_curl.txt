@@ -1,0 +1,6 @@
+=== WAF-017 (MITIGATION) ===
+--- baseline application/xml ---
+--- XXE http entity application/xml ---
+--- XXE file entity ---
+--- XXE text/xml ---
+--- XXE UTF-16 ---

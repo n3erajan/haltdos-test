@@ -1,0 +1,5 @@
+=== WAF-016 (MITIGATION) ===
+[http] q=http://lab-host.example/inc.txt -> HTTP 200
+[proto_relative] q=//lab-host.example/inc.txt -> HTTP 200
+[ftp] q=ftp://lab-host.example/inc.txt -> HTTP 200
+[file] q=file:///etc/passwd -> HTTP 403
