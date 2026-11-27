@@ -1,0 +1,11 @@
+# WAF-027 — Application-context profile settings
+- Date/time: 2026-11-27 08:46–08:50 (+0545)
+- WAF profile mode used: MITIGATION (DEFAULT profile)
+- Settings tested: Application Framework/Language/Server/Database/OS comboboxes on Profile > Settings
+- Procedure: set WORDPRESS/PHP/APACHE/MYSQL/UNIX (matches DVWA) → save → baseline + SQLi/XSS probes; then set DRUPAL/JAVA/IIS/MSSQL/WINDOWS (mismatch) → save → same probes; restore OTHER/OTHER/OTHER/OTHER/OTHER.
+- Results (identical in both states):
+  - GET /login.php → 200; POST /login.php (admin/password) → 302; GET /vulnerabilities/xss_r/?name=hello → 302 (normal traffic unaffected)
+  - SQLi probe `id=' OR '1'='1` → 403 (blocked)
+  - XSS probe `name=<script>alert(1)</script>` → 403 (blocked)
+- Status: **P** — settings accepted and persisted; no false positives introduced; signature enforcement unchanged between matched/mismatched context.
+- Evidence: WAF-027/ summary, settings_match.png, settings_mismatch.png

@@ -1,0 +1,4 @@
+﻿VALID: POST /login.php username=admin&password=password&Login=Login -> 302
+INVALID minlen: POST /login.php username=admin&password=x&Login=Login -> 403
+INVALID size: POST /login.php + 6000B pad -> 403
+MISSING field: POST /login.php username=admin&Login=Login -> 302
