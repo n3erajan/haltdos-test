@@ -1,0 +1,91 @@
+# Agent 1 — Attack & Evasion · Working Tracker
+
+Role: attack/detection testing (SQLi, XSS, command injection, RCE, LFI/RFI,
+XXE, signature groups, CSRF, OWASP, CVE/VP, signature status, script injection,
+upload extension attacks, negative model, all evasion + false positives).
+
+**Only this file and `evidences/agent-1/` may be edited by Agent 1.**
+Status legend: NT / P / F / PP / NA.
+
+Credentials: WAF GUI `https://10.254.252.31:9000/` — user `haltods` (try
+`haltdos` if login fails); password: ask the operator at session start.
+DVWA `http://10.254.252.31/login.php` — `admin` / `password`.
+Set DVWA security to **Low** first. Use `curl -k`. Attack tests require profile
+Operational Mode = **MITIGATION** (restore after mode tests WAF-001/003).
+
+## Batch 1 (immediate — 56 tests)
+
+| ID | Test | Status | Result / Evidence | Remarks |
+|---|---|---|---|---|
+| WAF-001 | Operational Mode: RECORD | [ ] NT | | |
+| WAF-002 | Operational Mode: MITIGATION | [ ] NT | | |
+| WAF-003 | Operational Mode: BYPASS | [ ] NT | | |
+| WAF-004 | SQL Injection: GET parameter (neg + pos) | [ ] NT | | |
+| WAF-005 | SQL Injection: POST form body and JSON body | [ ] NT | | |
+| WAF-006 | SQL Injection: payload in headers and cookies | [ ] NT | | |
+| WAF-007 | SQL Injection: time-based / blind variants | [ ] NT | | |
+| WAF-008 | LibInjection validation on/off | [ ] NT | | |
+| WAF-009 | Paranoia level comparison | [ ] NT | | |
+| WAF-010 | Reflected XSS: query string and body | [ ] NT | | |
+| WAF-011 | Stored XSS: submit then retrieve | [ ] NT | | |
+| WAF-012 | DOM-based XSS visibility | [ ] NT | | |
+| WAF-013 | OS Command Injection | [ ] NT | | |
+| WAF-014 | Remote Code Execution commands and expression markers | [ ] NT | | |
+| WAF-015 | LFI and path traversal | [ ] NT | | |
+| WAF-016 | Remote File Inclusion | [ ] NT | | |
+| WAF-017 | XML External Entity (XXE) | [ ] NT | | |
+| WAF-018 | XML bomb / oversized XML structures | [ ] NT | | |
+| WAF-019 | JSON injection and NoSQL operators | [ ] NT | | |
+| WAF-020 | CSRF protection (cookie-based) | [ ] NT | | |
+| WAF-021 | Server-side signature groups (OS / framework / SSI) | [ ] NT | | |
+| WAF-022 | OWASP Top 10 sweep with a scanner | [ ] NT | | |
+| WAF-023 | CVE signature coverage and virtual patching | [ ] NT | | |
+| WAF-024 | Signature status: disable, stage and restore | [ ] NT | | |
+| WAF-054 | Script injection detection in requests (signature-level) | [ ] NT | | |
+| WAF-055 | Malicious JavaScript in uploads and bodies | [ ] NT | | |
+| WAF-109 | Restricted File Upload list | [ ] NT | | |
+| WAF-110 | Upload extension evasion | [ ] NT | | |
+| WAF-111 | Requests for restricted extensions on the server | [ ] NT | | |
+| WAF-112 | Upload MIME validation | [ ] NT | | |
+| WAF-113 | Upload size limit | [ ] NT | | |
+| WAF-130 | Negative security model: known-bad blocking, unknown allowed | [ ] NT | | |
+| WAF-155 | Evasion: URL encoding (single) | [ ] NT | | |
+| WAF-156 | Evasion: double and triple URL encoding | [ ] NT | | |
+| WAF-157 | Evasion: case variation and keyword splitting | [ ] NT | | |
+| WAF-158 | Evasion: alternative whitespace and separators | [ ] NT | | |
+| WAF-159 | Evasion: Unicode, overlong UTF-8 and %u encoding | [ ] NT | | |
+| WAF-160 | Evasion: HTML entity / JS escape forms (XSS) | [ ] NT | | |
+| WAF-161 | Evasion: null bytes, trailing characters and extension tricks | [ ] NT | | |
+| WAF-162 | Evasion: HTTP parameter pollution | [ ] NT | | |
+| WAF-163 | Evasion: content-type switching | [ ] NT | | |
+| WAF-164 | Evasion: multipart and file-name tricks | [ ] NT | | |
+| WAF-165 | Evasion: chunked encoding, HTTP/1.0 and absolute-URI | [ ] NT | | |
+| WAF-166 | Evasion: path normalization vs URI-based rules | [ ] NT | | |
+| WAF-167 | Evasion: header variations | [ ] NT | | |
+| WAF-168 | Evasion: payload padding / oversized body | [ ] NT | | |
+| WAF-169 | Evasion: JSON-specific encodings | [ ] NT | | |
+| WAF-170 | Evasion: encoded/obfuscated data decoded by the application | [ ] NT | | |
+| WAF-171 | Evasion: direct-to-origin and alternate path bypass (KB 1068) | [ ] NT | | |
+| WAF-172 | False positive: natural text with SQL words and apostrophes | [ ] NT | | |
+| WAF-173 | False positive: rich text / HTML editor content | [ ] NT | | |
+| WAF-174 | False positive: API payloads, tokens and encoded data | [ ] NT | | |
+| WAF-175 | False positive: file uploads of legitimate types and names | [ ] NT | | |
+| WAF-176 | False positive: search strings with symbols | [ ] NT | | |
+| WAF-177 | False positive: HAR/log replay of production-like traffic | [ ] NT | | |
+| WAF-178 | Regression: tuning does not open a bypass | [ ] NT | | |
+
+## Batch 2 (needs SSH/server access — 11 tests, do NOT run yet)
+
+| ID | Test | Status | Notes |
+|---|---|---|---|
+| WAF-136 | Health monitors: all types | [ ] NT | needs to toggle origin /health |
+| WAF-137 | Load balancing algorithms | [ ] NT | needs 2nd origin instance |
+| WAF-138 | Failover and backup servers (KB 1027) | [ ] NT | needs 2nd origin instance |
+| WAF-139 | Soft down (KB 1026) | [ ] NT | needs 2nd origin instance |
+| WAF-140 | Session persistence | [ ] NT | needs 2nd origin instance |
+| WAF-141 | Caching | [ ] NT | needs origin hit counts |
+| WAF-142 | Compression | [ ] NT | needs origin hit counts |
+| WAF-143 | Upstream connection handling | [ ] NT | needs origin control |
+| WAF-144 | High availability and config sync | [ ] NT | needs 2nd WAF node |
+| WAF-193 | Caching and compression benefit | [ ] NT | needs origin telemetry |
+| WAF-196 | Availability: origin failure and recovery | [ ] NT | needs origin stop/start |
