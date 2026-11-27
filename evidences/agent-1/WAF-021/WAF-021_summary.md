@@ -1,0 +1,16 @@
+# WAF-021 — Server-side signature groups (OS / framework / SSI)
+- Date/time: 2026-11-27 13:22 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (`/login.php?q=...`):
+  - `/bin/sh` (Unix) → 403 block
+  - `cmd.exe /c dir` (Windows) → **200, passed**
+  - `<!--#exec cmd="id"-->` (SSI) → **200, passed**
+  - `__VIEWSTATE` (.NET marker) → **200, passed**
+  - `java.lang.Runtime` (Java marker) → 403 block
+  - `php://input` (PHP marker) → 403 block
+- WAF response: 403 for Unix shell binary, Java, PHP markers; Windows cmd, SSI, .NET pass-through
+- Incident: DROP events at 13:22:13 for the three blocked probes (rule 005xxx RCE groups); no incidents for the passing group markers
+- Origin reached? yes for cmd.exe / SSI / __VIEWSTATE
+- Expected vs actual: Expected: documented groups mitigated; unmatched recorded as coverage gaps. Actual: 3/6 groups covered; Windows shell, SSI and .NET marker are gaps
+- Status: PP
+- Notes: Candidate gaps — Windows command string (cmd.exe), SSI directives, .NET `__VIEWSTATE` not detected at paranoia LOW.

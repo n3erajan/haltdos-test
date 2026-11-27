@@ -1,0 +1,18 @@
+=== WAF-020 (MITIGATION + WebPolicy CSRF ON) ===
+--- 1. GET login page (fresh jar) ---
+HTTP/1.1 200 OK
+Date: Fri, 27 Nov 2026 07:34:32 GMT
+Content-Type: text/html;charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+Set-Cookie: PHPSESSID=ihfg44m5hocmicsai1k36cfae2; path=/
+Expires: Tue, 23 Jun 2009 12:00:00 GMT
+Cache-Control: no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=ihfg44m5hocmicsai1k36cfae2; path=/
+Set-Cookie: security=low
+Vary: Accept-Encoding
+
+--- 2. POST with cookie (valid) ---
+--- 3. POST without cookie ---
+--- 4. POST with tampered cookie ---
