@@ -1,1 +1,0 @@
-[      50ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://10.254.252.31/vulnerabilities/sqli/?id=1%27%20OR%20%271%27=%271%27&Submit=Submit:1
