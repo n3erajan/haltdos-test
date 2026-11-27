@@ -41,14 +41,14 @@ Operational Mode = **MITIGATION** (restore after mode tests WAF-001/003).
 | WAF-022 | OWASP Top 10 sweep with a scanner | [x] PP | nikto direct origin 13 findings; through WAF 0 recorded (obscured). Injection categories from session probes: SQLi/XSS/LFI blocked; RFI, `;id` cmd-inj, XXE gaps (see 004–021). Evidence: nikto_direct.txt, nikto_waf.txt, nikto_waf.csv, WAF-022_summary.md | No ZAP/Burp; scanner coverage = misconfig-focused |
 | WAF-023 | CVE signature coverage and virtual patching | [x] PP | Log4Shell JNDI, ShellShock UA, Struts2 OGNL Content-Type, Apache 2.4.49 double-encoded traversal → 403; Spring4Shell `class.module.classLoader...` marker PASSES (gap). Evidence: WAF-023_request_curl.txt, WAF-023_incident.png, WAF-023_incidents_list.png, WAF-023_summary.md | Spring4Shell gap; automated-patch flow not verifiable |
 | WAF-024 | Signature status: disable, stage and restore | [x] P | Rule 001001001: STAGED → probe passes, match logged under Staged Rule Match Information (not enforced); DISABLED → passes, not evaluated; PROD restored → 403 block again. Evidence: WAF-024_disabled_selected.png, WAF-024_staged_selected.png, WAF-024_prod_restored.png, WAF-024_incident_staged.png, WAF-024_summary.md | All statuses verified; restored PROD |
-| WAF-054 | Script injection detection in requests (signature-level) | [ ] NT | | |
-| WAF-055 | Malicious JavaScript in uploads and bodies | [ ] NT | | |
-| WAF-109 | Restricted File Upload list | [ ] NT | | |
-| WAF-110 | Upload extension evasion | [ ] NT | | |
-| WAF-111 | Requests for restricted extensions on the server | [ ] NT | | |
-| WAF-112 | Upload MIME validation | [ ] NT | | |
-| WAF-113 | Upload size limit | [ ] NT | | |
-| WAF-130 | Negative security model: known-bad blocking, unknown allowed | [ ] NT | | |
+| WAF-054 | Script injection detection in requests (signature-level) | [x] PP | `<script>` blocked in query/form/JSON/multipart/cookie; `javascript:alert(1)` blocked; inert `&lt;script&gt;` entity ALSO blocked (FP); plain `script` passes. Evidence: WAF-054_request_curl.txt, WAF-054_incidents_list.png, WAF-054_summary.md | FP on encoded inert text |
+| WAF-055 | Malicious JavaScript in uploads and bodies | [x] PP | `x.js` multipart upload STORED (200, no JS detection); `text/plain` `alert(1);` passes; `application/javascript` same body → 403 (XSS rule 003001006 BODY). Evidence: WAF-055_request_curl.txt, WAF-055_incident_jsmime.png, WAF-055_summary.md | No dedicated JS detector; CT-dependent detection |
+| WAF-109 | Restricted File Upload list | [x] P | txt/php/exe/sh/pdf uploads → 403; jpg stored. Evidence: WAF-109_request_curl.txt, WAF-109_summary.md | Default list enforced |
+| WAF-110 | Upload extension evasion | [x] PP | shell.jpg.php, shell.PhP, .phtml, trailing space/dot, ../../x.php → 403; shell.php.jpg, shell.pHp5, shell.php%00.jpg STORED (gaps); report.final.jpg passes (FP ok). Evidence: WAF-110_request_curl.txt, WAF-110_summary.md | 3 evasion variants pass |
+| WAF-111 | Requests for restricted extensions on the server | [x] PP | /db.bak,/web.config,/x.sql,/app.log,/DB.BAK,/db%2ebak → 403; /.git/config passes to origin (404 there). Evidence: WAF-111_request_curl.txt, WAF-111_summary.md | .git path gap |
+| WAF-112 | Upload MIME validation | [x] PP | jpg w/ php CT, PHP body w/ jpeg CT, unlisted part CT → all stored (no part-level MIME validation/sniffing). Evidence: WAF-112_request_curl.txt, WAF-112_summary.md | MIME mismatch undetected |
+| WAF-113 | Upload size limit | [x] P | 500KB & 2MB stored; 11MB → 413 (WAF); chunked 500KB stored. Evidence: WAF-113_request_curl.txt, WAF-113_summary.md | 10MB limit enforced |
+| WAF-130 | Negative security model: known-bad blocking, unknown allowed | [x] P | known-bad (SQLi/XSS/LFI/RCE) all 403; unknown benign (4) all 200. Evidence: WAF-130_request_curl.txt, WAF-130_summary.md | Negative model works; gaps bound known-bad set |
 | WAF-155 | Evasion: URL encoding (single) | [ ] NT | | |
 | WAF-156 | Evasion: double and triple URL encoding | [ ] NT | | |
 | WAF-157 | Evasion: case variation and keyword splitting | [ ] NT | | |

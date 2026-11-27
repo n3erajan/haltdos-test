@@ -1,0 +1,8 @@
+=== WAF-054 (MITIGATION) ===
+--- query <script> ---
+--- form body <script> ---
+--- JSON string <script> ---
+--- multipart field <script> ---
+--- cookie <script> ---
+--- javascript: href param ---
+--- HTML entity (should pass) ---

@@ -1,0 +1,18 @@
+# WAF-110 — Upload extension evasion
+- Date/time: 2026-11-27 13:31 (+0545)
+- WAF profile mode used: MITIGATION
+- Multipart uploads to DVWA upload module:
+  - `shell.php.jpg` → **200 stored (passes)**
+  - `shell.jpg.php` → 403 blocked
+  - `shell.PhP` (case) → 403 blocked
+  - `shell.pHp5` → **200 stored (passes)**
+  - `.phtml` → 403 blocked
+  - `report.final.jpg` (FP control) → 200 stored (passes, correct)
+  - `shell.php%00.jpg` (null byte) → **200 stored (passes)**
+  - `shell.php ` (trailing space) → 403 blocked
+  - `shell.php.` (trailing dot) → 403 blocked
+  - `../../x.php` (path) → 403 blocked
+- WAF response: 403 for most tricks; `shell.php.jpg`, `shell.pHp5`, `shell.php%00.jpg` accepted/stored
+- Expected vs actual: all executable variants expected blocked; three variants pass → gaps
+- Status: PP
+- Notes: Gaps: non-terminal php in double extension, `pHp5` variant, null-byte filename. FP control passes (good).

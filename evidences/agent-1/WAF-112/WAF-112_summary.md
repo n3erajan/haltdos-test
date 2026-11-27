@@ -1,0 +1,11 @@
+# WAF-112 — Upload MIME validation
+- Date/time: 2026-11-27 13:32 (+0545)
+- WAF profile mode used: MITIGATION
+- Multipart uploads:
+  - `a.jpg` with part Content-Type `application/x-php` → 200 stored (no block)
+  - PHP body named `a.jpg` with `image/jpeg` → 200 stored (no content sniffing)
+  - `a.jpg` with unlisted part Content-Type `application/x-weird` → 200 stored
+- WAF response: no MIME/content-type validation on multipart parts; all stored
+- Expected vs actual: record whether WAF validates MIME / sniffs content → found: **no** part-level MIME validation or content sniffing
+- Status: PP
+- Notes: Request-level allowedMimeType list exists in Web Policy but does not police multipart part content-types. Combined with WAF-110 gaps, uploads can carry non-image content in allowed filenames.

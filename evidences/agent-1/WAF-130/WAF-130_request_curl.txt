@@ -1,0 +1,10 @@
+=== WAF-130 (MITIGATION) ===
+[bad/sqli] HTTP 403
+[bad/xss] HTTP 403
+[bad/lfi] HTTP 403
+[bad/rce] HTTP 403
+[unknown/1] HTTP 200
+[unknown/2] HTTP 000
+[unknown/3] HTTP 200
+[unknown/4] HTTP 200
+[unknown/2 retry] HTTP 200

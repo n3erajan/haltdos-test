@@ -1,0 +1,15 @@
+# WAF-111 — Requests for restricted extensions on the server
+- Date/time: 2026-11-27 13:32 (+0545)
+- WAF profile mode used: MITIGATION
+- GET requests to dummy paths:
+  - `/db.bak` → 403 (WAF block)
+  - `/web.config` → 403
+  - `/x.sql` → 403
+  - `/app.log` → 403
+  - `/DB.BAK` (mixed case) → 403
+  - `/db%2ebak` (encoded dot) → 403
+  - `/.git/config` → 404 (260 B, NOT WAF block — request reached origin; origin has no such file)
+- WAF response: restricted extensions blocked regardless of case/encoding; `.git/config` path passes through
+- Expected vs actual: all expected blocked before origin; 6/7 blocked, `/.git/config` gap
+- Status: PP
+- Notes: `.git` path traversal not covered by restricted-extension list (see also WAF-171).

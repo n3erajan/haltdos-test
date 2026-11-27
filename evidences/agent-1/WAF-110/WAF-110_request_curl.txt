@@ -1,0 +1,7 @@
+=== WAF-110 (MITIGATION) ===
+[phpjpg] shell.php.jpg -> HTTP 200
+[jpgphp] shell.jpg.php -> HTTP 403
+[case] shell.PhP -> HTTP 403
+[php5] shell.pHp5 -> HTTP 200
+[phtml] .phtml -> HTTP 403
+[fp] report.final.jpg -> HTTP 200
