@@ -17,9 +17,9 @@ Operational Mode = **MITIGATION** (restore after mode tests WAF-001/003).
 
 | ID | Test | Status | Result / Evidence | Remarks |
 |---|---|---|---|---|
-| WAF-001 | Operational Mode: RECORD | [ ] NT | | |
-| WAF-002 | Operational Mode: MITIGATION | [ ] NT | | |
-| WAF-003 | Operational Mode: BYPASS | [ ] NT | | |
+| WAF-001 | Operational Mode: RECORD | [x] P | SQLi probe got 200 + DVWA SQL error (origin reached); RECORD incident 074dd4f999af785dde742f321dd280f6 (rule 001001001, SQL DROPS, Action RECORD); no DROP. Evidence: WAF-001_request_curl.txt, WAF-001_incident.png, WAF-001_incidents_list.png, WAF-001_summary.md | Baseline profile state was RECORD; logged ≠ blocked confirmed |
+| WAF-002 | Operational Mode: MITIGATION | [x] P | Switched mode via profile Settings; same SQLi probes → 403 block page ("Error Code: 403 / Reference Id"); DROP incidents (e.g. 91cae306b6735ee4ecd6735ecbedc3c5: rule 001001001, SQL DROPS, MEDIUM); origin NOT reached. Evidence: WAF-002_request_curl.txt, WAF-002_response_blockpage.png, WAF-002_incident.png, WAF-002_incidents_list.png, WAF-002_settings_migration_selected.png, WAF-002_summary.md | Config deploy lag ~30–45s after Save (first probes still passed) |
+| WAF-003 | Operational Mode: BYPASS | [x] P | Switched mode to BYPASSED; SQLi got 200+SQL error, XSS got 200+reflection (both reached origin); no mitigation incidents after deploy. Evidence: WAF-003_request_curl.txt, WAF-003_response_xss_passthrough.png, WAF-003_incidents_list.png, WAF-003_settings_bypass_selected.png, WAF-003_summary.md | Restored MITIGATION after test |
 | WAF-004 | SQL Injection: GET parameter (neg + pos) | [ ] NT | | |
 | WAF-005 | SQL Injection: POST form body and JSON body | [ ] NT | | |
 | WAF-006 | SQL Injection: payload in headers and cookies | [ ] NT | | |

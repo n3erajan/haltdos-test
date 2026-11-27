@@ -1,0 +1,39 @@
+=== WAF-002 (MITIGATION) — baseline GET /login.php ===
+HTTP/1.1 200 OK
+Date: Fri, 27 Nov 2026 07:13:20 GMT
+Content-Type: text/html;charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+Set-Cookie: PHPSESSID=d3fgpdr8569s409god6qth3217; path=/
+Expires: Tue, 23 Jun 2009 12:00:00 GMT
+Cache-Control: no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=d3fgpdr8569s409god6qth3217; path=/
+Set-Cookie: security=low
+Vary: Accept-Encoding
+
+=== SQLi probe (unauth, query param) ===
+HTTP/1.1 200 OK
+Date: Fri, 27 Nov 2026 07:13:20 GMT
+Content-Type: text/html;charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+Set-Cookie: PHPSESSID=nq7a2blmjcec0dh02ar1dn0jv7; path=/
+Expires: Tue, 23 Jun 2009 12:00:00 GMT
+Cache-Control: no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=nq7a2blmjcec0dh02ar1dn0jv7; path=/
+Set-Cookie: security=low
+Vary: Accept-Encoding
+
+=== SQLi probe (auth modules module) ===
+HTTP/1.1 200 OK
+Date: Fri, 27 Nov 2026 07:13:20 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Vary: Accept-Encoding
+

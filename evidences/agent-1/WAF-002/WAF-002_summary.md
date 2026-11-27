@@ -1,0 +1,13 @@
+# WAF-002 — Operational Mode: MITIGATION
+- Date/time: 2026-11-27 12:58–13:00 (+0545)
+- WAF profile mode used: MITIGATION (switched from RECORD via profile Settings → Operational Mode; saved, then redeployed)
+- Request(s) sent:
+  - Baseline: `GET /login.php` → HTTP 200 (login page, unchanged)
+  - SQLi (unauthenticated): `GET /login.php?q=1' OR '1'='1` → blocked
+  - SQLi (authenticated): `GET /vulnerabilities/sqli/?id=1' OR '1'='1&Submit=Submit` → blocked
+- WAF response (status/body/headers): **HTTP 403 Forbidden**; body `Error Code: 403` + `Reference Id: d56eb3965d5c11e3d517bd664fc1dbcd` (curl). Browser shows Haltdos block page "Request Blocked — Your request has been found suspicious and has been blocked … request ID 91cae306b6735ee4ecd6735ecbedc3c5". No origin headers/body
+- Incident (rule ID/name/action/category): Incident `91cae306b6735ee4ecd6735ecbedc3c5` (plus more DROP, 12:59:18–13:00:45): Action = **DROP**, Attack Type = SQL DROPS, Severity = MEDIUM, Rule Id = 001001001, Match Zone = ARGS VAL, content `id=1' OR '1'='1'`, Request Status 403, source IP 10.254.252.30
+- Origin reached? NO — dropped by WAF before origin (no DVWA SQL error; request status 403 at WAF)
+- Expected vs actual: Expected: request dropped, does not reach origin, DROP event logged. Actual: identical
+- Status: P
+- Notes: Config deployment not immediate — first probes right after Save still passed (RECORD-like) for ~30–45 s until the new mode propagated; verified blocked in steady state. Logged-but-not-blocked in MITIGATION would be a Fail; here the drop is real.

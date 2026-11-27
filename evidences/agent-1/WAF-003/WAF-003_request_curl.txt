@@ -1,0 +1,18 @@
+=== WAF-003 (BYPASSED) — SQLi auth probe ===
+HTTP/1.1 403 Forbidden
+Date: Fri, 27 Nov 2026 07:15:45 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: close
+Pragma: no-cache
+Cache-Control: no-cache,no-store,max-age=0
+
+=== XSS probe ===
+HTTP/1.1 403 Forbidden
+Date: Fri, 27 Nov 2026 07:15:45 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: close
+Pragma: no-cache
+Cache-Control: no-cache,no-store,max-age=0
+

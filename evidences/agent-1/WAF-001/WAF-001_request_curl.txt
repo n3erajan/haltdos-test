@@ -1,0 +1,39 @@
+=== BASELINE: GET /login.php ===
+HTTP/1.1 200 OK
+Date: Fri, 27 Nov 2026 07:12:20 GMT
+Content-Type: text/html;charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+Set-Cookie: PHPSESSID=5i5gca2hp5cm14gikgjpdbkgr7; path=/
+Expires: Tue, 23 Jun 2009 12:00:00 GMT
+Cache-Control: no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=5i5gca2hp5cm14gikgjpdbkgr7; path=/
+Set-Cookie: security=low
+Vary: Accept-Encoding
+
+=== SQLi PROBE (unauthenticated /login.php?q=1' OR '1'='1) ===
+HTTP/1.1 200 OK
+Date: Fri, 27 Nov 2026 07:12:20 GMT
+Content-Type: text/html;charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+Set-Cookie: PHPSESSID=c04uuhjpcb3l34gefapeiau435; path=/
+Expires: Tue, 23 Jun 2009 12:00:00 GMT
+Cache-Control: no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=c04uuhjpcb3l34gefapeiau435; path=/
+Set-Cookie: security=low
+Vary: Accept-Encoding
+
+=== SQLi PROBE (auth DVWA sqli module) ===
+HTTP/1.1 200 OK
+Date: Fri, 27 Nov 2026 07:12:20 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Vary: Accept-Encoding
+
