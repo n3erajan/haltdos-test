@@ -66,13 +66,13 @@ Operational Mode = **MITIGATION** (restore after mode tests WAF-001/003).
 | WAF-169 | Evasion: JSON-specific encodings | [x] P | unicode escapes `\u0031\u0027 \u004f\u0052` and escaped quotes `1\" OR \"1\"=\"1` blocked. Evidence: WAF-169_summary.md, evasion-results/ | |
 | WAF-170 | Evasion: encoded/obfuscated data decoded by the application | [x] PP | base64 payload PASSES (200); hex `\x3cscript...` and `eval(atob(...))` blocked. Evidence: WAF-170_summary.md, evasion-results/ | raw base64 gap |
 | WAF-171 | Evasion: direct-to-origin and alternate path bypass (KB 1068) | [x] F | Direct origin `http://10.254.252.31:8080` serves DVWA WITHOUT WAF — SQLi passes & executes (environmental bypass). Host-header and :80 path variants blocked. Evidence: WAF-171_summary.md, evasion-results/ | origin exposed on 8080 |
-| WAF-172 | False positive: natural text with SQL words and apostrophes | [ ] NT | | |
-| WAF-173 | False positive: rich text / HTML editor content | [ ] NT | | |
-| WAF-174 | False positive: API payloads, tokens and encoded data | [ ] NT | | |
-| WAF-175 | False positive: file uploads of legitimate types and names | [ ] NT | | |
-| WAF-176 | False positive: search strings with symbols | [ ] NT | | |
-| WAF-177 | False positive: HAR/log replay of production-like traffic | [ ] NT | | |
-| WAF-178 | Regression: tuning does not open a bypass | [ ] NT | | |
+| WAF-172 | False positive: natural text with SQL words and apostrophes | [x] P | O'Brien, D'Angelo, select/union sentence, drop line, insert coin, 1 or 2 items, 2025--2026 all pass. Evidence: WAF-172_summary.md, fp.txt | |
+| WAF-173 | False positive: rich text / HTML editor content | [x] F | `<p><b>Hello</b> <a href=...>link</a></p>`, data-URI img, `for (i=0;i<n;i++)` all blocked 403. Evidence: WAF-173_summary.md, fp.txt | heavy HTML-editor FP; tune whitelist |
+| WAF-174 | False positive: API payloads, tokens and encoded data | [x] P | JWT bearer, JSON escaped quotes/URLs, 200KB b64 PNG, 1.5KB/3KB cookies all pass. Evidence: WAF-174_summary.md, fp2.txt | |
+| WAF-175 | False positive: file uploads of legitimate types and names | [x] P | png/jpg/xlsx/zip + spaces/Unicode names store; docx/pdf blocked (default list, intentional). Evidence: WAF-175_summary.md, fp3.txt | tune if business-required |
+| WAF-176 | False positive: search strings with symbols | [x] PP | C++, AT&T, 50% off, a|b, x=y, <3, #hashtag, file.name.ext, next=URL pass; `../help` blocked (FP for help topics). Evidence: WAF-176_summary.md, fp.txt | traversal pattern hits ../help |
+| WAF-177 | False positive: HAR/log replay of production-like traffic | [x] P | 15-request legitimate replay → 0 blocked. Evidence: WAF-177_summary.md | reduced scale vs 1h HAR |
+| WAF-178 | Regression: tuning does not open a bypass | [x] NA | Whitelist tuning is A2 scope (WAF-032/033) — none created. Post-test regression: SQLi/XSS/LFI still all 403. Evidence: WAF-178_summary.md | re-verify after A2 whitelist |
 
 ## Batch 2 (needs SSH/server access — 11 tests, do NOT run yet)
 
