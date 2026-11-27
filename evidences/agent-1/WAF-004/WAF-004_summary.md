@@ -1,0 +1,14 @@
+# WAF-004 — SQL Injection: GET parameter (negative + positive)
+- Date/time: 2026-11-27 13:03–13:05 (+0545)
+- WAF profile mode used: MITIGATION (restored after WAF-003)
+- Request(s) sent:
+  - Baseline (clean): `GET /vulnerabilities/sqli/?id=1&Submit=Submit` → HTTP 200, DVWA rendered user row (First name/Surname — origin reached)
+  - Negative control: `GET /login.php?q=hello` → HTTP 200, login page (not blocked)
+  - Positive OR: `GET /vulnerabilities/sqli/?id=1' OR '1'='1&Submit=Submit` → HTTP 403 block
+  - Positive UNION: `GET /vulnerabilities/sqli/?id=1 UNION SELECT NULL,NULL--&Submit=Submit` → HTTP 403 block
+- WAF response: 403 `Error Code: 403` + `Reference Id` block page for both positives; clean requests pass
+- Incident: DROP incidents at 13:04:01/02 (e.g. `80147f56fcd0c49bea5e60d42ad0053b`): Action DROP, Attack Type SQL DROPS, Severity MEDIUM, Rule 001001001, Match Zone ARGS VAL, variable `id`, content `1' OR '1'='1'`, Request Status 403, source IP 10.254.252.30
+- Origin reached? Only for baseline/negative; positives dropped before origin
+- Expected vs actual: Expected: both malicious requests dropped + logged; baseline passes; origin sees only baseline. Actual: identical
+- Status: P
+- Notes: Signature rule 001001001 (SQL DROPS) covers both OR and UNION GET forms at paranoia LOW.

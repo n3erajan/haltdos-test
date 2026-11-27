@@ -1,0 +1,14 @@
+# WAF-006 — SQL Injection: payload in headers and cookies
+- Date/time: 2026-11-27 13:04–13:06 (+0545)
+- WAF profile mode used: MITIGATION
+- Request(s) sent (all to `http://10.254.252.31/login.php`):
+  - Cookie: `Cookie: sid=1' OR '1'='1` → **403 block**
+  - User-Agent: `x' OR 1=1--` → **403 block**
+  - Referer: `Referer: http://a/?q=' OR 1=1--` → **200, passed** (not inspected)
+  - X-Forwarded-For: `X-Forwarded-For: 1.1.1.1' OR '1'='1` → **403 block**
+- WAF response: 403 HTML block page ("Request Blocked" + Request ID) for inspected locations; Referer probe forwarded
+- Incident: DROP events 13:04:47–13:05:09 (e.g. `5a97060d8ca281d29dd825d8c2472dc0`): Action DROP, Attack Type SQL DROPS, Rule 001001001, Match Zone **HEADER VAL**, variable `x-forwarded-for`, content `1.1.1.1' OR '1'='1`, Request Status 403, source 10.254.252.30
+- Origin reached? No for Cookie/UA/XFF; yes for Referer probe
+- Expected vs actual: Expected: injections in inspected locations mitigated; any passing location recorded as coverage gap (docs don't list inspected locations → NOT VERIFIED). Actual: Cookie/UA/XFF mitigated; Referer not inspected (gap)
+- Status: PP
+- Notes: Inspected zones observed: COOKIE/HEADER_VAL (UA, XFF). Referer passes through — documented coverage gap (medium risk if backend trusts Referer).

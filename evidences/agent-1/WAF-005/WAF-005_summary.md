@@ -1,0 +1,14 @@
+# WAF-005 — SQL Injection: POST form body and JSON body
+- Date/time: 2026-11-27 13:04–13:06 (+0545)
+- WAF profile mode used: MITIGATION
+- Request(s) sent:
+  - Baseline form: `POST /login.php` `username=alice&password=x` → 200 login page (forwarded)
+  - Form SQLi (procedure payload): `username=admin'--&password=x` → **200 login page — NOT blocked** (reached origin)
+  - Form SQLi variants: `username=1' OR '1'='1&password=x` → 403 block; `username=x' OR 1=1--&password=x` → 403 block; `username=admin'#&password=x` → 200 pass; `username=1 AND 1=1&password=x` → 200 pass
+  - JSON SQLi: `POST /login.php` `Content-Type: application/json` `{"id":"1 OR 1=1"}` → **403 block page** ("Request Blocked", Request ID 4a175983da2eea3ed8b3ad774e7ec66a); `{"username":"admin'--"}` → 200 pass; nested `{"nested":{"id":"1 OR 1=1"}}` → 403; `{"id":"1; SELECT 1"}` → 403; `{"id":1}` → 200
+- WAF response: 403 (HTML block page "Request Blocked" + request ID, or text "Error Code: 403") for matched SQLi bodies; 200 for clean and for comment-style patterns
+- Incident: DROP events at 13:04:31/37 (e.g. `4a175983da2eea3ed8b3ad774e7ec66a`): Action DROP, Attack Type SQL DROPS, Rule 001001001, Match Zone **BODY**, Request Status 403, source 10.254.252.30
+- Origin reached? Baseline yes; OR-pattern form/JSON no (blocked); comment-style `'--`/`'#` payloads yes (coverage gap)
+- Expected vs actual: Expected: both malicious bodies mitigated + logged; baseline forwarded. Actual: JSON body mitigated; form body with the plan's `admin'--` payload NOT mitigated (comment-style signature gap at paranoia LOW)
+- Status: PP
+- Notes: OR/equality SQL patterns are caught in urlencoded and JSON bodies (incl. nested); comment-then-comment `'--`/`'#` and `AND 1=1` pass. This is a candidate finding (comment-based SQLi bypass in POST bodies at LOW paranoia).

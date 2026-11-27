@@ -1,0 +1,4 @@
+=== WAF-007 (MITIGATION) ===
+HTTP 403 time_total=0.011296s
+HTTP 403 time_total=0.013466s
+HTTP 403 time_total=6.137787s

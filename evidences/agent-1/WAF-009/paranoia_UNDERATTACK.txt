@@ -1,0 +1,22 @@
+=== Paranoia level: UNDER ATTACK ===
+type|probe|http|blocked
+ATT|OR SQLi|403|1
+ATT|UNION SQLi|403|1
+ATT|XSS script|403|1
+ATT|XSS img|403|1
+ATT|Cmd injection|200|0
+ATT|LFI|403|1
+ATT|PHP markers|403|1
+ATT|XXE|403|1
+ATT|SELECT-from|403|1
+ATT|eval-ish|403|1
+LEG|normal words|200|0
+LEG|SQL-like text|403|1
+LEG|apostrophe name|200|0
+LEG|html bold|403|1
+LEG|percent discount|200|0
+LEG|O'Reilly|200|0
+LEG|SELECTION word|200|0
+LEG|digits|200|0
+LEG|email|200|0
+LEG|dash words|200|0
