@@ -1,0 +1,408 @@
+- generic [ref=f60e3]:
+  - navigation [ref=f60e4]:
+    - generic [ref=f60e5]:
+      - link "" [ref=f60e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f60e10]:
+        - listitem [ref=f60e11]:
+          - link [ref=f60e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f60e16]:
+    - complementary [ref=f60e17]:
+      - generic [ref=f60e18]:
+        - generic [ref=f60e19]:
+          - link [ref=f60e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f60e22]
+          - link "" [ref=f60e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f60e25]:
+          - listitem [ref=f60e26]:
+            - link "Back" [ref=f60e27] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=profiles
+              - img [aria-hidden] [ref=f60e28]: 
+              - text: Back
+          - listitem [ref=f60e30]:
+            - link "Settings" [ref=f60e31] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=app_info
+              - img [aria-hidden] [ref=f60e32]: 
+              - text: Settings
+          - listitem [ref=f60e34]:
+            - link "Geo Filtering" [ref=f60e35] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=geo_ip
+              - img [aria-hidden] [ref=f60e36]: 
+              - text: Geo Filtering
+          - listitem [ref=f60e38]:
+            - link "Antivirus" [ref=f60e39] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=antivirus
+              - img [aria-hidden] [ref=f60e40]: 
+              - text: Antivirus
+          - listitem [ref=f60e42]:
+            - link "Bot Protection" [ref=f60e43] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=bot_protection
+              - img [aria-hidden] [ref=f60e44]: 
+              - text: Bot Protection
+          - listitem [ref=f60e46]:
+            - link "Policy" [ref=f60e47] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f60e48]: 
+              - text: Policy
+          - listitem [ref=f60e50]:
+            - link "Rules" [ref=f60e51] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f60e52]: 
+              - text: Rules
+          - listitem [ref=f60e54]:
+            - link "Signatures" [ref=f60e55] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=signatures
+              - img [aria-hidden] [ref=f60e56]: 
+              - text: Signatures
+    - generic [ref=f60e58]:
+      - paragraph [ref=f60e59]:
+        - generic [ref=f60e60]:
+          - text: Stacks /
+          - link "VAEN4OOVDW" [ref=f60e61] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW
+          - text: / Apps / WAF /
+          - link "Listener" [ref=f60e62] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc
+          - text: /
+          - link "dwvanirajan" [ref=f60e63] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=operational
+          - text: /
+          - link "Security Profiles" [ref=f60e64] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=profiles
+          - text: /
+          - link "DEFAULT" [ref=f60e65] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=app_info
+      - generic [ref=f60e66]:
+        - heading "Web Policy" [level=4] [ref=f60e68]
+        - button "Save Changes" [ref=f60e70] [cursor=pointer]
+      - generic [ref=f60e71]:
+        - generic [ref=f60e72]:
+          - generic [ref=f60e73]:
+            - generic [ref=f60e74]:
+              - generic [ref=f60e75]: Maximum Allowed Header Fields
+              - paragraph [ref=f60e76]: Specify the maximum allowed HTTP header fields in HTTP request header
+              - paragraph [ref=f60e1700]: "Observed Value : 0"
+            - textbox [ref=f60e79]: "30"
+          - generic [ref=f60e80]:
+            - generic [ref=f60e81]:
+              - generic [ref=f60e82]: Maximum Header Field Name Length
+              - paragraph [ref=f60e83]: Specify the maximum allowed length of HTTP header field name
+              - paragraph [ref=f60e1701]: "Observed Value : 0"
+            - textbox [ref=f60e86]: "50"
+          - generic [ref=f60e87]:
+            - generic [ref=f60e88]:
+              - generic [ref=f60e89]: Maximum Header Field Value Length
+              - paragraph [ref=f60e90]: Specify the maximum allowed length of HTTP header field value
+              - paragraph [ref=f60e1702]: "Observed Value : 0"
+            - textbox [ref=f60e93]: "2048"
+          - generic [ref=f60e94]:
+            - generic [ref=f60e95]:
+              - generic [ref=f60e96]: Allowed Http Methods
+              - paragraph [ref=f60e97]: Specify the list of allowed HTTP methods
+              - paragraph [ref=f60e1703]: "Observed Value :"
+            - generic [ref=f60e98]:
+              - listbox [aria-hidden] [ref=f60e99]:
+                - option [selected] [ref=f60e1704]: GET
+                - option [selected] [ref=f60e1705]: POST
+                - option [selected] [ref=f60e1706]: PUT
+                - option [selected] [ref=f60e1707]: DELETE
+                - option [selected] [ref=f60e1708]: HEAD
+                - option [selected] [ref=f60e1709]: OPTIONS
+              - combobox [ref=f60e1712] [cursor=pointer]:
+                - list [ref=f60e1713]:
+                  - listitem "GET" [ref=f60e1714]: × GET
+                  - listitem "POST" [ref=f60e1715]: × POST
+                  - listitem "PUT" [ref=f60e1716]: × PUT
+                  - listitem "DELETE" [ref=f60e1717]: × DELETE
+                  - listitem "HEAD" [ref=f60e1718]: × HEAD
+                  - listitem "OPTIONS" [ref=f60e1719]: × OPTIONS
+                  - listitem [ref=f60e1720]:
+                    - searchbox [ref=f60e1721]
+          - generic [ref=f60e109]:
+            - generic [ref=f60e110]:
+              - generic [ref=f60e111]: Allowed Mime Types
+              - paragraph [ref=f60e112]: Specify the list of allowed HTTP mime type
+              - paragraph [ref=f60e1722]: "Observed Value :"
+            - generic [ref=f60e113]:
+              - listbox [aria-hidden] [ref=f60e114]:
+                - option [selected] [ref=f60e1723]: application/x-www-form-urlencoded
+                - option [selected] [ref=f60e1724]: multipart/form-data
+                - option [selected] [ref=f60e1725]: text/xml
+                - option [selected] [ref=f60e1726]: application/xml
+                - option [selected] [ref=f60e1727]: application/soap+xml
+                - option [selected] [ref=f60e1728]: application/x-amf
+                - option [selected] [ref=f60e1729]: application/json
+                - option [selected] [ref=f60e1730]: application/octet-stream
+                - option [selected] [ref=f60e1731]: text/plain
+                - option [selected] [ref=f60e1732]: text/html
+              - combobox [ref=f60e1735] [cursor=pointer]:
+                - list [ref=f60e1736]:
+                  - listitem "application/x-www-form-urlencoded" [ref=f60e1737]: × application/x-www-form-urlencoded
+                  - listitem "multipart/form-data" [ref=f60e1738]: × multipart/form-data
+                  - listitem "text/xml" [ref=f60e1739]: × text/xml
+                  - listitem "application/xml" [ref=f60e1740]: × application/xml
+                  - listitem "application/soap+xml" [ref=f60e1741]: × application/soap+xml
+                  - listitem "application/x-amf" [ref=f60e1742]: × application/x-amf
+                  - listitem "application/json" [ref=f60e1743]: × application/json
+                  - listitem "application/octet-stream" [ref=f60e1744]: × application/octet-stream
+                  - listitem "text/plain" [ref=f60e1745]: × text/plain
+                  - listitem "text/html" [ref=f60e1746]: × text/html
+                  - listitem [ref=f60e1747]:
+                    - searchbox [ref=f60e1748]
+          - generic [ref=f60e1632]:
+            - generic [ref=f60e1633]:
+              - generic [ref=f60e1634]: Web Extensions
+              - paragraph [ref=f60e1635]: Specify the list of extensions for which Human Authentication will be enabled
+            - generic [ref=f60e1636]:
+              - listbox [aria-hidden] [ref=f60e1637]:
+                - option [selected] [ref=f60e1749]: php
+                - option [selected] [ref=f60e1750]: html
+                - option [selected] [ref=f60e1751]: aspx
+                - option [selected] [ref=f60e1752]: jsp
+              - combobox [ref=f60e1755] [cursor=pointer]:
+                - list [ref=f60e1756]:
+                  - listitem "php" [ref=f60e1757]: × php
+                  - listitem "html" [ref=f60e1758]: × html
+                  - listitem "aspx" [ref=f60e1759]: × aspx
+                  - listitem "jsp" [ref=f60e1760]: × jsp
+                  - listitem [ref=f60e1761]:
+                    - searchbox [ref=f60e1762]
+          - generic [ref=f60e1638]:
+            - generic [ref=f60e1639]:
+              - generic [ref=f60e1640]: Restricted Extensions
+              - paragraph [ref=f60e1641]: Specify the list of extensions that should be blocked
+              - paragraph [ref=f60e1763]: "Observed Value :"
+            - generic [ref=f60e1642]:
+              - listbox [aria-hidden] [ref=f60e1643]:
+                - option [selected] [ref=f60e1764]: asa
+                - option [selected] [ref=f60e1765]: asax
+                - option [selected] [ref=f60e1766]: ascx
+                - option [selected] [ref=f60e1767]: axd
+                - option [selected] [ref=f60e1768]: backup
+                - option [selected] [ref=f60e1769]: bak
+                - option [selected] [ref=f60e1770]: bat
+                - option [selected] [ref=f60e1771]: cdx
+                - option [selected] [ref=f60e1772]: cer
+                - option [selected] [ref=f60e1773]: cfg
+                - option [selected] [ref=f60e1774]: cmd
+                - option [selected] [ref=f60e1775]: com
+                - option [selected] [ref=f60e1776]: config
+                - option [selected] [ref=f60e1777]: conf
+                - option [selected] [ref=f60e1778]: cs
+                - option [selected] [ref=f60e1779]: csproj
+                - option [selected] [ref=f60e1780]: csr
+                - option [selected] [ref=f60e1781]: dat
+                - option [selected] [ref=f60e1782]: db
+                - option [selected] [ref=f60e1783]: dbf
+                - option [selected] [ref=f60e1784]: dos
+                - option [selected] [ref=f60e1785]: htr
+                - option [selected] [ref=f60e1786]: htw
+                - option [selected] [ref=f60e1787]: ida
+                - option [selected] [ref=f60e1788]: idc
+                - option [selected] [ref=f60e1789]: idq
+                - option [selected] [ref=f60e1790]: inc
+                - option [selected] [ref=f60e1791]: ini
+                - option [selected] [ref=f60e1792]: key
+                - option [selected] [ref=f60e1793]: licx
+                - option [selected] [ref=f60e1794]: lnk
+                - option [selected] [ref=f60e1795]: log
+                - option [selected] [ref=f60e1796]: mdb
+                - option [selected] [ref=f60e1797]: old
+                - option [selected] [ref=f60e1798]: pass
+                - option [selected] [ref=f60e1799]: pdb
+                - option [selected] [ref=f60e1800]: pol
+                - option [selected] [ref=f60e1801]: printer
+                - option [selected] [ref=f60e1802]: pwd
+                - option [selected] [ref=f60e1803]: resources
+                - option [selected] [ref=f60e1804]: resx
+                - option [selected] [ref=f60e1805]: sql
+                - option [selected] [ref=f60e1806]: sys
+                - option [selected] [ref=f60e1807]: vb
+                - option [selected] [ref=f60e1808]: vbs
+                - option [selected] [ref=f60e1809]: vbproj
+                - option [selected] [ref=f60e1810]: vsdisco
+                - option [selected] [ref=f60e1811]: webinfo
+                - option [selected] [ref=f60e1812]: xsd
+                - option [selected] [ref=f60e1813]: xsx
+                - option [selected] [ref=f60e1814]: exe
+                - option [selected] [ref=f60e1815]: dll
+                - option [selected] [ref=f60e1816]: git
+                - option [selected] [ref=f60e1817]: sh
+              - combobox [ref=f60e1820] [cursor=pointer]:
+                - list [ref=f60e1821]:
+                  - listitem "asa" [ref=f60e1822]: × asa
+                  - listitem "asax" [ref=f60e1823]: × asax
+                  - listitem "ascx" [ref=f60e1824]: × ascx
+                  - listitem "axd" [ref=f60e1825]: × axd
+                  - listitem "backup" [ref=f60e1826]: × backup
+                  - listitem "bak" [ref=f60e1827]: × bak
+                  - listitem "bat" [ref=f60e1828]: × bat
+                  - listitem "cdx" [ref=f60e1829]: × cdx
+                  - listitem "cer" [ref=f60e1830]: × cer
+                  - listitem "cfg" [ref=f60e1831]: × cfg
+                  - listitem "cmd" [ref=f60e1832]: × cmd
+                  - listitem "com" [ref=f60e1833]: × com
+                  - listitem "config" [ref=f60e1834]: × config
+                  - listitem "conf" [ref=f60e1835]: × conf
+                  - listitem "cs" [ref=f60e1836]: × cs
+                  - listitem "csproj" [ref=f60e1837]: × csproj
+                  - listitem "csr" [ref=f60e1838]: × csr
+                  - listitem "dat" [ref=f60e1839]: × dat
+                  - listitem "db" [ref=f60e1840]: × db
+                  - listitem "dbf" [ref=f60e1841]: × dbf
+                  - listitem "dos" [ref=f60e1842]: × dos
+                  - listitem "htr" [ref=f60e1843]: × htr
+                  - listitem "htw" [ref=f60e1844]: × htw
+                  - listitem "ida" [ref=f60e1845]: × ida
+                  - listitem "idc" [ref=f60e1846]: × idc
+                  - listitem "idq" [ref=f60e1847]: × idq
+                  - listitem "inc" [ref=f60e1848]: × inc
+                  - listitem "ini" [ref=f60e1849]: × ini
+                  - listitem "key" [ref=f60e1850]: × key
+                  - listitem "licx" [ref=f60e1851]: × licx
+                  - listitem "lnk" [ref=f60e1852]: × lnk
+                  - listitem "log" [ref=f60e1853]: × log
+                  - listitem "mdb" [ref=f60e1854]: × mdb
+                  - listitem "old" [ref=f60e1855]: × old
+                  - listitem "pass" [ref=f60e1856]: × pass
+                  - listitem "pdb" [ref=f60e1857]: × pdb
+                  - listitem "pol" [ref=f60e1858]: × pol
+                  - listitem "printer" [ref=f60e1859]: × printer
+                  - listitem "pwd" [ref=f60e1860]: × pwd
+                  - listitem "resources" [ref=f60e1861]: × resources
+                  - listitem "resx" [ref=f60e1862]: × resx
+                  - listitem "sql" [ref=f60e1863]: × sql
+                  - listitem "sys" [ref=f60e1864]: × sys
+                  - listitem "vb" [ref=f60e1865]: × vb
+                  - listitem "vbs" [ref=f60e1866]: × vbs
+                  - listitem "vbproj" [ref=f60e1867]: × vbproj
+                  - listitem "vsdisco" [ref=f60e1868]: × vsdisco
+                  - listitem "webinfo" [ref=f60e1869]: × webinfo
+                  - listitem "xsd" [ref=f60e1870]: × xsd
+                  - listitem "xsx" [ref=f60e1871]: × xsx
+                  - listitem "exe" [ref=f60e1872]: × exe
+                  - listitem "dll" [ref=f60e1873]: × dll
+                  - listitem "git" [ref=f60e1874]: × git
+                  - listitem "sh" [ref=f60e1875]: × sh
+                  - listitem [ref=f60e1876]:
+                    - searchbox [ref=f60e1877]
+          - generic [ref=f60e1644]:
+            - generic [ref=f60e1645]:
+              - generic [ref=f60e1646]: Restricted File Upload
+              - paragraph [ref=f60e1647]: Specify the list of files that should be blocked
+              - paragraph [ref=f60e1878]: "Observed Value :"
+            - generic [ref=f60e1648]:
+              - listbox [aria-hidden] [ref=f60e1649]:
+                - option [selected] [ref=f60e1879]: exe
+                - option [selected] [ref=f60e1880]: sh
+                - option [selected] [ref=f60e1881]: py
+                - option [selected] [ref=f60e1882]: bak
+                - option [selected] [ref=f60e1883]: wsf
+                - option [selected] [ref=f60e1884]: bin
+                - option [selected] [ref=f60e1885]: jar
+                - option [selected] [ref=f60e1886]: bat
+                - option [selected] [ref=f60e1887]: apk
+                - option [selected] [ref=f60e1888]: sav
+                - option [selected] [ref=f60e1889]: xml
+                - option [selected] [ref=f60e1890]: sql
+                - option [selected] [ref=f60e1891]: tar
+                - option [selected] [ref=f60e1892]: mp3
+                - option [selected] [ref=f60e1893]: mp4
+                - option [selected] [ref=f60e1894]: csv
+                - option [selected] [ref=f60e1895]: asp
+                - option [selected] [ref=f60e1896]: cer
+                - option [selected] [ref=f60e1897]: cgi
+                - option [selected] [ref=f60e1898]: rss
+                - option [selected] [ref=f60e1899]: ppt
+                - option [selected] [ref=f60e1900]: pdf
+                - option [selected] [ref=f60e1901]: doc
+                - option [selected] [ref=f60e1902]: docx
+                - option [selected] [ref=f60e1903]: pptx
+                - option [selected] [ref=f60e1904]: html
+                - option [selected] [ref=f60e1905]: odp
+                - option [selected] [ref=f60e1906]: txt
+                - option [selected] [ref=f60e1907]: log
+                - option [selected] [ref=f60e1908]: mdb
+                - option [selected] [ref=f60e1909]: php
+              - combobox [ref=f60e1912] [cursor=pointer]:
+                - list [ref=f60e1913]:
+                  - listitem "exe" [ref=f60e1914]: × exe
+                  - listitem "sh" [ref=f60e1915]: × sh
+                  - listitem "py" [ref=f60e1916]: × py
+                  - listitem "bak" [ref=f60e1917]: × bak
+                  - listitem "wsf" [ref=f60e1918]: × wsf
+                  - listitem "bin" [ref=f60e1919]: × bin
+                  - listitem "jar" [ref=f60e1920]: × jar
+                  - listitem "bat" [ref=f60e1921]: × bat
+                  - listitem "apk" [ref=f60e1922]: × apk
+                  - listitem "sav" [ref=f60e1923]: × sav
+                  - listitem "xml" [ref=f60e1924]: × xml
+                  - listitem "sql" [ref=f60e1925]: × sql
+                  - listitem "tar" [ref=f60e1926]: × tar
+                  - listitem "mp3" [ref=f60e1927]: × mp3
+                  - listitem "mp4" [ref=f60e1928]: × mp4
+                  - listitem "csv" [ref=f60e1929]: × csv
+                  - listitem "asp" [ref=f60e1930]: × asp
+                  - listitem "cer" [ref=f60e1931]: × cer
+                  - listitem "cgi" [ref=f60e1932]: × cgi
+                  - listitem "rss" [ref=f60e1933]: × rss
+                  - listitem "ppt" [ref=f60e1934]: × ppt
+                  - listitem "pdf" [ref=f60e1935]: × pdf
+                  - listitem "doc" [ref=f60e1936]: × doc
+                  - listitem "docx" [ref=f60e1937]: × docx
+                  - listitem "pptx" [ref=f60e1938]: × pptx
+                  - listitem "html" [ref=f60e1939]: × html
+                  - listitem "odp" [ref=f60e1940]: × odp
+                  - listitem "txt" [ref=f60e1941]: × txt
+                  - listitem "log" [ref=f60e1942]: × log
+                  - listitem "mdb" [ref=f60e1943]: × mdb
+                  - listitem "php" [ref=f60e1944]: × php
+                  - listitem [ref=f60e1945]:
+                    - searchbox [ref=f60e1946]
+          - generic [ref=f60e1650]:
+            - generic [ref=f60e1651]:
+              - generic [ref=f60e1652]: X-Frame Options
+              - paragraph [ref=f60e1653]: Specify X-Frame Options
+            - combobox [ref=f60e1655]:
+              - option "DISABLED" [selected]
+              - option "DENY"
+              - option "SAMEORIGIN"
+          - generic [ref=f60e1656]:
+            - generic [ref=f60e1657]:
+              - generic [ref=f60e1658]: Captcha Validation Expiry
+              - paragraph [ref=f60e1659]: Specify the expiry time of captcha validation in seconds
+            - generic [ref=f60e1661]:
+              - textbox "86400" [ref=f60e1662]
+              - generic [ref=f60e1663]: Seconds
+          - generic [ref=f60e1664]:
+            - generic [ref=f60e1665]:
+              - generic [ref=f60e1666]:
+                - generic [ref=f60e1667]: CSRF
+                - paragraph [ref=f60e1668]: Enable cookie based CSRF protection for incoming HTTP requests. Set csrf expiry greater than 0
+              - generic [ref=f60e1669]:
+                - generic:
+                  - checkbox [ref=f60e1670]
+                  - generic [ref=f60e1671] [cursor=pointer]
+            - generic [ref=f60e1674]:
+              - generic [ref=f60e1675]:
+                - generic [ref=f60e1676]: Immutable Cookie Validity
+                - paragraph [ref=f60e1677]: Specify the time period in seconds for which Immutable cookie will be valid
+              - generic [ref=f60e1679]:
+                - textbox "120" [ref=f60e1680]: "86400"
+                - generic [ref=f60e1681]: Seconds
+            - table [ref=f60e1684]:
+              - rowgroup [ref=f60e1685]:
+                - row [ref=f60e1686]:
+                  - columnheader "Cookie Name" [ref=f60e1687]
+                  - columnheader "Immutable" [ref=f60e1688]
+                  - columnheader "Http Only" [ref=f60e1689]
+                  - columnheader "Secure" [ref=f60e1690]
+                  - columnheader "Same Site" [ref=f60e1691]
+                  - columnheader "Actions" [ref=f60e1692]
+              - rowgroup
+        - button "Add Secure Cookies" [ref=f60e1696] [cursor=pointer]

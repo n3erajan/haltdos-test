@@ -1,0 +1,336 @@
+- generic [ref=f8e3]:
+  - navigation [ref=f8e4]:
+    - generic [ref=f8e5]:
+      - link "" [ref=f8e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f8e10]:
+        - listitem [ref=f8e11]:
+          - link [ref=f8e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f8e16]:
+    - complementary [ref=f8e17]:
+      - generic [ref=f8e18]:
+        - generic [ref=f8e19]:
+          - link [ref=f8e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f8e22]
+          - link "" [ref=f8e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f8e25]:
+          - listitem [ref=f8e26]:
+            - link "Back" [ref=f8e27] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc
+              - img [aria-hidden] [ref=f8e28]: 
+              - text: Back
+          - listitem [ref=f8e30]:
+            - link "Settings" [ref=f8e31] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f8e32]: 
+              - text: Settings
+          - listitem [ref=f8e34]:
+            - link "SSL Management" [ref=f8e35] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=ssl
+              - img [aria-hidden] [ref=f8e36]: 
+              - text: SSL Management
+          - listitem [ref=f8e38]:
+            - link "Authentication" [ref=f8e39] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=token_authentication
+              - img [aria-hidden] [ref=f8e40]: 
+              - text: Authentication
+          - listitem [ref=f8e42]:
+            - link "Load Balancing" [ref=f8e43] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f8e44]: 
+              - text: Load Balancing
+          - listitem [ref=f8e46]:
+            - link "Security Profiles" [ref=f8e47] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=profiles
+              - img [aria-hidden] [ref=f8e48]: 
+              - text: Security Profiles
+          - listitem [ref=f8e50]:
+            - link "Rules" [ref=f8e51] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f8e52]: 
+              - text: Rules
+          - listitem [ref=f8e54]:
+            - link "Observability" [ref=f8e55] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=discovery
+              - img [aria-hidden] [ref=f8e56]: 
+              - text: Observability
+    - generic [ref=f8e58]:
+      - paragraph [ref=f8e59]:
+        - generic [ref=f8e60]:
+          - text: Stacks /
+          - link "VAEN4OOVDW" [ref=f8e61] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW
+          - text: / Apps / WAF /
+          - link "Listener" [ref=f8e62] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc
+          - text: /
+          - link "dwvanirajan" [ref=f8e63] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=operational
+          - text: / Settings
+      - generic [ref=f8e64]:
+        - heading "Operational" [level=4] [ref=f8e66]
+        - button "Save Changes" [ref=f8e68] [cursor=pointer]
+      - generic [ref=f8e69]:
+        - generic [ref=f8e70]:
+          - generic [ref=f8e71]:
+            - generic [ref=f8e72]:
+              - generic [ref=f8e73]: Enable IPv6
+              - paragraph [ref=f8e74]: Enable traffic over IPv6
+            - generic [ref=f8e75]:
+              - generic:
+                - checkbox [ref=f8e76]
+                - generic [ref=f8e77] [cursor=pointer]
+          - generic [ref=f8e80]:
+            - generic [ref=f8e81]:
+              - generic [ref=f8e82]: Enable HTTP 2.0
+              - paragraph [ref=f8e83]: Specify if the WAF should allow HTTP 2.0 requests
+            - generic [ref=f8e85]:
+              - generic:
+                - checkbox [ref=f8e86]
+                - generic [ref=f8e87] [cursor=pointer]
+          - generic [ref=f8e90]:
+            - generic [ref=f8e91]:
+              - generic [ref=f8e92]: Enable Host Check
+              - paragraph [ref=f8e93]: Enforce host (SNI) validation for incoming request
+            - generic [ref=f8e94]:
+              - generic:
+                - checkbox [ref=f8e95]
+                - generic [ref=f8e96] [cursor=pointer]
+          - generic [ref=f8e99]:
+            - generic [ref=f8e100]:
+              - generic [ref=f8e101]: WebSocket Enabled
+              - paragraph [ref=f8e102]: Enables websocket support for servers in this group
+            - generic [ref=f8e104]:
+              - generic:
+                - checkbox [ref=f8e105]
+                - generic [ref=f8e106] [cursor=pointer]
+          - generic [ref=f8e109]:
+            - generic [ref=f8e110]:
+              - generic [ref=f8e111]: Enable Logging
+              - paragraph [ref=f8e112]: Specify whether to log requests
+            - generic [ref=f8e114]:
+              - generic:
+                - checkbox [checked] [ref=f8e115]
+                - generic [ref=f8e116] [cursor=pointer]
+          - generic [ref=f8e120]:
+            - generic [ref=f8e121]:
+              - generic [ref=f8e122]: Enable Session Logging
+              - paragraph [ref=f8e123]: Specify whether to log session information
+            - generic [ref=f8e125]:
+              - generic:
+                - checkbox [ref=f8e126]
+                - generic [ref=f8e127] [cursor=pointer]
+          - generic [ref=f8e130]:
+            - generic [ref=f8e131]:
+              - generic [ref=f8e132]: Enable Static Extension Logging
+              - paragraph [ref=f8e133]: Specify whether to log requests for static extension
+            - generic [ref=f8e135]:
+              - generic:
+                - checkbox [ref=f8e136]
+                - generic [ref=f8e137] [cursor=pointer]
+          - generic [ref=f8e141]:
+            - generic [ref=f8e142]:
+              - generic [ref=f8e143]: Enable Error Handling
+              - paragraph [ref=f8e144]: Specify whether to enable error handling by WAF
+            - generic [ref=f8e146]:
+              - generic:
+                - checkbox [checked] [ref=f8e147]
+                - generic [ref=f8e148] [cursor=pointer]
+          - generic [ref=f8e151]:
+            - generic [ref=f8e152]:
+              - generic [ref=f8e153]: Connection Pool Size
+              - paragraph [ref=f8e154]: Specify the connection pool size with upstream
+            - textbox [ref=f8e157]: "0"
+          - generic [ref=f8e158]:
+            - generic [ref=f8e159]:
+              - generic [ref=f8e160]: Client Keep-Alive Timeout
+              - paragraph [ref=f8e161]: Specify timeout of keep alive connections with clients. Set 0 to disable
+            - generic [ref=f8e163]:
+              - textbox "Enter Client Keep-Alive Timeout" [ref=f8e164]: "0"
+              - generic [ref=f8e165]: Minutes
+          - generic [ref=f8e166]:
+            - generic [ref=f8e167]:
+              - generic [ref=f8e168]: Upstream Keep-Alive Timeout
+              - paragraph [ref=f8e169]: Specify timeout of keep alive connections with upstream. Set 0 to disable
+            - generic [ref=f8e171]:
+              - textbox [ref=f8e172]: "0"
+              - generic [ref=f8e173]: Seconds
+          - generic [ref=f8e174]:
+            - generic [ref=f8e175]:
+              - generic [ref=f8e176]: Max Requests per Connection
+              - paragraph [ref=f8e177]: Specify max allowed requests per keep-alive connection
+            - generic [ref=f8e179]:
+              - textbox [ref=f8e180]: "1000"
+              - generic [ref=f8e181]: Requests
+          - generic [ref=f8e182]:
+            - generic [ref=f8e183]:
+              - generic [ref=f8e184]: Operational Mode
+              - paragraph [ref=f8e185]: Specify operational mode for the listener
+            - combobox [ref=f8e188]:
+              - option "Reverse Proxy" [selected]
+              - option "IP Transparency"
+              - option "Direct Server Return"
+          - generic [ref=f8e189]:
+            - generic [ref=f8e190]:
+              - generic [ref=f8e191]: Limit Max Connections
+              - paragraph [ref=f8e192]: Specify max allowed concurrent connections. Set 0 to disable
+            - generic [ref=f8e194]:
+              - textbox "Enter Body Timeout" [ref=f8e195]: "0"
+              - generic [ref=f8e196]: Connections
+          - generic [ref=f8e197]:
+            - generic [ref=f8e198]:
+              - generic [ref=f8e199]: Client Body Timeout
+              - paragraph [ref=f8e200]: Specify timeout for receiving request body
+            - generic [ref=f8e202]:
+              - textbox "Enter Body Timeout" [ref=f8e203]: "50"
+              - generic [ref=f8e204]: Seconds
+          - generic [ref=f8e205]:
+            - generic [ref=f8e206]:
+              - generic [ref=f8e207]: Client Header Timeout
+              - paragraph [ref=f8e208]: Specify timeout for receiving request header
+            - generic [ref=f8e210]:
+              - textbox "Enter Header Timeout" [ref=f8e211]: "10"
+              - generic [ref=f8e212]: Seconds
+          - generic [ref=f8e213]:
+            - generic [ref=f8e214]:
+              - generic [ref=f8e215]: Client Send Timeout
+              - paragraph [ref=f8e216]: Specify timeout for send response
+            - generic [ref=f8e218]:
+              - textbox "Enter Send Timeout" [ref=f8e219]: "60"
+              - generic [ref=f8e220]: Seconds
+          - generic [ref=f8e221]:
+            - generic [ref=f8e222]:
+              - generic [ref=f8e223]: Static Extensions
+              - paragraph [ref=f8e224]: Specify the list of allowed static extensions that don't require security validation
+            - generic [ref=f8e225]:
+              - listbox [aria-hidden] [ref=f8e226]:
+                - option [selected] [ref=f8e227]: png
+                - option [selected] [ref=f8e228]: gif
+                - option [selected] [ref=f8e229]: ico
+                - option [selected] [ref=f8e230]: jpg
+                - option [selected] [ref=f8e231]: jpeg
+                - option [selected] [ref=f8e232]: js
+                - option [selected] [ref=f8e233]: css
+                - option [selected] [ref=f8e234]: woff
+                - option [selected] [ref=f8e235]: woff2
+                - option [selected] [ref=f8e236]: ttf
+                - option [selected] [ref=f8e237]: svg
+              - combobox [ref=f8e240] [cursor=pointer]:
+                - list [ref=f8e241]:
+                  - listitem "png" [ref=f8e242]: × png
+                  - listitem "gif" [ref=f8e243]: × gif
+                  - listitem "ico" [ref=f8e244]: × ico
+                  - listitem "jpg" [ref=f8e245]: × jpg
+                  - listitem "jpeg" [ref=f8e246]: × jpeg
+                  - listitem "js" [ref=f8e247]: × js
+                  - listitem "css" [ref=f8e248]: × css
+                  - listitem "woff" [ref=f8e249]: × woff
+                  - listitem "woff2" [ref=f8e250]: × woff2
+                  - listitem "ttf" [ref=f8e251]: × ttf
+                  - listitem "svg" [ref=f8e252]: × svg
+                  - listitem [ref=f8e253]:
+                    - searchbox [ref=f8e254]
+          - generic [ref=f8e255]:
+            - generic [ref=f8e256]:
+              - generic [ref=f8e257]: Maximum HTTP Body Size
+              - paragraph [ref=f8e258]: Specify the maximum allowed HTTP body size from a single client IP
+            - generic [ref=f8e260]:
+              - textbox [ref=f8e261]: "10485760"
+              - generic [ref=f8e262]: Bytes
+          - generic [ref=f8e263]:
+            - generic [ref=f8e264]:
+              - generic [ref=f8e265]: Maximum HTTP Header Size
+              - paragraph [ref=f8e266]: Specify the maximum allowed HTTP header size from a single client IP
+              - paragraph [ref=f8e267]: "Observed Value : 0"
+            - generic [ref=f8e269]:
+              - textbox [ref=f8e270]: "8192"
+              - generic [ref=f8e271]: Bytes
+          - generic [ref=f8e272]:
+            - generic [ref=f8e273]:
+              - generic [ref=f8e274]: Proxy HTTP Version
+              - paragraph [ref=f8e275]: Specify http version used while connecting upstream server
+            - combobox [ref=f8e277]:
+              - option "ANY" [selected]
+              - option "HTTP 1.0"
+              - option "HTTP 1.1"
+          - generic [ref=f8e278]:
+            - generic [ref=f8e279]:
+              - generic [ref=f8e280]: Proxy Buffers
+              - paragraph [ref=f8e281]: Specify number of buffers used for reading a response from the server for single connection
+            - generic [ref=f8e283]:
+              - textbox [ref=f8e284]: "8"
+              - generic [ref=f8e285]: count
+          - generic [ref=f8e286]:
+            - generic [ref=f8e287]:
+              - generic [ref=f8e288]: Proxy Buffer Size
+              - paragraph [ref=f8e289]: Specify the size of the buffer used for reading the first part of the server response
+            - generic [ref=f8e291]:
+              - textbox [ref=f8e292]: "8"
+              - generic [ref=f8e293]: KB
+          - generic [ref=f8e294]:
+            - generic [ref=f8e295]:
+              - generic [ref=f8e296]: Log Format
+              - paragraph [ref=f8e297]: Specify the request log format
+            - textbox "Enter Log Format" [ref=f8e300]
+          - generic [ref=f8e301]:
+            - generic [ref=f8e302]:
+              - generic [ref=f8e303]: Client IP Location
+              - paragraph [ref=f8e304]: Specify the location of the client IP
+            - combobox [ref=f8e306]:
+              - option "SRC IP" [selected]
+              - option "X-FORWARDED-FOR"
+              - option "X-REAL-IP"
+              - option "X-PROXYUSER-IP"
+          - generic [ref=f8e307]:
+            - generic [ref=f8e308]:
+              - generic [ref=f8e309]: Host Header
+              - paragraph [ref=f8e310]: Specify the host header
+            - textbox "Enter Host Header" [ref=f8e313]
+          - generic [ref=f8e314]:
+            - generic [ref=f8e315]:
+              - generic [ref=f8e316]: Server Aliases
+              - paragraph [ref=f8e317]: Specify named aliases for this listener
+            - generic [ref=f8e318]:
+              - listbox [aria-hidden] [ref=f8e319]
+              - combobox [ref=f8e322] [cursor=pointer]:
+                - list [ref=f8e323]:
+                  - listitem [ref=f8e324]:
+                    - searchbox "Aliases (eg. www.example.com, 192.168.0.1)" [ref=f8e325]
+          - generic [ref=f8e326]:
+            - generic [ref=f8e327]:
+              - generic [ref=f8e328]: Virtual IPs
+              - paragraph [ref=f8e329]: Specify assigned virtual IPs for accepting traffic
+            - generic [ref=f8e330]:
+              - listbox [aria-hidden] [ref=f8e331]
+              - combobox [ref=f8e334] [cursor=pointer]:
+                - list [ref=f8e335]:
+                  - listitem [ref=f8e336]:
+                    - searchbox "VIPs (eg. 192.168.0.1)" [ref=f8e337]
+          - table [ref=f8e340]:
+            - rowgroup [ref=f8e341]:
+              - row [ref=f8e342]:
+                - columnheader "Port" [ref=f8e343]
+                - columnheader "Protocol" [ref=f8e344]
+                - columnheader "SSL" [ref=f8e345]
+                - columnheader "Action" [ref=f8e346]
+            - rowgroup [ref=f8e347]:
+              - row [ref=f8e348]:
+                - cell "80" [ref=f8e349]
+                - cell "HTTP" [ref=f8e350]
+                - cell "Disabled" [ref=f8e351]
+                - cell [ref=f8e352]:
+                  - link "" [ref=f8e354] [cursor=pointer]:
+                    - /url: javascript:Operational.deletePort('0');
+              - row [ref=f8e356]:
+                - cell "443" [ref=f8e357]
+                - cell "HTTP" [ref=f8e358]
+                - cell "Enabled" [ref=f8e359]
+                - cell [ref=f8e360]:
+                  - link "" [ref=f8e362] [cursor=pointer]:
+                    - /url: javascript:Operational.deletePort('1');
+        - button "Add Port" [ref=f8e367] [cursor=pointer]

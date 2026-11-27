@@ -1,0 +1,277 @@
+- generic [ref=f34e3]:
+  - navigation [ref=f34e4]:
+    - generic [ref=f34e5]:
+      - link "" [ref=f34e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f34e10]:
+        - listitem [ref=f34e11]:
+          - link [ref=f34e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f34e16]:
+    - complementary [ref=f34e17]:
+      - generic [ref=f34e18]:
+        - generic [ref=f34e19]:
+          - link [ref=f34e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f34e22]
+          - link "" [ref=f34e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f34e25]:
+          - listitem [ref=f34e26]:
+            - link "Overview" [ref=f34e27] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW
+              - img [aria-hidden] [ref=f34e28]: 
+              - text: Overview
+          - listitem [ref=f34e30]:
+            - link "Apps" [ref=f34e31] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f34e32]: 
+              - text: Apps
+          - listitem [ref=f34e34]:
+            - link "Events" [ref=f34e35] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/events
+              - img [aria-hidden] [ref=f34e36]: 
+              - text: Events
+          - listitem [ref=f34e38]:
+            - link "Alarms" [ref=f34e39] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/alarms
+              - img [aria-hidden] [ref=f34e40]: 
+              - text: Alarms
+          - listitem [ref=f34e42]:
+            - link "Analytics" [ref=f34e43] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/analytics
+              - img [aria-hidden] [ref=f34e44]: 
+              - text: Analytics
+          - listitem [ref=f34e46]:
+            - link "Members" [ref=f34e47] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/members
+              - img [aria-hidden] [ref=f34e48]: 
+              - text: Members
+          - listitem [ref=f34e50]:
+            - link "Resources" [ref=f34e51] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f34e52]: 
+              - text: Resources
+    - generic [ref=f34e54]:
+      - paragraph [ref=f34e55]: Stacks / VAEN4OOVDW
+      - generic [ref=f34e56]:
+        - heading "Overview" [level=4] [ref=f34e58]
+        - generic [ref=f34e60]:
+          - generic [ref=f34e61]: Resource
+          - combobox [ref=f34e62]:
+            - option "WAF" [selected]
+            - option "ROOT"
+            - option "juiceshop"
+            - option "aayushdvwaTest"
+            - option "dwvanirajan"
+      - generic [ref=f34e66]:
+        - generic [ref=f34e67]:
+          - generic [ref=f34e69]:
+            - heading "Country Heatmap" [level=5] [ref=f34e71]
+            - generic [ref=f34e72]:
+              - generic [ref=f34e74]:
+                - generic [ref=f34e253]: +
+                - generic [ref=f34e254]: −
+              - table [ref=f34e256]:
+                - rowgroup [ref=f34e257]:
+                  - row [ref=f34e258]:
+                    - columnheader "Country" [ref=f34e259]
+                    - columnheader "Requests" [ref=f34e260]
+                - rowgroup [ref=f34e261]:
+                  - row [ref=f34e262]:
+                    - cell "Unknown" [ref=f34e263]
+                    - cell "222" [ref=f34e264]
+          - generic [ref=f34e265]:
+            - generic [ref=f34e266]:
+              - img [ref=f34e272]:
+                - generic [ref=f34e274]:
+                  - generic [ref=f34e275] [cursor=pointer]: Legitimate
+                  - generic [ref=f34e278] [cursor=pointer]: Attack
+                - generic [ref=f34e290]:
+                  - generic: Requests
+                  - generic: "244.0"
+              - generic [ref=f34e293]:
+                - generic [ref=f34e294] [cursor=pointer]
+                - heading "333" [level=2] [ref=f34e297]
+                - paragraph [ref=f34e298]: Kilo Bytes
+                - heading "Handled" [level=5] [ref=f34e299]
+              - generic [ref=f34e302]:
+                - generic [ref=f34e303] [cursor=pointer]
+                - heading "9" [level=2] [ref=f34e306]
+                - paragraph [ref=f34e307]: Kilo Bytes
+                - heading "Saved" [level=5] [ref=f34e308]
+            - generic [ref=f34e311]:
+              - heading "OWASP 2025" [level=5] [ref=f34e313]
+              - list [ref=f34e315]:
+                - listitem [ref=f34e316]:
+                  - generic [ref=f34e317]:
+                    - generic [ref=f34e318]:
+                      - generic [ref=f34e319]: Broken Access Control
+                      - generic [ref=f34e320]: "2"
+                    - progressbar [ref=f34e322]
+                - listitem [ref=f34e323]:
+                  - generic [ref=f34e324]:
+                    - generic [ref=f34e325]:
+                      - generic [ref=f34e326]: Security Misconfiguration
+                      - generic [ref=f34e327]: "0"
+                    - generic [ref=f34e328]:
+                      - progressbar
+                - listitem [ref=f34e329]:
+                  - generic [ref=f34e330]:
+                    - generic [ref=f34e331]:
+                      - generic [ref=f34e332]: Software Supply Chain Failures
+                      - generic [ref=f34e333]: "0"
+                    - generic [ref=f34e334]:
+                      - progressbar
+                - listitem [ref=f34e335]:
+                  - generic [ref=f34e336]:
+                    - generic [ref=f34e337]:
+                      - generic [ref=f34e338]: Cryptographic Failures
+                      - generic [ref=f34e339]: "0"
+                    - generic [ref=f34e340]:
+                      - progressbar
+                - listitem [ref=f34e341]:
+                  - generic [ref=f34e342]:
+                    - generic [ref=f34e343]:
+                      - generic [ref=f34e344]: Injection
+                      - generic [ref=f34e345]: "39"
+                    - progressbar [ref=f34e347]
+                - listitem [ref=f34e348]:
+                  - generic [ref=f34e349]:
+                    - generic [ref=f34e350]:
+                      - generic [ref=f34e351]: Insecure Design
+                      - generic [ref=f34e352]: "0"
+                    - generic [ref=f34e353]:
+                      - progressbar
+                - listitem [ref=f34e354]:
+                  - generic [ref=f34e355]:
+                    - generic [ref=f34e356]:
+                      - generic [ref=f34e357]: Authentication Failures
+                      - generic [ref=f34e358]: "0"
+                    - generic [ref=f34e359]:
+                      - progressbar
+                - listitem [ref=f34e360]:
+                  - generic [ref=f34e361]:
+                    - generic [ref=f34e362]:
+                      - generic [ref=f34e363]: Software and Data Integrity Failures
+                      - generic [ref=f34e364]: "0"
+                    - generic [ref=f34e365]:
+                      - progressbar
+                - listitem [ref=f34e366]:
+                  - generic [ref=f34e367]:
+                    - generic [ref=f34e368]:
+                      - generic [ref=f34e369]: Logging & Alerting Failures
+                      - generic [ref=f34e370]: "0"
+                    - generic [ref=f34e371]:
+                      - progressbar
+                - listitem [ref=f34e372]:
+                  - generic [ref=f34e373]:
+                    - generic [ref=f34e374]:
+                      - generic [ref=f34e375]: Mishandling of Exceptional Conditions
+                      - generic [ref=f34e376]: "0"
+                    - generic [ref=f34e377]:
+                      - progressbar
+        - generic [ref=f34e378]:
+          - generic [ref=f34e381]:
+            - heading "HTTP Request Type" [level=5] [ref=f34e383]
+            - list [ref=f34e385]:
+              - listitem [ref=f34e386]:
+                - generic [ref=f34e387]:
+                  - generic [ref=f34e388]:
+                    - generic [ref=f34e389]: GET
+                    - generic [ref=f34e390]: "187"
+                  - progressbar [ref=f34e392]
+              - listitem [ref=f34e393]:
+                - generic [ref=f34e394]:
+                  - generic [ref=f34e395]:
+                    - generic [ref=f34e396]: POST
+                    - generic [ref=f34e397]: "35"
+                  - progressbar [ref=f34e399]
+              - listitem [ref=f34e400]:
+                - generic [ref=f34e401]:
+                  - generic [ref=f34e402]:
+                    - generic [ref=f34e403]: PUT
+                    - generic [ref=f34e404]: "0"
+                  - generic [ref=f34e405]:
+                    - progressbar
+              - listitem [ref=f34e406]:
+                - generic [ref=f34e407]:
+                  - generic [ref=f34e408]:
+                    - generic [ref=f34e409]: DELETE
+                    - generic [ref=f34e410]: "0"
+                  - generic [ref=f34e411]:
+                    - progressbar
+              - listitem [ref=f34e412]:
+                - generic [ref=f34e413]:
+                  - generic [ref=f34e414]:
+                    - generic [ref=f34e415]: HEAD
+                    - generic [ref=f34e416]: "0"
+                  - generic [ref=f34e417]:
+                    - progressbar
+          - heading "Incoming Requests" [level=5] [ref=f34e422]
+        - generic [ref=f34e427]:
+          - generic [ref=f34e430]:
+            - heading "HTTP Response" [level=5] [ref=f34e432]
+            - list [ref=f34e434]:
+              - listitem [ref=f34e435]:
+                - generic [ref=f34e436]:
+                  - generic [ref=f34e437]:
+                    - generic [ref=f34e438]: 2XX
+                    - generic [ref=f34e439]: "133"
+                  - progressbar [ref=f34e441]
+              - listitem [ref=f34e442]:
+                - generic [ref=f34e443]:
+                  - generic [ref=f34e444]:
+                    - generic [ref=f34e445]: 3XX
+                    - generic [ref=f34e446]: "25"
+                  - progressbar [ref=f34e448]
+              - listitem [ref=f34e449]:
+                - generic [ref=f34e450]:
+                  - generic [ref=f34e451]:
+                    - generic [ref=f34e452]: 4XX
+                    - generic [ref=f34e453]: "46"
+                  - progressbar [ref=f34e455]
+              - listitem [ref=f34e456]:
+                - generic [ref=f34e457]:
+                  - generic [ref=f34e458]:
+                    - generic [ref=f34e459]: 5XX
+                    - generic [ref=f34e460]: "2"
+                  - progressbar [ref=f34e462]
+          - heading "Request Dropped" [level=5] [ref=f34e468]
+        - generic [ref=f34e473]:
+          - generic [ref=f34e475]:
+            - heading "Top Source IPs" [level=5] [ref=f34e477]
+            - table [ref=f34e480]:
+              - rowgroup [ref=f34e481]:
+                - row [ref=f34e482]:
+                  - columnheader "IP Address" [ref=f34e483]
+                  - columnheader "Requests" [ref=f34e484]
+              - rowgroup [ref=f34e485]:
+                - row [ref=f34e486]:
+                  - cell "10.254.252.151 [Unknown]" [ref=f34e487]
+                  - cell "104" [ref=f34e488]
+                - row [ref=f34e489]:
+                  - cell "10.254.252.30 [Unknown]" [ref=f34e490]
+                  - cell "91" [ref=f34e491]
+                - row [ref=f34e492]:
+                  - cell "10.254.252.96 [Unknown]" [ref=f34e493]
+                  - cell "27" [ref=f34e494]
+          - generic [ref=f34e496]:
+            - heading "Top Attacking IPs" [level=5] [ref=f34e498]
+            - table [ref=f34e501]:
+              - rowgroup [ref=f34e502]:
+                - row [ref=f34e503]:
+                  - columnheader "IP Address" [ref=f34e504]
+                  - columnheader "Incidents" [ref=f34e505]
+              - rowgroup [ref=f34e506]:
+                - row [ref=f34e507]:
+                  - cell "10.254.252.30 [Unknown]" [ref=f34e508]
+                  - cell "38" [ref=f34e509]
+                - row [ref=f34e510]:
+                  - cell "10.254.252.151 [Unknown]" [ref=f34e511]
+                  - cell "5" [ref=f34e512]
+                - row [ref=f34e513]:
+                  - cell "10.254.252.96 [Unknown]" [ref=f34e514]
+                  - cell "3" [ref=f34e515]

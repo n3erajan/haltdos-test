@@ -1,0 +1,63 @@
+- generic [ref=f34e3]:
+  - navigation [ref=f34e4]:
+    - generic [ref=f34e5]:
+      - link "" [ref=f34e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f34e10]:
+        - listitem [ref=f34e11]:
+          - link [ref=f34e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f34e16]:
+    - complementary [ref=f34e17]:
+      - generic [ref=f34e18]:
+        - generic [ref=f34e19]:
+          - link [ref=f34e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f34e22]
+          - link "" [ref=f34e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f34e25]:
+          - listitem [ref=f34e26]:
+            - link "Overview" [ref=f34e27] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW
+              - img [aria-hidden] [ref=f34e28]: 
+              - text: Overview
+          - listitem [ref=f34e30]:
+            - link "Apps" [ref=f34e31] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f34e32]: 
+              - text: Apps
+          - listitem [ref=f34e34]:
+            - link "Events" [ref=f34e35] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/events
+              - img [aria-hidden] [ref=f34e36]: 
+              - text: Events
+          - listitem [ref=f34e38]:
+            - link "Alarms" [ref=f34e39] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/alarms
+              - img [aria-hidden] [ref=f34e40]: 
+              - text: Alarms
+          - listitem [ref=f34e42]:
+            - link "Analytics" [ref=f34e43] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/analytics
+              - img [aria-hidden] [ref=f34e44]: 
+              - text: Analytics
+          - listitem [ref=f34e46]:
+            - link "Members" [ref=f34e47] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/members
+              - img [aria-hidden] [ref=f34e48]: 
+              - text: Members
+          - listitem [ref=f34e50]:
+            - link "Resources" [ref=f34e51] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f34e52]: 
+              - text: Resources
+    - generic [ref=f34e54]:
+      - paragraph [ref=f34e55]: Stacks / VAEN4OOVDW
+      - generic [ref=f34e56]:
+        - heading "Overview" [level=4] [ref=f34e58]
+        - generic [ref=f34e60]:
+          - generic [ref=f34e61]: Resource
+          - combobox [ref=f34e62]

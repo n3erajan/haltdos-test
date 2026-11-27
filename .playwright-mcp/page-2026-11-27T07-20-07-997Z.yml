@@ -1,0 +1,104 @@
+- generic [ref=f23e3]:
+  - navigation [ref=f23e4]:
+    - generic [ref=f23e5]:
+      - link "" [ref=f23e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f23e10]:
+        - listitem [ref=f23e11]:
+          - link [ref=f23e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f23e16]:
+    - complementary [ref=f23e17]:
+      - generic [ref=f23e18]:
+        - generic [ref=f23e19]:
+          - link [ref=f23e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f23e22]
+          - link "" [ref=f23e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f23e25]:
+          - listitem [ref=f23e26]:
+            - link "Back" [ref=f23e27] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW
+              - img [aria-hidden] [ref=f23e28]: 
+              - text: Back
+          - listitem [ref=f23e30]:
+            - link "Listeners" [ref=f23e31] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc
+              - img [aria-hidden] [ref=f23e32]: 
+              - text: Listeners
+          - listitem [ref=f23e34]:
+            - link "Incidents" [ref=f23e35] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/incidents
+              - img [aria-hidden] [ref=f23e36]: 
+              - text: Incidents
+          - listitem [ref=f23e38]:
+            - link "Session Table" [ref=f23e39] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/sessions
+              - img [aria-hidden] [ref=f23e40]: 
+              - text: Session Table
+          - listitem [ref=f23e42]:
+            - link "Settings" [ref=f23e43] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f23e44]: 
+              - text: Settings
+          - listitem [ref=f23e46]:
+            - link "Tools" [ref=f23e47] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f23e48]: 
+              - text: Tools
+    - generic [ref=f23e50]:
+      - paragraph [ref=f23e51]:
+        - generic [ref=f23e52]:
+          - text: Stacks /
+          - link "VAEN4OOVDW" [ref=f23e53] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW
+          - text: / Apps / WAF
+      - generic [ref=f23e54]:
+        - heading "Incidents" [level=4] [ref=f23e56]
+        - group [ref=f23e58]:
+          - generic [ref=f23e59]:
+            - checkbox "Auto Refresh" [ref=f23e60]
+            - generic [ref=f23e61] [cursor=pointer]
+            - generic [ref=f23e64]: Auto Refresh
+      - generic [ref=f23e66]:
+        - generic [ref=f23e67]:
+          - generic [ref=f23e68]:
+            - generic [ref=f23e70]:
+              - generic [ref=f23e71]: 
+              - listbox [aria-hidden] [ref=f23e73]
+              - combobox [ref=f23e76] [cursor=pointer]:
+                - list [ref=f23e77]:
+                  - listitem [ref=f23e78]:
+                    - searchbox [ref=f23e79]
+            - generic [ref=f23e80] [cursor=pointer]: 
+          - generic [ref=f23e81]:
+            - list
+            - list [ref=f23e82]:
+              - listitem [ref=f23e83] [cursor=pointer]:
+                - generic [ref=f23e84]: No Result
+          - generic [ref=f23e86]:
+            - button "" [ref=f23e88] [cursor=pointer]
+            - button "" [ref=f23e92] [cursor=pointer]
+        - generic [ref=f23e97]:
+          - generic [ref=f23e99]:
+            - generic [ref=f23e101]:
+              - generic [ref=f23e102]: Date Range
+              - textbox [ref=f23e103]: 11/27/2026 - 11/27/2026
+            - generic [ref=f23e105]:
+              - generic [ref=f23e106]: Category
+              - combobox [ref=f23e107]:
+                - option "ALL" [selected]
+                - option "DROP"
+                - option "RECORD"
+                - option "ERROR"
+                - option "HEALTH"
+                - option "LOG"
+            - generic [ref=f23e109]:
+              - generic [ref=f23e110]: Resource
+              - combobox [aria-hidden] [ref=f23e111]
+              - combobox [ref=f23e114] [cursor=pointer]:
+                - textbox [ref=f23e115]
+          - button "Export" [ref=f23e117] [cursor=pointer]

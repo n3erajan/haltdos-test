@@ -1,0 +1,92 @@
+- generic [ref=f35e3]:
+  - navigation [ref=f35e4]:
+    - generic [ref=f35e5]:
+      - link "" [ref=f35e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f35e10]:
+        - listitem [ref=f35e11]:
+          - link [ref=f35e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f35e16]:
+    - complementary [ref=f35e17]:
+      - generic [ref=f35e18]:
+        - generic [ref=f35e19]:
+          - link [ref=f35e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f35e22]
+          - link "" [ref=f35e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f35e25]:
+          - listitem [ref=f35e26]:
+            - link "Stacks" [ref=f35e27] [cursor=pointer]:
+              - /url: /system
+              - img [aria-hidden] [ref=f35e28]: 
+              - text: Stacks
+          - listitem [ref=f35e30]:
+            - link "Status" [ref=f35e31] [cursor=pointer]:
+              - /url: /system/status
+              - img [aria-hidden] [ref=f35e32]: 
+              - text: Status
+          - listitem [ref=f35e34]:
+            - link "Events" [ref=f35e35] [cursor=pointer]:
+              - /url: /system/events
+              - img [aria-hidden] [ref=f35e36]: 
+              - text: Events
+          - listitem [ref=f35e38]:
+            - link "Instances" [ref=f35e39] [cursor=pointer]:
+              - /url: /system/instances
+              - img [aria-hidden] [ref=f35e40]: 
+              - text: Instances
+          - listitem [ref=f35e42]:
+            - link "Management" [ref=f35e43] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f35e44]: 
+              - text: Management
+          - listitem [ref=f35e46]:
+            - link "Security" [ref=f35e47] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f35e48]: 
+              - text: Security
+          - listitem [ref=f35e50]:
+            - link "Integrations" [ref=f35e51] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f35e52]: 
+              - text: Integrations
+          - listitem [ref=f35e54]:
+            - link "Settings" [ref=f35e55] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f35e56]: 
+              - text: Settings
+          - listitem [ref=f35e58]:
+            - link "Account" [ref=f35e59] [cursor=pointer]:
+              - /url: /account
+              - img [aria-hidden] [ref=f35e60]: 
+              - text: Account
+    - generic [ref=f35e62]:
+      - paragraph [ref=f35e63]: System
+      - heading "Stacks" [level=4] [ref=f35e66]
+      - table [ref=f35e69]:
+        - rowgroup [ref=f35e70]:
+          - row [ref=f35e71]:
+            - columnheader "Stack Name" [ref=f35e72]
+            - columnheader "Reference" [ref=f35e73]
+            - columnheader "Stack Id" [ref=f35e74]
+            - columnheader "Status" [ref=f35e75]
+            - columnheader "Plan" [ref=f35e76]
+            - columnheader "Expiry" [ref=f35e77]
+            - columnheader "Actions" [ref=f35e78]
+        - rowgroup [ref=f35e79]:
+          - row [ref=f35e80]:
+            - cell [ref=f35e81]:
+              - link "VAEN4OOVDW" [ref=f35e82] [cursor=pointer]:
+                - /url: /stack/VAEN4OOVDW
+            - cell "VAEN4OOVDW" [ref=f35e83]
+            - cell "VAEN4OOVDW" [ref=f35e84]
+            - cell "Enabled" [ref=f35e85]
+            - 'cell "HD-CAN-WAF Throughput : 200 Mbps" [ref=f35e87]'
+            - cell "20-12-2026" [ref=f35e89]
+            - cell [ref=f35e90]:
+              - link "" [ref=f35e91] [cursor=pointer]:
+                - /url: javascript:StackManagement.showUpdateStackModal('0')

@@ -1,0 +1,128 @@
+- generic [ref=f7e3]:
+  - navigation [ref=f7e4]:
+    - generic [ref=f7e5]:
+      - link "" [ref=f7e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f7e10]:
+        - listitem [ref=f7e11]:
+          - link [ref=f7e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f7e16]:
+    - complementary [ref=f7e17]:
+      - generic [ref=f7e18]:
+        - generic [ref=f7e19]:
+          - link [ref=f7e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f7e22]
+          - link "" [ref=f7e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f7e25]:
+          - listitem [ref=f7e26]:
+            - link "Back" [ref=f7e27] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW
+              - img [aria-hidden] [ref=f7e28]: 
+              - text: Back
+          - listitem [ref=f7e30]:
+            - link "Listeners" [ref=f7e31] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc
+              - img [aria-hidden] [ref=f7e32]: 
+              - text: Listeners
+          - listitem [ref=f7e34]:
+            - link "Incidents" [ref=f7e35] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/incidents
+              - img [aria-hidden] [ref=f7e36]: 
+              - text: Incidents
+          - listitem [ref=f7e38]:
+            - link "Session Table" [ref=f7e39] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/sessions
+              - img [aria-hidden] [ref=f7e40]: 
+              - text: Session Table
+          - listitem [ref=f7e42]:
+            - link "Settings" [ref=f7e43] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f7e44]: 
+              - text: Settings
+          - listitem [ref=f7e46]:
+            - link "Tools" [ref=f7e47] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f7e48]: 
+              - text: Tools
+    - generic [ref=f7e50]:
+      - paragraph [ref=f7e51]:
+        - generic [ref=f7e52]:
+          - text: Stacks /
+          - link "VAEN4OOVDW" [ref=f7e53] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW
+          - text: / Apps / WAF
+      - generic [ref=f7e54]:
+        - heading "Listeners" [level=4] [ref=f7e56]
+        - generic [ref=f7e57]:
+          - combobox [ref=f7e58]:
+            - option "Show All" [selected]
+            - option "Show by Tag"
+          - button "Add Listener" [ref=f7e60] [cursor=pointer]
+      - generic [ref=f7e62]:
+        - generic [ref=f7e63]:
+          - generic [ref=f7e64]: 
+          - textbox "Search by listener name..." [ref=f7e66]
+        - table [ref=f7e68]:
+          - rowgroup [ref=f7e69]:
+            - row [ref=f7e70]:
+              - columnheader "Listener" [ref=f7e71]
+              - columnheader "Domain" [ref=f7e72]
+              - columnheader "Service Type" [ref=f7e73]
+              - columnheader "Listening Ports" [ref=f7e74]
+              - columnheader "Tags" [ref=f7e75]
+              - columnheader "Action" [ref=f7e76]
+          - rowgroup [ref=f7e77]:
+            - row [ref=f7e78]:
+              - cell [ref=f7e79]:
+                - link "dwvanirajan" [ref=f7e80] [cursor=pointer]:
+                  - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk
+              - cell "dvwa.nirajan-paudel.com.np" [ref=f7e81]
+              - cell "HTTP" [ref=f7e82]
+              - cell "80 443 (SSL)" [ref=f7e83]: 80443 (SSL)
+              - cell "--" [ref=f7e84]
+              - cell [ref=f7e85]:
+                - link "" [ref=f7e86] [cursor=pointer]:
+                  - /url: javascript:Listeners.showEditTagsModal('jzc3q7xfbcicyzmk')
+                - link "" [ref=f7e88] [cursor=pointer]:
+                  - /url: javascript:Listeners.showDeleteListenerModal('jzc3q7xfbcicyzmk','dwvanirajan')
+            - row [ref=f7e90]:
+              - cell [ref=f7e91]:
+                - link "ROOT" [ref=f7e92] [cursor=pointer]:
+                  - /url: /stack/VAEN4OOVDW/adc/listener/lj4nhvkyjignqw9h
+              - cell "_" [ref=f7e93]
+              - cell "HTTP" [ref=f7e94]
+              - cell "11" [ref=f7e95]
+              - cell "--" [ref=f7e96]
+              - cell "--" [ref=f7e97]
+            - row [ref=f7e98]:
+              - cell [ref=f7e99]:
+                - link "aayushdvwaTest" [ref=f7e100] [cursor=pointer]:
+                  - /url: /stack/VAEN4OOVDW/adc/listener/ohgfgfwv122xpdqi
+              - cell "dvwa.aayush-manandhar.com.np" [ref=f7e101]
+              - cell "HTTP" [ref=f7e102]
+              - cell "80 443 (SSL)" [ref=f7e103]: 80443 (SSL)
+              - cell "--" [ref=f7e104]
+              - cell [ref=f7e105]:
+                - link "" [ref=f7e106] [cursor=pointer]:
+                  - /url: javascript:Listeners.showEditTagsModal('ohgfgfwv122xpdqi')
+                - link "" [ref=f7e108] [cursor=pointer]:
+                  - /url: javascript:Listeners.showDeleteListenerModal('ohgfgfwv122xpdqi','aayushdvwaTest')
+            - row [ref=f7e110]:
+              - cell [ref=f7e111]:
+                - link "juiceshop" [ref=f7e112] [cursor=pointer]:
+                  - /url: /stack/VAEN4OOVDW/adc/listener/qv2feflcruqlkwjx
+              - cell "juiceshop.test" [ref=f7e113]
+              - cell "HTTP" [ref=f7e114]
+              - cell "80 443 (SSL)" [ref=f7e115]: 80443 (SSL)
+              - cell "--" [ref=f7e116]
+              - cell [ref=f7e117]:
+                - link "" [ref=f7e118] [cursor=pointer]:
+                  - /url: javascript:Listeners.showEditTagsModal('qv2feflcruqlkwjx')
+                - link "" [ref=f7e120] [cursor=pointer]:
+                  - /url: javascript:Listeners.showDeleteListenerModal('qv2feflcruqlkwjx','juiceshop')
+      - text:  

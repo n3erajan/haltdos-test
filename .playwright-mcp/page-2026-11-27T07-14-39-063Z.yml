@@ -1,0 +1,98 @@
+- generic [ref=f13e3]:
+  - navigation [ref=f13e4]:
+    - generic [ref=f13e5]:
+      - link "" [ref=f13e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f13e10]:
+        - listitem [ref=f13e11]:
+          - link [ref=f13e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f13e16]:
+    - complementary [ref=f13e17]:
+      - generic [ref=f13e18]:
+        - generic [ref=f13e19]:
+          - link [ref=f13e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f13e22]
+          - link "" [ref=f13e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f13e25]:
+          - listitem [ref=f13e26]:
+            - link "Back" [ref=f13e27] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc
+              - img [aria-hidden] [ref=f13e28]: 
+              - text: Back
+          - listitem [ref=f13e30]:
+            - link "Settings" [ref=f13e31] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f13e32]: 
+              - text: Settings
+          - listitem [ref=f13e34]:
+            - link "SSL Management" [ref=f13e35] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=ssl
+              - img [aria-hidden] [ref=f13e36]: 
+              - text: SSL Management
+          - listitem [ref=f13e38]:
+            - link "Authentication" [ref=f13e39] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=token_authentication
+              - img [aria-hidden] [ref=f13e40]: 
+              - text: Authentication
+          - listitem [ref=f13e42]:
+            - link "Load Balancing" [ref=f13e43] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f13e44]: 
+              - text: Load Balancing
+          - listitem [ref=f13e46]:
+            - link "Security Profiles" [ref=f13e47] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=profiles
+              - img [aria-hidden] [ref=f13e48]: 
+              - text: Security Profiles
+          - listitem [ref=f13e50]:
+            - link "Rules" [ref=f13e51] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f13e52]: 
+              - text: Rules
+          - listitem [ref=f13e54]:
+            - link "Observability" [ref=f13e55] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=discovery
+              - img [aria-hidden] [ref=f13e56]: 
+              - text: Observability
+    - generic [ref=f13e58]:
+      - paragraph [ref=f13e59]:
+        - generic [ref=f13e60]:
+          - text: Stacks /
+          - link "VAEN4OOVDW" [ref=f13e61] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW
+          - text: / Apps / WAF /
+          - link "Listener" [ref=f13e62] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc
+          - text: /
+          - link "dwvanirajan" [ref=f13e63] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=operational
+          - text: / Security Profiles
+      - generic [ref=f13e64]:
+        - heading "Security Profiles" [level=4] [ref=f13e66]
+        - button "Add Profile" [ref=f13e69] [cursor=pointer]
+      - table [ref=f13e72]:
+        - rowgroup [ref=f13e73]:
+          - row [ref=f13e74]:
+            - columnheader "Profile Name" [ref=f13e75]
+            - columnheader "Profile Id" [ref=f13e76]
+            - columnheader "Status" [ref=f13e77]
+            - columnheader "Priority" [ref=f13e78]
+            - columnheader "Type" [ref=f13e79]
+            - columnheader "Condition" [ref=f13e80]
+            - columnheader "Action" [ref=f13e81]
+        - rowgroup [ref=f13e82]:
+          - row [ref=f13e83]:
+            - cell [ref=f13e84]:
+              - link "DEFAULT" [ref=f13e85] [cursor=pointer]:
+                - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc
+            - cell "s9zt734dwibmfmfc" [ref=f13e86]
+            - cell "MITIGATION" [ref=f13e87]
+            - cell "0" [ref=f13e89]
+            - cell "WEB SERVICE" [ref=f13e90]
+            - 'cell "URI : / Country : ANY Src IP : ANY Dst Port : ANY" [ref=f13e91]': "URI : /Country : ANYSrc IP : ANYDst Port : ANY"
+            - cell "--" [ref=f13e92]

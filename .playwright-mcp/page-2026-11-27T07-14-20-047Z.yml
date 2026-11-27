@@ -1,0 +1,218 @@
+- generic [ref=f12e3]:
+  - navigation [ref=f12e4]:
+    - generic [ref=f12e5]:
+      - link "" [ref=f12e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f12e10]:
+        - listitem [ref=f12e11]:
+          - link [ref=f12e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f12e16]:
+    - complementary [ref=f12e17]:
+      - generic [ref=f12e18]:
+        - generic [ref=f12e19]:
+          - link [ref=f12e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f12e22]
+          - link "" [ref=f12e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f12e25]:
+          - listitem [ref=f12e26]:
+            - link "Back" [ref=f12e27] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=profiles
+              - img [aria-hidden] [ref=f12e28]: 
+              - text: Back
+          - listitem [ref=f12e30]:
+            - link "Settings" [ref=f12e31] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=app_info
+              - img [aria-hidden] [ref=f12e32]: 
+              - text: Settings
+          - listitem [ref=f12e34]:
+            - link "Geo Filtering" [ref=f12e35] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=geo_ip
+              - img [aria-hidden] [ref=f12e36]: 
+              - text: Geo Filtering
+          - listitem [ref=f12e38]:
+            - link "Antivirus" [ref=f12e39] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=antivirus
+              - img [aria-hidden] [ref=f12e40]: 
+              - text: Antivirus
+          - listitem [ref=f12e42]:
+            - link "Bot Protection" [ref=f12e43] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=bot_protection
+              - img [aria-hidden] [ref=f12e44]: 
+              - text: Bot Protection
+          - listitem [ref=f12e46]:
+            - link "Policy" [ref=f12e47] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f12e48]: 
+              - text: Policy
+          - listitem [ref=f12e50]:
+            - link "Rules" [ref=f12e51] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f12e52]: 
+              - text: Rules
+          - listitem [ref=f12e54]:
+            - link "Signatures" [ref=f12e55] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=signatures
+              - img [aria-hidden] [ref=f12e56]: 
+              - text: Signatures
+    - generic [ref=f12e58]:
+      - paragraph [ref=f12e59]:
+        - generic [ref=f12e60]:
+          - text: Stacks /
+          - link "VAEN4OOVDW" [ref=f12e61] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW
+          - text: / Apps / WAF /
+          - link "Listener" [ref=f12e62] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc
+          - text: /
+          - link "dwvanirajan" [ref=f12e63] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=operational
+          - text: /
+          - link "Security Profiles" [ref=f12e64] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=profiles
+          - text: /
+          - link "DEFAULT" [ref=f12e65] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=app_info
+      - generic [ref=f12e66]:
+        - heading "Settings" [level=4] [ref=f12e68]
+        - button "Save Changes" [ref=f12e70] [cursor=pointer]
+      - generic [ref=f12e72]:
+        - generic [ref=f12e73]:
+          - generic [ref=f12e74]:
+            - generic [ref=f12e75]: Operational Mode
+            - paragraph [ref=f12e76]: Specify the security mode.
+          - combobox [ref=f12e78]:
+            - option "BYPASSED"
+            - option "RECORD"
+            - option "MITIGATION" [selected]
+        - generic [ref=f12e79]:
+          - generic [ref=f12e80]:
+            - generic [ref=f12e81]:
+              - generic [ref=f12e82]: Paranoia Level
+              - paragraph [ref=f12e83]: Specify the Paranoia Level
+            - combobox [ref=f12e85]:
+              - option "LOW" [selected]
+              - option "MEDIUM"
+              - option "HIGH"
+              - option "UNDER ATTACK"
+          - generic [ref=f12e86]:
+            - generic [ref=f12e87]:
+              - generic [ref=f12e88]: Enable Signature Validations
+              - paragraph [ref=f12e89]: Specify whether to enable signature validations
+            - generic [ref=f12e90]:
+              - generic:
+                - checkbox [checked] [ref=f12e91]
+                - generic [ref=f12e92] [cursor=pointer]
+          - generic [ref=f12e95]:
+            - generic [ref=f12e96]:
+              - generic [ref=f12e97]: Enable Response inspection
+              - paragraph [ref=f12e98]: Specify whether to enable response inspection
+            - generic [ref=f12e99]:
+              - generic:
+                - checkbox [checked] [ref=f12e100]
+                - generic [ref=f12e101] [cursor=pointer]
+        - generic [ref=f12e104]:
+          - generic [ref=f12e105]:
+            - generic [ref=f12e106]: Application Type
+            - paragraph [ref=f12e107]: Specify the type of application such as WEBSITE / FTP
+          - combobox [ref=f12e109]:
+            - option "WEBSITE"
+            - option "WEB SERVICE" [selected]
+            - option "WEB SOCKET"
+        - generic [ref=f12e110]:
+          - generic [ref=f12e111]:
+            - generic [ref=f12e112]:
+              - generic [ref=f12e113]: Application Framework
+              - paragraph [ref=f12e114]: Specify the framework used for developing the application (if any)
+            - combobox [ref=f12e116]:
+              - option "DRUPAL"
+              - option "WORDPRESS"
+              - option "JOOMLA"
+              - option "LARAVEL"
+              - option "MAGENTO"
+              - option "MEDIAWIKI"
+              - option "MYBB"
+              - option "OSCOMMERCE"
+              - option "PHPBB"
+              - option "PHPMYADMIN"
+              - option "SYMFONY"
+              - option "VBULLETIN"
+              - option "TYPO3"
+              - option "SHARE POINT"
+              - option "SAP"
+              - option "DOMINO"
+              - option "PEOPLE_SOFT"
+              - option "OTHER" [selected]
+          - generic [ref=f12e117]:
+            - generic [ref=f12e118]:
+              - generic [ref=f12e119]: Application Language
+              - paragraph [ref=f12e120]: Specify the programming language in which application is developed
+            - combobox [ref=f12e122]:
+              - option "JAVA"
+              - option "DOT NET"
+              - option "PHP"
+              - option "PYTHON"
+              - option "GO"
+              - option "OTHER" [selected]
+          - generic [ref=f12e123]:
+            - generic [ref=f12e124]:
+              - generic [ref=f12e125]: Application Server
+              - paragraph [ref=f12e126]: Specify the server on which application is running
+            - combobox [ref=f12e128]:
+              - option "IIS"
+              - option "TOMCAT"
+              - option "APACHE"
+              - option "OTHER" [selected]
+          - generic [ref=f12e129]:
+            - generic [ref=f12e130]:
+              - generic [ref=f12e131]: Application Database
+              - paragraph [ref=f12e132]: Specify the database which is being used in the application (if any)
+            - combobox [ref=f12e134]:
+              - option "MYSQL"
+              - option "PGSQL"
+              - option "MSSQL"
+              - option "ORACLE"
+              - option "NOSQL"
+              - option "MONGODB"
+              - option "MSACCESS"
+              - option "DB2"
+              - option "EMC"
+              - option "FIREBIRD"
+              - option "FRONTBASE"
+              - option "HSQLDB"
+              - option "INFORMIX"
+              - option "INGRES"
+              - option "MAXDB"
+              - option "SQLITE"
+              - option "SYBASE"
+              - option "INTERBASE"
+              - option "OTHER" [selected]
+          - generic [ref=f12e135]:
+            - generic [ref=f12e136]:
+              - generic [ref=f12e137]: Application OS
+              - paragraph [ref=f12e138]: Specify the Operating system on which application is running
+            - combobox [ref=f12e140]:
+              - option "WINDOWS"
+              - option "UNIX"
+              - option "OTHER" [selected]
+        - generic [ref=f12e141]:
+          - generic [ref=f12e142]:
+            - generic [ref=f12e143]: User Groups
+            - paragraph [ref=f12e144]: Specify the list of authentication schemes that will be used for this security profile(if any)
+          - generic [ref=f12e145]:
+            - listbox [aria-hidden] [ref=f12e146]
+            - combobox [ref=f12e169] [cursor=pointer]:
+              - list [ref=f12e170]:
+                - listitem [ref=f12e171]:
+                  - searchbox "User Groups" [ref=f12e172]
+        - generic [ref=f12e153]:
+          - generic [ref=f12e154]:
+            - generic [ref=f12e155]: Temporary Blacklist Duration
+            - paragraph [ref=f12e156]: Specify the time for which a malicious IP will be suspended from accessing web resources
+          - generic [ref=f12e158]:
+            - textbox [ref=f12e159]: "0"
+            - generic [ref=f12e160]: Seconds

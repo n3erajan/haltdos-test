@@ -1,0 +1,293 @@
+- generic [ref=f65e3]:
+  - navigation [ref=f65e4]:
+    - generic [ref=f65e5]:
+      - link "" [ref=f65e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f65e10]:
+        - listitem [ref=f65e11]:
+          - link [ref=f65e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f65e16]:
+    - complementary [ref=f65e17]:
+      - generic [ref=f65e18]:
+        - generic [ref=f65e19]:
+          - link [ref=f65e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f65e22]
+          - link "" [ref=f65e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f65e25]:
+          - listitem [ref=f65e26]:
+            - link "Back" [ref=f65e27] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=profiles
+              - img [aria-hidden] [ref=f65e28]: 
+              - text: Back
+          - listitem [ref=f65e30]:
+            - link "Settings" [ref=f65e31] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=app_info
+              - img [aria-hidden] [ref=f65e32]: 
+              - text: Settings
+          - listitem [ref=f65e34]:
+            - link "Geo Filtering" [ref=f65e35] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=geo_ip
+              - img [aria-hidden] [ref=f65e36]: 
+              - text: Geo Filtering
+          - listitem [ref=f65e38]:
+            - link "Antivirus" [ref=f65e39] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=antivirus
+              - img [aria-hidden] [ref=f65e40]: 
+              - text: Antivirus
+          - listitem [ref=f65e42]:
+            - link "Bot Protection" [ref=f65e43] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=bot_protection
+              - img [aria-hidden] [ref=f65e44]: 
+              - text: Bot Protection
+          - listitem [ref=f65e46]:
+            - link "Policy" [ref=f65e47] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f65e48]: 
+              - text: Policy
+          - listitem [ref=f65e50]:
+            - link "Rules" [ref=f65e51] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f65e52]: 
+              - text: Rules
+          - listitem [ref=f65e54]:
+            - link "Signatures" [ref=f65e55] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=signatures
+              - img [aria-hidden] [ref=f65e56]: 
+              - text: Signatures
+    - generic [ref=f65e58]:
+      - paragraph [ref=f65e59]:
+        - generic [ref=f65e60]:
+          - text: Stacks /
+          - link "VAEN4OOVDW" [ref=f65e61] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW
+          - text: / Apps / WAF /
+          - link "Listener" [ref=f65e62] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc
+          - text: /
+          - link "dwvanirajan" [ref=f65e63] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=operational
+          - text: /
+          - link "Security Profiles" [ref=f65e64] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?module=profiles
+          - text: /
+          - link "DEFAULT" [ref=f65e65] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW/adc/listener/jzc3q7xfbcicyzmk?profileId=s9zt734dwibmfmfc&module=app_info
+      - generic [ref=f65e66]:
+        - heading "Signature Status" [level=4] [ref=f65e68]
+        - group [ref=f65e71]:
+          - button "Reset Learning" [ref=f65e72] [cursor=pointer]
+          - button "Deploy Learning" [ref=f65e73] [cursor=pointer]
+      - generic [ref=f65e78]:
+        - generic [ref=f65e80]:
+          - generic [ref=f65e81]: Filter
+          - combobox [ref=f65e82]:
+            - option "All" [selected]
+            - option "Prod"
+            - option "Staged"
+            - option "Auto"
+            - option "Disabled"
+        - generic [ref=f65e84]:
+          - textbox "Enter Rule ID" [ref=f65e85]
+          - button "" [ref=f65e86] [cursor=pointer]
+      - generic [ref=f65e90]:
+        - generic [ref=f65e91]:
+          - heading "Signatures" [level=6] [ref=f65e92]
+          - button "Update Status" [ref=f65e94] [cursor=pointer]
+        - table [ref=f65e96]:
+          - rowgroup [ref=f65e97]:
+            - row [ref=f65e98]:
+              - columnheader [ref=f65e99]:
+                - checkbox [ref=f65e100] [cursor=pointer]
+              - columnheader "Rule Id" [ref=f65e101]
+              - columnheader "Name" [ref=f65e102]
+              - columnheader "Status" [ref=f65e103]
+              - columnheader "# Evaluated" [ref=f65e104]
+              - columnheader "# Triggered" [ref=f65e105]
+              - columnheader "Action" [ref=f65e106]
+          - rowgroup [ref=f65e107]:
+            - row [ref=f65e247]:
+              - cell [ref=f65e109]:
+                - checkbox [ref=f65e110] [cursor=pointer]
+              - cell "001001001" [ref=f65e111]
+              - cell [ref=f65e112]:
+                - 'link "SQL Injection: Libnjection Bypassess" [ref=f65e113] [cursor=pointer]':
+                  - /url: "#"
+              - cell [ref=f65e248]:
+                - combobox [disabled] [ref=f65e115]
+              - cell "0" [ref=f65e116]
+              - cell "0" [ref=f65e117]
+              - cell [ref=f65e118]:
+                - link "" [ref=f65e119] [cursor=pointer]:
+                  - /url: "#"
+            - row [ref=f65e121]:
+              - cell [ref=f65e122]:
+                - checkbox [ref=f65e123] [cursor=pointer]
+              - cell "001001002" [ref=f65e124]
+              - cell [ref=f65e125]:
+                - 'link "SQL Injection: Privilege bypass" [ref=f65e126] [cursor=pointer]':
+                  - /url: "#"
+              - cell "PROD" [ref=f65e127]:
+                - combobox [ref=f65e128]:
+                  - option "PROD" [selected]
+                  - option "STAGED"
+                  - option "AUTO"
+                  - option "DISABLED"
+              - cell "0" [ref=f65e129]
+              - cell "0" [ref=f65e130]
+              - cell [ref=f65e131]:
+                - link "" [ref=f65e132] [cursor=pointer]:
+                  - /url: "#"
+            - row [ref=f65e134]:
+              - cell [ref=f65e135]:
+                - checkbox [ref=f65e136] [cursor=pointer]
+              - cell "001001003" [ref=f65e137]
+              - cell [ref=f65e138]:
+                - 'link "SQL Injection: Reverse Shell" [ref=f65e139] [cursor=pointer]':
+                  - /url: "#"
+              - cell "PROD" [ref=f65e140]:
+                - combobox [ref=f65e141]:
+                  - option "PROD" [selected]
+                  - option "STAGED"
+                  - option "AUTO"
+                  - option "DISABLED"
+              - cell "0" [ref=f65e142]
+              - cell "0" [ref=f65e143]
+              - cell [ref=f65e144]:
+                - link "" [ref=f65e145] [cursor=pointer]:
+                  - /url: "#"
+            - row [ref=f65e147]:
+              - cell [ref=f65e148]:
+                - checkbox [ref=f65e149] [cursor=pointer]
+              - cell "001001004" [ref=f65e150]
+              - cell [ref=f65e151]:
+                - 'link "SQL Injection: convert function" [ref=f65e152] [cursor=pointer]':
+                  - /url: "#"
+              - cell "PROD" [ref=f65e153]:
+                - combobox [ref=f65e154]:
+                  - option "PROD" [selected]
+                  - option "STAGED"
+                  - option "AUTO"
+                  - option "DISABLED"
+              - cell "0" [ref=f65e155]
+              - cell "0" [ref=f65e156]
+              - cell [ref=f65e157]:
+                - link "" [ref=f65e158] [cursor=pointer]:
+                  - /url: "#"
+            - row [ref=f65e160]:
+              - cell [ref=f65e161]:
+                - checkbox [ref=f65e162] [cursor=pointer]
+              - cell "001002001" [ref=f65e163]
+              - cell [ref=f65e164]:
+                - link "Error Based SQLi Order By and Group By" [ref=f65e165] [cursor=pointer]:
+                  - /url: "#"
+              - cell "PROD" [ref=f65e166]:
+                - combobox [ref=f65e167]:
+                  - option "PROD" [selected]
+                  - option "STAGED"
+                  - option "AUTO"
+                  - option "DISABLED"
+              - cell "0" [ref=f65e168]
+              - cell "0" [ref=f65e169]
+              - cell [ref=f65e170]:
+                - link "" [ref=f65e171] [cursor=pointer]:
+                  - /url: "#"
+            - row [ref=f65e173]:
+              - cell [ref=f65e174]:
+                - checkbox [ref=f65e175] [cursor=pointer]
+              - cell "001002002" [ref=f65e176]
+              - cell [ref=f65e177]:
+                - 'link "Error Based SQLi: Information Disclosure" [ref=f65e178] [cursor=pointer]':
+                  - /url: "#"
+              - cell "PROD" [ref=f65e179]:
+                - combobox [ref=f65e180]:
+                  - option "PROD" [selected]
+                  - option "STAGED"
+                  - option "AUTO"
+                  - option "DISABLED"
+              - cell "0" [ref=f65e181]
+              - cell "0" [ref=f65e182]
+              - cell [ref=f65e183]:
+                - link "" [ref=f65e184] [cursor=pointer]:
+                  - /url: "#"
+            - row [ref=f65e186]:
+              - cell [ref=f65e187]:
+                - checkbox [ref=f65e188] [cursor=pointer]
+              - cell "001002003" [ref=f65e189]
+              - cell [ref=f65e190]:
+                - 'link "Error Based SQLi: Unathorized access" [ref=f65e191] [cursor=pointer]':
+                  - /url: "#"
+              - cell "PROD" [ref=f65e192]:
+                - combobox [ref=f65e193]:
+                  - option "PROD" [selected]
+                  - option "STAGED"
+                  - option "AUTO"
+                  - option "DISABLED"
+              - cell "0" [ref=f65e194]
+              - cell "0" [ref=f65e195]
+              - cell [ref=f65e196]:
+                - link "" [ref=f65e197] [cursor=pointer]:
+                  - /url: "#"
+            - row [ref=f65e199]:
+              - cell [ref=f65e200]:
+                - checkbox [ref=f65e201] [cursor=pointer]
+              - cell "001002004" [ref=f65e202]
+              - cell [ref=f65e203]:
+                - link "Error Based SQLi Concatination" [ref=f65e204] [cursor=pointer]:
+                  - /url: "#"
+              - cell "PROD" [ref=f65e205]:
+                - combobox [ref=f65e206]:
+                  - option "PROD" [selected]
+                  - option "STAGED"
+                  - option "AUTO"
+                  - option "DISABLED"
+              - cell "0" [ref=f65e207]
+              - cell "0" [ref=f65e208]
+              - cell [ref=f65e209]:
+                - link "" [ref=f65e210] [cursor=pointer]:
+                  - /url: "#"
+            - row [ref=f65e212]:
+              - cell [ref=f65e213]:
+                - checkbox [ref=f65e214] [cursor=pointer]
+              - cell "001004001" [ref=f65e215]
+              - cell [ref=f65e216]:
+                - 'link "Time Based SQLi: Discovery" [ref=f65e217] [cursor=pointer]':
+                  - /url: "#"
+              - cell "PROD" [ref=f65e218]:
+                - combobox [ref=f65e219]:
+                  - option "PROD" [selected]
+                  - option "STAGED"
+                  - option "AUTO"
+                  - option "DISABLED"
+              - cell "0" [ref=f65e220]
+              - cell "0" [ref=f65e221]
+              - cell [ref=f65e222]:
+                - link "" [ref=f65e223] [cursor=pointer]:
+                  - /url: "#"
+            - row [ref=f65e225]:
+              - cell [ref=f65e226]:
+                - checkbox [ref=f65e227] [cursor=pointer]
+              - cell "001004002" [ref=f65e228]
+              - cell [ref=f65e229]:
+                - 'link "Time Based SQLi: MSSQL" [ref=f65e230] [cursor=pointer]':
+                  - /url: "#"
+              - cell "PROD" [ref=f65e231]:
+                - combobox [ref=f65e232]:
+                  - option "PROD" [selected]
+                  - option "STAGED"
+                  - option "AUTO"
+                  - option "DISABLED"
+              - cell "0" [ref=f65e233]
+              - cell "0" [ref=f65e234]
+              - cell [ref=f65e235]:
+                - link "" [ref=f65e236] [cursor=pointer]:
+                  - /url: "#"
+        - generic [ref=f65e239]:
+          - generic [ref=f65e240]:
+            - button "" [disabled]
+          - generic [ref=f65e241]: Page 1/58 (total 577)
+          - button "" [ref=f65e244] [cursor=pointer]

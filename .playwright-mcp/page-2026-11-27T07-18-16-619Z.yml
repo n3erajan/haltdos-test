@@ -1,0 +1,12 @@
+- generic [ref=f20e2]:
+  - paragraph [ref=f20e4]
+  - group [ref=f20e8]:
+    - generic [ref=f20e9]: Username
+    - textbox [ref=f20e10]
+    - generic [ref=f20e11]: Password
+    - textbox [ref=f20e12]
+    - paragraph [ref=f20e13]:
+      - button "Login" [ref=f20e14]
+  - paragraph [ref=f20e16]:
+    - link "Damn Vulnerable Web Application (DVWA)" [ref=f20e17] [cursor=pointer]:
+      - /url: http://www.dvwa.co.uk/

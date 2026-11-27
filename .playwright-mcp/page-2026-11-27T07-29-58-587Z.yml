@@ -1,0 +1,182 @@
+- generic [ref=f48e3]:
+  - navigation [ref=f48e4]:
+    - generic [ref=f48e5]:
+      - link "" [ref=f48e7] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - list [ref=f48e10]:
+        - listitem [ref=f48e11]:
+          - link [ref=f48e12] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text:    
+  - generic [ref=f48e16]:
+    - complementary [ref=f48e17]:
+      - generic [ref=f48e18]:
+        - generic [ref=f48e19]:
+          - link [ref=f48e20] [cursor=pointer]:
+            - /url: /
+            - img "Haltdos" [ref=f48e22]
+          - link "" [ref=f48e23] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - text: 
+        - list [ref=f48e25]:
+          - listitem [ref=f48e26]:
+            - link "Back" [ref=f48e27] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW
+              - img [aria-hidden] [ref=f48e28]: 
+              - text: Back
+          - listitem [ref=f48e30]:
+            - link "Listeners" [ref=f48e31] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc
+              - img [aria-hidden] [ref=f48e32]: 
+              - text: Listeners
+          - listitem [ref=f48e34]:
+            - link "Incidents" [ref=f48e35] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/incidents
+              - img [aria-hidden] [ref=f48e36]: 
+              - text: Incidents
+          - listitem [ref=f48e38]:
+            - link "Session Table" [ref=f48e39] [cursor=pointer]:
+              - /url: /stack/VAEN4OOVDW/adc/sessions
+              - img [aria-hidden] [ref=f48e40]: 
+              - text: Session Table
+          - listitem [ref=f48e42]:
+            - link "Settings" [ref=f48e43] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f48e44]: 
+              - text: Settings
+          - listitem [ref=f48e46]:
+            - link "Tools" [ref=f48e47] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img [aria-hidden] [ref=f48e48]: 
+              - text: Tools
+    - generic [ref=f48e50]:
+      - paragraph [ref=f48e51]:
+        - generic [ref=f48e52]:
+          - text: Stacks /
+          - link "VAEN4OOVDW" [ref=f48e53] [cursor=pointer]:
+            - /url: /stack/VAEN4OOVDW
+          - text: / Apps / WAF
+      - generic [ref=f48e54]:
+        - heading "Incidents" [level=4] [ref=f48e56]
+        - group [ref=f48e58]:
+          - generic [ref=f48e59]:
+            - checkbox "Auto Refresh" [ref=f48e60]
+            - generic [ref=f48e61] [cursor=pointer]
+            - generic [ref=f48e64]: Auto Refresh
+      - generic [ref=f48e66]:
+        - generic [ref=f48e67]:
+          - generic [ref=f48e68]:
+            - generic [ref=f48e70]:
+              - generic [ref=f48e71]: 
+              - listbox [aria-hidden] [ref=f48e73]
+              - combobox [ref=f48e76] [cursor=pointer]:
+                - list [ref=f48e77]:
+                  - listitem [ref=f48e78]:
+                    - searchbox [ref=f48e79]
+            - generic [ref=f48e80] [cursor=pointer]: 
+          - list [ref=f48e120]:
+            - listitem [ref=f48e121] [cursor=pointer]:
+              - link "66920e4cd0f9647625fb79712cbe5661 dwvanirajan 27-11-2026 13:13:41 +0545 DROP" [ref=f48e124]:
+                - /url: javascript:Incidents.showIncident('0', '66920e4cd0f9647625fb79712cbe5661');
+                - heading "66920e4cd0f9647625fb79712cbe5661" [level=6] [ref=f48e125]
+                - generic [ref=f48e126]: dwvanirajan
+                - generic [ref=f48e127]: 27-11-2026 13:13:41 +0545
+                - generic [ref=f48e128]: DROP
+            - separator [ref=f48e129]
+            - listitem [ref=f48e130] [cursor=pointer]:
+              - link "2fc5bdad762f52b166c695750a2825cf dwvanirajan 27-11-2026 13:13:02 +0545 DROP" [ref=f48e133]:
+                - /url: javascript:Incidents.showIncident('1', '2fc5bdad762f52b166c695750a2825cf');
+                - heading "2fc5bdad762f52b166c695750a2825cf" [level=6] [ref=f48e134]
+                - generic [ref=f48e135]: dwvanirajan
+                - generic [ref=f48e136]: 27-11-2026 13:13:02 +0545
+                - generic [ref=f48e137]: DROP
+            - separator [ref=f48e138]
+            - listitem [ref=f48e139] [cursor=pointer]:
+              - link "b52d54509509b72100478e5a47793988 dwvanirajan 27-11-2026 13:13:02 +0545 DROP" [ref=f48e142]:
+                - /url: javascript:Incidents.showIncident('2', 'b52d54509509b72100478e5a47793988');
+                - heading "b52d54509509b72100478e5a47793988" [level=6] [ref=f48e143]
+                - generic [ref=f48e144]: dwvanirajan
+                - generic [ref=f48e145]: 27-11-2026 13:13:02 +0545
+                - generic [ref=f48e146]: DROP
+            - separator [ref=f48e147]
+            - listitem [ref=f48e148] [cursor=pointer]:
+              - link "c650ebb9490387752647f9443141a287 dwvanirajan 27-11-2026 13:12:34 +0545 DROP" [ref=f48e151]:
+                - /url: javascript:Incidents.showIncident('3', 'c650ebb9490387752647f9443141a287');
+                - heading "c650ebb9490387752647f9443141a287" [level=6] [ref=f48e152]
+                - generic [ref=f48e153]: dwvanirajan
+                - generic [ref=f48e154]: 27-11-2026 13:12:34 +0545
+                - generic [ref=f48e155]: DROP
+            - separator [ref=f48e156]
+            - listitem [ref=f48e157] [cursor=pointer]:
+              - link "89d19aae63025676c9acccc0415f18b9 dwvanirajan 27-11-2026 13:12:34 +0545 DROP" [ref=f48e160]:
+                - /url: javascript:Incidents.showIncident('4', '89d19aae63025676c9acccc0415f18b9');
+                - heading "89d19aae63025676c9acccc0415f18b9" [level=6] [ref=f48e161]
+                - generic [ref=f48e162]: dwvanirajan
+                - generic [ref=f48e163]: 27-11-2026 13:12:34 +0545
+                - generic [ref=f48e164]: DROP
+            - separator [ref=f48e165]
+            - listitem [ref=f48e166] [cursor=pointer]:
+              - link "63c96b4caf63806629518442f326c5d1 dwvanirajan 27-11-2026 13:12:34 +0545 DROP" [ref=f48e169]:
+                - /url: javascript:Incidents.showIncident('5', '63c96b4caf63806629518442f326c5d1');
+                - heading "63c96b4caf63806629518442f326c5d1" [level=6] [ref=f48e170]
+                - generic [ref=f48e171]: dwvanirajan
+                - generic [ref=f48e172]: 27-11-2026 13:12:34 +0545
+                - generic [ref=f48e173]: DROP
+            - separator [ref=f48e174]
+            - listitem [ref=f48e175] [cursor=pointer]:
+              - link "b6c9dc608ea6d0fab4c7a97295b5fa9d dwvanirajan 27-11-2026 13:12:34 +0545 DROP" [ref=f48e178]:
+                - /url: javascript:Incidents.showIncident('6', 'b6c9dc608ea6d0fab4c7a97295b5fa9d');
+                - heading "b6c9dc608ea6d0fab4c7a97295b5fa9d" [level=6] [ref=f48e179]
+                - generic [ref=f48e180]: dwvanirajan
+                - generic [ref=f48e181]: 27-11-2026 13:12:34 +0545
+                - generic [ref=f48e182]: DROP
+            - separator [ref=f48e183]
+            - listitem [ref=f48e184] [cursor=pointer]:
+              - link "7c1cdc9b5c0885a6f202f98cffbd10e1 dwvanirajan 27-11-2026 13:12:12 +0545 DROP" [ref=f48e187]:
+                - /url: javascript:Incidents.showIncident('7', '7c1cdc9b5c0885a6f202f98cffbd10e1');
+                - heading "7c1cdc9b5c0885a6f202f98cffbd10e1" [level=6] [ref=f48e188]
+                - generic [ref=f48e189]: dwvanirajan
+                - generic [ref=f48e190]: 27-11-2026 13:12:12 +0545
+                - generic [ref=f48e191]: DROP
+            - separator [ref=f48e192]
+            - listitem [ref=f48e193] [cursor=pointer]:
+              - link "5de2b8639a0e22e3057c0ed19c7fedfa dwvanirajan 27-11-2026 13:12:12 +0545 DROP" [ref=f48e196]:
+                - /url: javascript:Incidents.showIncident('8', '5de2b8639a0e22e3057c0ed19c7fedfa');
+                - heading "5de2b8639a0e22e3057c0ed19c7fedfa" [level=6] [ref=f48e197]
+                - generic [ref=f48e198]: dwvanirajan
+                - generic [ref=f48e199]: 27-11-2026 13:12:12 +0545
+                - generic [ref=f48e200]: DROP
+            - separator [ref=f48e201]
+            - listitem [ref=f48e202] [cursor=pointer]:
+              - link "a1377a91e46b25094a123637a21f6cdb dwvanirajan 27-11-2026 13:12:12 +0545 DROP" [ref=f48e205]:
+                - /url: javascript:Incidents.showIncident('9', 'a1377a91e46b25094a123637a21f6cdb');
+                - heading "a1377a91e46b25094a123637a21f6cdb" [level=6] [ref=f48e206]
+                - generic [ref=f48e207]: dwvanirajan
+                - generic [ref=f48e208]: 27-11-2026 13:12:12 +0545
+                - generic [ref=f48e209]: DROP
+            - separator [ref=f48e210]
+          - generic [ref=f48e86]:
+            - generic [ref=f48e87]:
+              - button "" [disabled]
+            - generic [ref=f48e90]: Page 1/19 (total 184)
+            - button "" [ref=f48e92] [cursor=pointer]
+        - generic [ref=f48e97]:
+          - generic [ref=f48e99]:
+            - generic [ref=f48e101]:
+              - generic [ref=f48e102]: Date Range
+              - textbox [ref=f48e103]: 11/27/2026 - 11/27/2026
+            - generic [ref=f48e105]:
+              - generic [ref=f48e106]: Category
+              - combobox [ref=f48e107]:
+                - option "ALL" [selected]
+                - option "DROP"
+                - option "RECORD"
+                - option "ERROR"
+                - option "HEALTH"
+                - option "LOG"
+            - generic [ref=f48e109]:
+              - generic [ref=f48e110]: Resource
+              - combobox [aria-hidden] [ref=f48e111]
+              - combobox [ref=f48e114] [cursor=pointer]:
+                - textbox "WAF" [ref=f48e115]
+          - button "Export" [ref=f48e117] [cursor=pointer]
