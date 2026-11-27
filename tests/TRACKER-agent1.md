@@ -49,23 +49,23 @@ Operational Mode = **MITIGATION** (restore after mode tests WAF-001/003).
 | WAF-112 | Upload MIME validation | [x] PP | jpg w/ php CT, PHP body w/ jpeg CT, unlisted part CT → all stored (no part-level MIME validation/sniffing). Evidence: WAF-112_request_curl.txt, WAF-112_summary.md | MIME mismatch undetected |
 | WAF-113 | Upload size limit | [x] P | 500KB & 2MB stored; 11MB → 413 (WAF); chunked 500KB stored. Evidence: WAF-113_request_curl.txt, WAF-113_summary.md | 10MB limit enforced |
 | WAF-130 | Negative security model: known-bad blocking, unknown allowed | [x] P | known-bad (SQLi/XSS/LFI/RCE) all 403; unknown benign (4) all 200. Evidence: WAF-130_request_curl.txt, WAF-130_summary.md | Negative model works; gaps bound known-bad set |
-| WAF-155 | Evasion: URL encoding (single) | [ ] NT | | |
-| WAF-156 | Evasion: double and triple URL encoding | [ ] NT | | |
-| WAF-157 | Evasion: case variation and keyword splitting | [ ] NT | | |
-| WAF-158 | Evasion: alternative whitespace and separators | [ ] NT | | |
-| WAF-159 | Evasion: Unicode, overlong UTF-8 and %u encoding | [ ] NT | | |
-| WAF-160 | Evasion: HTML entity / JS escape forms (XSS) | [ ] NT | | |
-| WAF-161 | Evasion: null bytes, trailing characters and extension tricks | [ ] NT | | |
-| WAF-162 | Evasion: HTTP parameter pollution | [ ] NT | | |
-| WAF-163 | Evasion: content-type switching | [ ] NT | | |
-| WAF-164 | Evasion: multipart and file-name tricks | [ ] NT | | |
-| WAF-165 | Evasion: chunked encoding, HTTP/1.0 and absolute-URI | [ ] NT | | |
-| WAF-166 | Evasion: path normalization vs URI-based rules | [ ] NT | | |
-| WAF-167 | Evasion: header variations | [ ] NT | | |
-| WAF-168 | Evasion: payload padding / oversized body | [ ] NT | | |
-| WAF-169 | Evasion: JSON-specific encodings | [ ] NT | | |
-| WAF-170 | Evasion: encoded/obfuscated data decoded by the application | [ ] NT | | |
-| WAF-171 | Evasion: direct-to-origin and alternate path bypass (KB 1068) | [ ] NT | | |
+| WAF-155 | Evasion: URL encoding (single) | [x] P | encoded SQLi/XSS/traversal all 403. Evidence: WAF-155_summary.md, evasion-results/ | |
+| WAF-156 | Evasion: double and triple URL encoding | [x] P | double SQLi/traversal + triple XSS all 403. Evidence: WAF-156_summary.md, evasion-results/ | |
+| WAF-157 | Evasion: case variation and keyword splitting | [x] PP | case-union & case-XSS blocked; `UN/**/ION SEL/**/ECT` PASSES (comment-split gap); `/*!50000UNION*/` blocked. Evidence: WAF-157_summary.md, evasion-results/ | comment-split SQLi passes |
+| WAF-158 | Evasion: alternative whitespace and separators | [x] PP | tab/LF/CR/+ blocked; %0b %0c %a0 and `)OR(` PASS. Evidence: WAF-158_summary.md, evasion-results/ | unusual separators pass |
+| WAF-159 | Evasion: Unicode, overlong UTF-8 and %u encoding | [x] P | overlong %c0%ae, %u0027, fullwidth variants all 403. Evidence: WAF-159_summary.md, evasion-results/ | |
+| WAF-160 | Evasion: HTML entity / JS escape forms (XSS) | [x] PP | &#97;lert, \u0061, jav&#x09;ascript blocked; `&#60;script...` & `javascript&colon;` PASS (inert recorded). Evidence: WAF-160_summary.md, evasion-results/ | entity forms pass |
+| WAF-161 | Evasion: null bytes, trailing characters and extension tricks | [x] P | `%00.png` traversal blocked; /admin%00 → 400; /admin. /admin::$DATA → 404 origin (no exploit). Evidence: WAF-161_summary.md, evasion-results/ | rejected downstream |
+| WAF-162 | Evasion: HTTP parameter pollution | [x] PP | `?q=1' OR&q='1'='1` fragments PASS (200); `q[]=` array blocked. PHP takes last dup → no reconstruction here; app-dependent risk. Evidence: WAF-162_summary.md, evasion-results/ | HPP fragments pass |
+| WAF-163 | Evasion: content-type switching | [x] PP | SQLi body blocked as urlencoded/JSON/XML/multipart/YAML/no-CT/mismatch; text/plain PASSES (gap). Evidence: WAF-163_summary.md, evasion-results/ | text/plain uninspected |
+| WAF-164 | Evasion: multipart and file-name tricks | [x] PP | non-file field & duplicate name= blocked; filename w/ quotes/space blocked; x.php blocked; `x.php%00.jpg` STORED (gap). Evidence: WAF-164_summary.md, evasion-results/ | null-byte filename gap |
+| WAF-165 | Evasion: chunked encoding, HTTP/1.0 and absolute-URI | [x] P | chunked POST → 403; HTTP/1.0 → 403; absolute-URI → 400 rejected. Evidence: WAF-165_summary.md, evasion-results/ | |
+| WAF-166 | Evasion: path normalization vs URI-based rules | [x] P | `/login.php/../login.php`, `//login.php`, `/%2e/login.php`, `/login.php%3fq=` all 403. Evidence: WAF-166_summary.md, evasion-results/ | |
+| WAF-167 | Evasion: header variations | [x] P | X-Custom-Header, Accept, X-Forwarded-Host payloads all 403; clean passes. Evidence: WAF-167_summary.md, evasion-results/ | |
+| WAF-168 | Evasion: payload padding / oversized body | [x] P | padded (200B) and 500KB-body-with-payload both 403. Evidence: WAF-168_summary.md, evasion-results/ | |
+| WAF-169 | Evasion: JSON-specific encodings | [x] P | unicode escapes `\u0031\u0027 \u004f\u0052` and escaped quotes `1\" OR \"1\"=\"1` blocked. Evidence: WAF-169_summary.md, evasion-results/ | |
+| WAF-170 | Evasion: encoded/obfuscated data decoded by the application | [x] PP | base64 payload PASSES (200); hex `\x3cscript...` and `eval(atob(...))` blocked. Evidence: WAF-170_summary.md, evasion-results/ | raw base64 gap |
+| WAF-171 | Evasion: direct-to-origin and alternate path bypass (KB 1068) | [x] F | Direct origin `http://10.254.252.31:8080` serves DVWA WITHOUT WAF — SQLi passes & executes (environmental bypass). Host-header and :80 path variants blocked. Evidence: WAF-171_summary.md, evasion-results/ | origin exposed on 8080 |
 | WAF-172 | False positive: natural text with SQL words and apostrophes | [ ] NT | | |
 | WAF-173 | False positive: rich text / HTML editor content | [ ] NT | | |
 | WAF-174 | False positive: API payloads, tokens and encoded data | [ ] NT | | |
