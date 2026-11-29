@@ -1,0 +1,8 @@
+HTTP/1.1 426 Upgrade Required
+Date: Sun, 29 Nov 2026 09:37:59 GMT
+Content-Type: text/plain
+Transfer-Encoding: chunked
+Connection: close
+
+Error Code: 426
+Reference Id: 8e7cf257fb2657117b17fb635a29d50d

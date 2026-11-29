@@ -1,0 +1,8 @@
+HTTP/1.1 400 Bad Request
+Date: Sun, 29 Nov 2026 09:33:31 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: close
+X-AGT3-API: 1
+
+{"status":400, "uri":"/api/items","reference":"b51c3733dea1aa1bdae3902058c77ab6"}
