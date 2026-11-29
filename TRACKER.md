@@ -260,31 +260,29 @@ belong to Batch 2 (A3, WAF-197 infra).
 
 ## 5. Draft report (progressive — updated by coordinator after each merge)
 
-### 5.1 Roll-up (Batch 1 completed 2026-11-29; Batch 2 pending)
+### 5.1 Roll-up (FINAL — all batches completed 2026-11-29)
 
 | Section | Total | NT | P | F | PP | NA | Done % |
 |---|---|---|---|---|---|---|---|
 | 9.1 Core WAF Protection | 27 | 0 | 14 | 3 | 9 | 1 | 100% |
 | 9.2 Rules and Custom Policies | 23 | 0 | 12 | 0 | 11 | 0 | 100% |
-| 9.3 Script Security / Traffic Manipulation | 19 | 3 | 3 | 0 | 13 | 0 | 84% |
-| 9.4 Bot Protection | 13 | 1 | 0 | 0 | 12 | 0 | 92% |
+| 9.3 Script Security / Traffic Manipulation | 19 | 0 | 3 | 0 | 16 | 0 | 100% |
+| 9.4 Bot Protection | 13 | 0 | 0 | 0 | 12 | 1 | 100% |
 | 9.5 DDoS and Traffic | 14 | 0 | 3 | 0 | 10 | 1 | 100% |
-| 9.6 API / Web Services | 12 | 4 | 2 | 0 | 6 | 0 | 66% |
-| 9.7 File Upload / Antivirus | 9 | 1 | 3 | 0 | 5 | 0 | 88% |
+| 9.6 API / Web Services | 12 | 0 | 3 | 1 | 8 | 0 | 100% |
+| 9.7 File Upload / Antivirus | 9 | 0 | 3 | 0 | 5 | 1 | 100% |
 | 9.8 SSL/TLS | 12 | 0 | 4 | 0 | 8 | 0 | 100% |
 | 9.9 Advanced Protection | 6 | 0 | 3 | 0 | 3 | 0 | 100% |
-| 9.10 Load Balancing | 9 | 9 | 0 | 0 | 0 | 0 | 0% |
-| 9.11 Monitoring / Integration | 10 | 3 | 4 | 0 | 3 | 0 | 70% |
+| 9.10 Load Balancing | 9 | 0 | 2 | 0 | 6 | 1 | 100% |
+| 9.11 Monitoring / Integration | 10 | 0 | 4 | 0 | 5 | 1 | 100% |
 | 10.1 Evasion | 17 | 0 | 9 | 1 | 7 | 0 | 100% |
 | 10.2 False Positives | 7 | 0 | 4 | 1 | 1 | 1 | 100% |
-| 11 Logging Assessment | 8 | 3 | 3 | 0 | 2 | 0 | 62% |
-| 12 Performance / Availability | 11 | 4 | 2 | 0 | 5 | 0 | 63% |
-| TOTAL | 197 | 28 | 66 | 5 | 95 | 3 | 85% |
+| 11 Logging Assessment | 8 | 0 | 4 | 0 | 4 | 0 | 100% |
+| 12 Performance / Availability | 11 | 1 | 3 | 0 | 7 | 0 | 91% |
+| TOTAL | 197 | 1 | 71 | 6 | 112 | 7 | 99% |
 
-Notes: Batch-2 tests are the 27 remaining NT. WAF-188 is additionally marked NT
-by Agent 3 (mode-switch A/B deferred, shared WAF). WAF-001 finding: baseline
-profile state was RECORD (logged ≠ blocked confirmed). WAF-008: LibInjection
-control absent on Community edition → NA.
+Only WAF-188 (RECORD vs MITIGATION overhead) remains Not Tested — deferred to
+avoid mode-switches on the shared WAF; measurable in a dedicated window.
 
 ### 5.2 Environment facts (recorded during Batch 1)
 
