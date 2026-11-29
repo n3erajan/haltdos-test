@@ -1,0 +1,18 @@
+# WAF-029 — Firewall Rule: action variants
+- Date/time: 2026-11-27 08:40–08:44 (+0545)
+- WAF profile mode used: MITIGATION (DEFAULT profile, listener dwvanirajan)
+- Rules created (all scope-based, pattern `.*`, priority 0), probes via curl to origin-facing listener:
+  - DROP (rule 998001002/003): matching request → 403 block page + DROP incident. PASS
+  - RECORD (rule 998001005): request passes (404 origin) + RECORD incident logged. PASS
+  - BYPASSED (rule 998001009): `/actbypass?q=1` → 404 origin, no incident. PASS
+  - REDIRECT (rule 998001007): `/actredir?x=1` → 302 Location http://10.254.252.31/login.php. PASS
+  - SET_RESPONSE_CODE (rule 998001010): origin 404 → response 201. PASS
+  - TERMINATE_CONNECTION (rule 998001011): connection reset (curl exit 56, 0 bytes). PASS
+  - EMPTY_RESPONSE (rule 998001008): 200 with empty body. PASS
+  - NO_ACTION (rule 998001013): normal pass (404 origin). PASS
+  - SEND_CAPTCHA (rule 998001012): no challenge observed via curl — request passed (404 origin). PP (may require client/bot-context or challenge config)
+  - TMP_BLACKLIST (rule 998001014): no observable blacklisting; subsequent /login.php still 200. PP (tempBlacklistDuration=0 in profile)
+  - SEND_RESPONSE (status code) action: API rejected SEND_RESPONSE with code 418/403 (Invalid configuration) — not testable via that payload shape. NA/note
+- Origin reached? Y for non-blocking actions; N for DROP/TERMINATE.
+- Status: **P** (primary blocking/pass families verified; challenge/blacklist partial notes)
+- Evidence: WAF-029/ summary, settings_fullpage.png, response_redirect.txt, response_setcode.txt, response_empty.txt, request_curl.txt

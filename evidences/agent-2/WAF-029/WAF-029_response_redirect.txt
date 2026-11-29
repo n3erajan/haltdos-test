@@ -1,0 +1,12 @@
+﻿HTTP/1.1 302 Moved Temporarily
+Date: Fri, 27 Nov 2026 08:43:30 GMT
+Content-Type: text/html
+Content-Length: 140
+Connection: close
+Location: http://10.254.252.31/login.php
+
+<html>
+<head><title>302 Found</title></head>
+<body>
+<center><h1>302 Found</h1></center>
+<hr><center>Haltdos</center>

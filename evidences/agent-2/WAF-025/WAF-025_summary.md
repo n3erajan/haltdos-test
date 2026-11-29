@@ -1,0 +1,16 @@
+# WAF-025 — Custom signature via Firewall Rule
+- Date/time: 2026-11-27 08:20–08:39 (local +0545)
+- WAF profile mode used: MITIGATION (DEFAULT profile, listener dwvanirajan)
+- Request(s) sent:
+  - `GET /search?q=forbidden-term` (Host: dvwa.nirajan-paudel.com.np) → **403 Forbidden** (WAF block page, Reference Id b473a2d1…)
+  - `GET /search?q=allowed` → **404** (passed WAF, reached origin — DVWA has no /search page)
+  - Controls: `GET /other?q=allowed` → 404 (outside scope), `POST /search?q=allowed` → 404 (method outside scope)
+- WAF response (status/body/headers): see `WAF-025_response_drop.txt` / `WAF-025_response_pass.txt`
+- Incident (rule ID/name/action/category): rule **998001002** AGT2-WAF025-sig, action **DROP**, category DROP, zone SPECIFIC_ARGS_VAL (variable q, content "forbidden-term"), src 10.254.252.96 — see `WAF-025_incident_drop.png`
+- Origin reached? Y for non-matching (404 from DVWA); N for matching (blocked before origin)
+- Expected vs actual:
+  - Expected: pattern `(?i)forbidden-term` on `/search` GET drops matching, passes non-matching.
+  - Actual A: with **only** Match Condition = Pattern Match + pattern (`forbidden-term` or `(?i)forbidden-term`) and no Rule Conditions, the rule dropped **ALL** GET requests in scope (non-matching included) — pattern field did not gate.
+  - Actual B: with Match Pattern = `.*` + Rule Condition `Argument Value q = Pattern Exists = forbidden-term`, behaviour is correct: `q=forbidden-term` dropped (403 + incident), `q=allowed` passes. Matching is **case-sensitive** (`Forbidden-Term` passed).
+- Status: **PP** (Partially Pass) — enforcement works, but the documented single-field pattern config does not gate; explicit Rule Conditions are required.
+- Notes: Finding — top-level Match Pattern is evaluated against the request path; content-level matching requires Rule Conditions. `(?i)` inline flag produced drop-all behaviour when used alone (no conditions).

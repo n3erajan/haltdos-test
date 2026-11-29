@@ -1,0 +1,16 @@
+﻿=== BYPASS ===
+GET /actbypass?q=1 -> 404 (origin reached, no block)
+=== SET_RESPONSE_CODE ===
+GET /actsetcode -> 201 (origin 404 changed to 201)
+=== TERMINATE_CONNECTION ===
+GET /actterm -> connection reset (curl err 56, 0 bytes)
+=== REDIRECT ===
+GET /actredir?x=1 -> 302 Location http://10.254.252.31/login.php
+=== EMPTY_RESPONSE ===
+GET /actxempty -> 200 empty body
+=== NO_ACTION ===
+GET /actnone -> 404 origin pass
+=== SEND_CAPTCHA ===
+GET /actcap -> 404 origin pass (no challenge triggered)
+=== TMP_BLACKLIST ===
+GET /actbl -> 404 origin pass (no blacklist observed; subsequent /login.php still 200)
