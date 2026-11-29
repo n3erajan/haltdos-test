@@ -30,6 +30,9 @@ policy/signature engines.
 
 ### Batch 2 (requires server / SSH access or extra infrastructure — 27 tests)
 
+Prompts ready in `agent-prompts/batch2-agentN.md`; agents run on branches
+`agent-N-batch2` off `main`.
+
 | Reason | Test IDs |
 |---|---|
 | Origin logs needed to prove blocked/reached | 064, 065, 179, 186 |
@@ -40,7 +43,8 @@ policy/signature engines.
 | Mobile SDK / licensing | 082 |
 | Origin-side performance telemetry (WAF CPU/RAM, origin hits) | 193, 197, 195* |
 
-\* WAF-195 can be partially run in Batch 1 (client-side), full CPU/RAM numbers in Batch 2.
+\* WAF-195 was partially run in Batch 1 (client-side); full CPU/RAM numbers
+belong to Batch 2 (A3, WAF-197 infra).
 
 ## 3. Agent workload
 
@@ -256,40 +260,60 @@ policy/signature engines.
 
 ## 5. Draft report (progressive — updated by coordinator after each merge)
 
-### 5.1 Roll-up
+### 5.1 Roll-up (Batch 1 completed 2026-11-29; Batch 2 pending)
 
 | Section | Total | NT | P | F | PP | NA | Done % |
 |---|---|---|---|---|---|---|---|
-| 9.1 Core WAF Protection | 27 | 27 | 0 | 0 | 0 | 0 | 0% |
-| 9.2 Rules and Custom Policies | 23 | 23 | 0 | 0 | 0 | 0 | 0% |
-| 9.3 Script Security / Traffic Manipulation | 19 | 19 | 0 | 0 | 0 | 0 | 0% |
-| 9.4 Bot Protection | 13 | 13 | 0 | 0 | 0 | 0 | 0% |
-| 9.5 DDoS and Traffic | 14 | 14 | 0 | 0 | 0 | 0 | 0% |
-| 9.6 API / Web Services | 12 | 12 | 0 | 0 | 0 | 0 | 0% |
-| 9.7 File Upload / Antivirus | 9 | 9 | 0 | 0 | 0 | 0 | 0% |
-| 9.8 SSL/TLS | 12 | 12 | 0 | 0 | 0 | 0 | 0% |
-| 9.9 Advanced Protection | 6 | 6 | 0 | 0 | 0 | 0 | 0% |
+| 9.1 Core WAF Protection | 27 | 0 | 14 | 3 | 9 | 1 | 100% |
+| 9.2 Rules and Custom Policies | 23 | 0 | 12 | 0 | 11 | 0 | 100% |
+| 9.3 Script Security / Traffic Manipulation | 19 | 3 | 3 | 0 | 13 | 0 | 84% |
+| 9.4 Bot Protection | 13 | 1 | 0 | 0 | 12 | 0 | 92% |
+| 9.5 DDoS and Traffic | 14 | 0 | 3 | 0 | 10 | 1 | 100% |
+| 9.6 API / Web Services | 12 | 4 | 2 | 0 | 6 | 0 | 66% |
+| 9.7 File Upload / Antivirus | 9 | 1 | 3 | 0 | 5 | 0 | 88% |
+| 9.8 SSL/TLS | 12 | 0 | 4 | 0 | 8 | 0 | 100% |
+| 9.9 Advanced Protection | 6 | 0 | 3 | 0 | 3 | 0 | 100% |
 | 9.10 Load Balancing | 9 | 9 | 0 | 0 | 0 | 0 | 0% |
-| 9.11 Monitoring / Integration | 10 | 10 | 0 | 0 | 0 | 0 | 0% |
-| 10.1 Evasion | 17 | 17 | 0 | 0 | 0 | 0 | 0% |
-| 10.2 False Positives | 7 | 7 | 0 | 0 | 0 | 0 | 0% |
-| 11 Logging Assessment | 8 | 8 | 0 | 0 | 0 | 0 | 0% |
-| 12 Performance / Availability | 11 | 11 | 0 | 0 | 0 | 0 | 0% |
-| TOTAL | 197 | 197 | 0 | 0 | 0 | 0 | 0% |
+| 9.11 Monitoring / Integration | 10 | 3 | 4 | 0 | 3 | 0 | 70% |
+| 10.1 Evasion | 17 | 0 | 9 | 1 | 7 | 0 | 100% |
+| 10.2 False Positives | 7 | 0 | 4 | 1 | 1 | 1 | 100% |
+| 11 Logging Assessment | 8 | 3 | 3 | 0 | 2 | 0 | 62% |
+| 12 Performance / Availability | 11 | 4 | 2 | 0 | 5 | 0 | 63% |
+| TOTAL | 197 | 28 | 66 | 5 | 95 | 3 | 85% |
 
-### 5.2 Environment facts
+Notes: Batch-2 tests are the 27 remaining NT. WAF-188 is additionally marked NT
+by Agent 3 (mode-switch A/B deferred, shared WAF). WAF-001 finding: baseline
+profile state was RECORD (logged ≠ blocked confirmed). WAF-008: LibInjection
+control absent on Community edition → NA.
+
+### 5.2 Environment facts (recorded during Batch 1)
 
 | Item | Value |
 |---|---|
-| Edition (Community / Professional / Enterprise) | TBD |
-| Product version / build | TBD |
-| Deployment | TBD |
-| Licence status | TBD |
-| Add-on modules | TBD |
-| Signature version / last update | TBD |
-| WAF nodes / HA | TBD |
-| Profile Operational Mode baseline | MITIGATION |
+| Edition (Community / Professional / Enterprise) | **Community** (HD-CAN-WAF), 200 Mbps |
+| Product version / build | see `evidences/agent-3/env/system_updates_version.png`, `system_status_summary.png` |
+| Deployment | appliance/VM at 10.254.252.31 (GUI :9000) |
+| Licence status | expiry **20-12-2026** |
+| Add-on modules | none seen (no AV/ML-licensed extras; Learning module present) |
+| Signature version / last update | see WAF-008/WAF-023 evidence |
+| WAF nodes / HA | single node (no HA — E-only) |
+| Listeners | `dwvanirajan` (default, serves requests without matching SNI), `aayushdvwaTest` (SNI `dvwa.aayush-manandhar.com.np`) |
+| Profile Operational Mode baseline | MITIGATION (was RECORD before Agent 1 set it); Paranoia LOW |
 | DVWA security level | Low |
+| Lab client IP as seen by WAF | 10.254.252.151 |
+
+Notable observations to carry into Batch 2 (source: agent trackers/evidence):
+
+- **Config drift between listeners:** default/no-SNI 443 endpoint passed a SQLi
+  probe that is blocked on the aayush listener — verify listener/profile state.
+- **Settings accepted but not observed live** during Batch 1: crawler lists, bot
+  rate limits, IP-prefix blacklists, HTTP/2 ALPN. Batch 2 should verify via GUI
+  + redeploy/restart before judging product failures.
+- **ML/learning:** trigger threshold (100,000 req/URL) unreachable at lab scale —
+  needs long soak or threshold guidance from operator.
+- Batch 1 Fail (5): WAF-020 CSRF not enforced; WAF-016 RFI (blocked by URL
+  whitelist? verify); WAF-017 XXE; WAF-155/157/166 evasion finds — see
+  `evidences/agent-1/` summaries for details.
 
 ### 5.3 Findings register (mirrors §14 of the plan)
 

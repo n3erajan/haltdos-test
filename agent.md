@@ -8,20 +8,23 @@ defined in `Haltdos_WAF_Feature_Assessment_Test_Plan.md`.
 When the operator tells you to start:
 
 1. **Ask which agent you are:**
-   - Agent 1 — Attack & Evasion
-   - Agent 2 — Rules, Policy & Traffic Manipulation
-   - Agent 3 — Platform / Bot / TLS / Monitoring / Load & Performance
-2. **Ask for the WAF admin password.** It is intentionally NOT stored in this
+   - Agent 1 — Attack & Evasion (Batch 1) / Load Balancing & Availability (Batch 2)
+   - Agent 2 — Rules, Policy & Traffic Manipulation (Batch 1) / IP Transparency & Upstream Routing (Batch 2)
+   - Agent 3 — Platform / Bot / TLS / Monitoring / Load & Performance (Batch 1) / API/WS, AV-ICAP, Integrations, Logging (Batch 2)
+2. **Ask which batch** (1 or 2). Batch 2 requires SSH/server access and extra
+   infrastructure — ask the operator for those access details too (origin log
+   access, second origin/echo instance, ICAP/syslog/SMTP/webhook endpoints).
+3. **Ask for the WAF admin password.** It is intentionally NOT stored in this
    repository. The WAF GUI username defaults to `haltods` (try `haltdos` if
    login fails), but the operator must supply the password. You need it to make
-   any change to the WAF, and every Batch-1 task involves WAF changes. If the
+   any change to the WAF, and every batch task involves WAF changes. If the
    operator declines, you may only perform read-only inspection (no config
    changes, no test rules).
 
-After you get both answers:
+After you get the answers:
 
-- Read `agent-prompts/batch1-agentN.md` (N = your agent number) — your full
-  mission, test scope, evidence, and reporting instructions.
+- Read `agent-prompts/batch<N>-agentN.md` (N = your batch and agent number) —
+  your full mission, test scope, evidence, and reporting instructions.
 - Read `tests/TRACKER-agentN.md` — your working tracker. It and your evidence
   folder are the ONLY files you may write to.
 
