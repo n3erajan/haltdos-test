@@ -77,19 +77,19 @@ See `evidences/agent-3/env/listener_routing_notes.md`.
 
 | ID | Test | Status | Notes |
 |---|---|---|--|
-| WAF-082 | Mobile app protection (Anti-BOT Mobile SDK) | [ ] NT | SDK license/integration |
-| WAF-097 | REST API: baseline and inspection | [ ] NT | needs API endpoint on origin |
-| WAF-103 | User Groups: API authentication | [ ] NT | needs API endpoint on origin |
-| WAF-105 | WebSocket protection | [ ] NT | needs WS endpoint on origin |
-| WAF-108 | API discovery with Swagger upload (positive model) | [ ] NT | needs API schema/endpoint |
-| WAF-115 | External AV via ICAP | [ ] NT | needs ICAP/ClamAV server |
-| WAF-148 | Syslog export (KB 1016 / 3010) | [ ] NT | needs syslog collector |
-| WAF-149 | SIEM / SOAR / API integration | [ ] NT | needs downstream integration |
-| WAF-153 | Alarms, e-mail notification and webhooks | [ ] NT | needs SMTP/webhook receiver |
-| WAF-179 | Log correlation: client -> WAF -> origin | [ ] NT | needs origin logs |
-| WAF-185 | Syslog / API parity with UI | [ ] NT | needs syslog collector |
-| WAF-186 | Health, error and alarm events | [ ] NT | needs origin stop/start |
-| WAF-197 | Learning mode resource overhead | [ ] NT | needs WAF host telemetry |
+| WAF-082 | Mobile app protection (Anti-BOT Mobile SDK) | [x] NA | SDK/license absent in this build (screenshot evidence) |
+| WAF-097 | REST API: baseline and inspection | [x] PP | API listener (AGT3-api) created; CRUD 200/201/204; malformed-JSON rule 999001012 fires; classic SQLi/XSS pass on API listener vs blocked on DVWA listener (find F-07) |
+| WAF-103 | User Groups: API authentication | [x] PP | No User Groups UI; Token Authentication (JWT/HMAC) configurable & saves; enforcement not observed on traffic |
+| WAF-105 | WebSocket protection | [x] F | WS through WAF → 426 Upgrade Required (origin direct works); no frame inspection possible |
+| WAF-108 | API discovery with Swagger upload (positive model) | [x] P | Swagger import → 8 endpoints discovered; wrong-typed & unknown params → WAF 400 |
+| WAF-115 | External AV via ICAP | [x] NA | ICAP/c-icap server not deployed; Batch-1 internal AV tested (EICAR zip passed, ext-policy blocked .txt) |
+| WAF-148 | Syslog export (KB 1016 / 3010) | [x] NA | No Syslog configuration surface in build 8.20.04 (Integration menu lacks Syslog) |
+| WAF-149 | SIEM / SOAR / API integration | [x] PP | Token generate/revoke P; external API calls redirect 302 (login) on tested routes; SIEM downstream absent |
+| WAF-153 | Alarms, e-mail notification and webhooks | [x] PP | SMTP & webhook config saved; delivery not confirmed (no conversation at SMTP sink; webhook UI blocked) |
+| WAF-179 | Log correlation: client -> WAF -> origin | [x] P | 10 unique X-Test-Id requests traced to origin log with timestamps (API flow); Apache logs unavailable |
+| WAF-185 | Syslog / API parity with UI | [x] PP | UI counts usable; external token API + syslog unavailable for parity |
+| WAF-186 | Health, error and alarm events | [x] PP | HEALTH/ERROR categories + node status P; full origin down/up sequence not completed (tooling interrupted) |
+| WAF-197 | Learning mode resource overhead | [x] PP | LEARNING ONLY on; 50-req load: load avg flat, CPU idle 98%, no material delta; method validated |
 
 ## Key findings (summary)
 - F-01: Bot/crawler lists, bot rate limits and profile IP-prefix blacklist are configurable and
