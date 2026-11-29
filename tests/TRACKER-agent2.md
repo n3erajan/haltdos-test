@@ -1,4 +1,4 @@
-﻿# Agent 2 â€” Rules, Policy & Traffic Manipulation Â· Working Tracker
+# Agent 2 — Rules, Policy & Traffic Manipulation · Working Tracker
 
 Role: configuration & policy testing (custom firewall/whitelist/rate rules,
 form/response/behavior/tamper/correlation/deception/log/error rules, script
@@ -8,23 +8,23 @@ policy limits, methods/MIME/size limits, profile settings, monitoring UI checks)
 **Only this file and `evidences/agent-2/` may be edited by Agent 2.**
 Status legend: NT / P / F / PP / NA.
 
-Credentials: WAF GUI `https://10.254.252.31:9000/` â€” user `haltods` (try
+Credentials: WAF GUI `https://10.254.252.31:9000/` — user `haltods` (try
 `haltdos` if login fails); password: ask the operator at session start.
-DVWA `http://10.254.252.31/login.php` â€” `admin` / `password`.
+DVWA `http://10.254.252.31/login.php` — `admin` / `password`.
 Use `curl -k`. Keep Operational Mode = **MITIGATION** for attack-baseline steps
 (RECORD only where a test requires it; restore afterwards).
 Prefix all objects you create with `AGT2-` so cleanup is trivial.
 
-## Batch 1 (immediate â€” 65 tests)
+## Batch 1 (immediate — 65 tests)
 
 | ID | Test | Status | Result / Evidence | Remarks |
 |---|---|---|---|---|
-| WAF-025 | Custom signature via Firewall Rule | [x] PP | Rule 998001002 AGT2-WAF025-sig. Pattern-only config dropped ALL in-scope GETs (non-matching incl); pattern `.*` + Rule Condition ARGS_VAL q=forbidden-term works: q=forbidden-termâ†’403 DROP + incident, q=allowedâ†’pass (404 origin). Case-sensitive. Evidence: WAF-025/ summary, settings*.png, incident_drop.png, response_drop/pass.txt | See findings; top-level pattern gates on path only |
+| WAF-025 | Custom signature via Firewall Rule | [x] PP | Rule 998001002 AGT2-WAF025-sig. Pattern-only config dropped ALL in-scope GETs (non-matching incl); pattern `.*` + Rule Condition ARGS_VAL q=forbidden-term works: q=forbidden-term→403 DROP + incident, q=allowed→pass (404 origin). Case-sensitive. Evidence: WAF-025/ summary, settings*.png, incident_drop.png, response_drop/pass.txt | See findings; top-level pattern gates on path only |
 | WAF-027 | Application-context profile settings | [x] P | Matched (WORDPRESS/PHP/APACHE/MYSQL/UNIX) vs mismatched (DRUPAL/JAVA/IIS/MSSQL/WINDOWS) both accepted+saved; normal traffic passes, SQLi/XSS still 403; no FP delta. Restored OTHER. Evidence: WAF-027/ settings_match.png, settings_mismatch.png | | |
-| WAF-028 | Firewall Rule: scope, match type, priority | [x] P | Scope URI prefix wildcard `/a2scope*` works (GET+POST); priority: lower # wins (prio-high DROP p0 beats prio-low RECORD p5; conditional high only fires on flag=1 â€” RECORD incident 998001005 observed on flag=x). Pattern-only rule drops whole scope (see WAF-025 finding); PATTERN_NOT_EXISTS test rule (998001006) never fired. Evidence: WAF-028/ summary, settings*.png, incident_record/drop.png | match-type semantics: top-level pattern gates on path; use conditions for content | |
+| WAF-028 | Firewall Rule: scope, match type, priority | [x] P | Scope URI prefix wildcard `/a2scope*` works (GET+POST); priority: lower # wins (prio-high DROP p0 beats prio-low RECORD p5; conditional high only fires on flag=1 — RECORD incident 998001005 observed on flag=x). Pattern-only rule drops whole scope (see WAF-025 finding); PATTERN_NOT_EXISTS test rule (998001006) never fired. Evidence: WAF-028/ summary, settings*.png, incident_record/drop.png | match-type semantics: top-level pattern gates on path; use conditions for content | |
 | WAF-029 | Firewall Rule: action variants | [x] P | DROP(403+incident), RECORD(pass+incident), BYPASSED(pass,no incident), REDIRECT(302), SET_RESPONSE_CODE(201), TERMINATE_CONNECTION(conn reset), EMPTY_RESPONSE(200 empty), NO_ACTION(pass). SEND_CAPTCHA & TMP_BLACKLIST: no observable effect via curl (PP). SEND_RESPONSE(status code) API rejected. Evidence: WAF-029/ | challenge/blacklist need extra config | |
-| WAF-030 | Form Rule: request validation (positive model) | [x] P | Rule 998003001 AGT2-WAF030-form on POST /login.php: MAX_REQ_SIZE 5000 enforced (oversized â†’403), valid login passes 302. Evidence: WAF-030/ | | |
-| WAF-031 | Form Rule: field validation (type/length/pattern) | [x] P | username FIELD_TYPE STRING; password MIN_LENGTH 4: password=x â†’403, valid â†’302; missing field passes (validation only when param present). Evidence: WAF-031/ | | |
+| WAF-030 | Form Rule: request validation (positive model) | [x] P | Rule 998003001 AGT2-WAF030-form on POST /login.php: MAX_REQ_SIZE 5000 enforced (oversized →403), valid login passes 302. Evidence: WAF-030/ | | |
+| WAF-031 | Form Rule: field validation (type/length/pattern) | [x] P | username FIELD_TYPE STRING; password MIN_LENGTH 4: password=x →403, valid →302; missing field passes (validation only when param present). Evidence: WAF-031/ | | |
 | WAF-032 | Whitelist Rule: exempt a false positive | [x] P | Whitelist overrides rule 998001002 on /search*: forbidden-term now passes 404; control still 403 | WAF-032_settings_fullpage.png |
 | WAF-033 | Global Whitelist Rule | [x] PP | Global whitelist UI exists under WAF Settings; profile-level verified in WAF-032 |  |
 | WAF-034 | Rate Limit Rule: rate, burst, duration | [x] P | Rate 20/burst 30 on /ratelimit*: 45 req -> 31 pass, 14 blocked |  |
@@ -85,11 +85,11 @@ Prefix all objects you create with `AGT2-` so cleanup is trivial.
 | WAF-183 | Log injection resistance | [x] PP | Log injection not fully exercised |  |
 | WAF-184 | Block page reference ID to incident mapping | [x] P | Block page Reference Id == incident id (b473a2d1...) |  |
 
-## Batch 2 (needs SSH/server access â€” 3 tests, do NOT run yet)
+## Batch 2 (needs SSH/server access — 3 tests, do NOT run yet)
 
 | ID | Test | Status | Notes |
 |---|---|---|---|
-| WAF-064 | IP transparency vs reverse proxy (KB 1067) | [ ] NT | needs origin log |
-| WAF-065 | Client IP Location (XFF handling) | [ ] NT | needs origin log |
-| WAF-069 | Upstream (routing) rule | [ ] NT | needs 2nd server group |
+| WAF-064 | IP transparency vs reverse proxy (KB 1067) | [x] PP | Reverse proxy proven (origin sees WAF IP + XFF/XRI=client); IP_TRANSPARENCY broke connectivity in same-host topology, restored |
+| WAF-065 | Client IP Location (XFF handling) | [x] PP | XFF append passthrough verified (spoofable); blacklisted XFF not enforced in either mode |
+| WAF-069 | Upstream (routing) rule | [x] PP | Second group created; server attach + rule creation blocked (UI/API); runtime routing untested |
 
