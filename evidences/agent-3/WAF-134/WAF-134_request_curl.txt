@@ -1,0 +1,8 @@
+WAF-134 — Application-specific policies (GUI test)
+
+Console URL used:
+  https://10.254.252.31:9000/stack/VAEN4OOVDW/adc/listener/ohgfgfwv122xpdqi?profileId=esolvepve6n6ov4i&module=app_info
+
+Application Type options exposed: WEBSITE | WEB SERVICE | WEB SOCKET
+DEFAULT profile type: WEB SERVICE (selected)
+Created WEBSITE profile: AGT3-website-profile (URI /agt3site*)

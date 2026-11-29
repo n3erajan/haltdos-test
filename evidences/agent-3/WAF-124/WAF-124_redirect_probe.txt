@@ -1,0 +1,5 @@
+TLS protocol probe (INTERMEDIATE profile): tls1.0=200 tls1.1=200 tls1.2=200 tls1.3=200
+TLS protocol probe (MODERN profile): tls1.0=000 tls1.1=200 tls1.2=200 tls1.3=200
+ALPN probe: http/1.1 only (no h2) - also with enableHttp2=true
+HTTP->HTTPS redirect: none (http returns 200, empty redirect_url)
+HTTPS SQLi probe: 200

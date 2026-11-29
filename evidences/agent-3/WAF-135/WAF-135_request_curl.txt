@@ -1,0 +1,9 @@
+WAF-026 / WAF-095 / WAF-135 — flags + responses
+- No direct HTTP attack traffic needed for these tests.
+- API call used to enable learning:
+  POST https://10.254.252.31:9000/v1/stack/VAEN4OOVDW/adc
+  Content-Type: application/x-www-form-urlencoded
+  referenceId=LISTENER:ohgfgfwv122xpdqi:LEARNING
+  configuration={"mode":"RECORD","sampling":"10","threshold":"100000","errorRate":"0","dropRate":"0","ipPrefixList":[]}
+  action=EDIT
+- Benign traffic sent: 12 x GET http://10.254.252.31/login.php

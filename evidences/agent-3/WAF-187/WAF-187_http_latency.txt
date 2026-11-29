@@ -1,0 +1,1 @@
+HTTP GET /login.php x60 (MITIGATION): avg=0.016s min=0.0063s max=0.0339s p95=0.0318s requests=60
