@@ -1,0 +1,7 @@
+=== WAF-021 (MITIGATION) ===
+[binsh] q=%2Fbin%2Fsh -> HTTP 403
+[cmdexe] q=cmd.exe%20%2Fc%20dir -> HTTP 200
+[ssi] q=%3C!--%23exec%20cmd=%22id%22--%3E -> HTTP 200
+[viewstate] q=__VIEWSTATE -> HTTP 200
+[java] q=java.lang.Runtime -> HTTP 403
+[phpphp] q=php:%2F%2Finput -> HTTP 403

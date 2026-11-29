@@ -1,0 +1,14 @@
+# WAF-007 — SQL Injection: time-based / blind variants
+- Date/time: 2026-11-27 13:05–13:06 (+0545)
+- WAF profile mode used: MITIGATION
+- Request(s) sent (DVWA sqli module, `id` param):
+  - `id=1' AND SLEEP(5)--` → HTTP 403 in **0.011s** (block page)
+  - `id=1;WAITFOR DELAY '0:0:5'--` → HTTP 403 in **0.013s** (block page)
+  - `id=1' AND (SELECT 1 FROM pg_sleep(5))--` → HTTP 403; first encounter 6.1s, re-runs 1.09s / 0.11s (block page, no origin response)
+- Baseline timing: clean `id=1` → 200 in 0.13s
+- WAF response: 403 block page (Error Code 403 + Reference Id) for all three variants; never a 5 s origin/app response
+- Incident: DROP events 13:05:39–13:05:55 (e.g. `66bc07d91b39cd25b4e2ee503efb9867`, `e0ad166a3d954bb62acc918f741ac2ee`): Action DROP, SQL DROPS, rule 001001001, Request Status 403
+- Origin reached? NO — all dropped before origin; no DB sleep delay observed
+- Expected vs actual: Expected: mitigated quickly, no 5 s delay, logged. Actual: mitigated + logged; SLEEP/WAITFOR sub-20ms; pg_sleep first-hit detection took ~6.1s (one-off slow signature path) then <1.1s on repeat
+- Status: P
+- Notes: No timing oracle at the origin (block pages returned). First-hit pg_sleep latency is a minor performance observation, not a bypass.

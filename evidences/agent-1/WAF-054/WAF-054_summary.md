@@ -1,0 +1,17 @@
+# WAF-054 — Script injection detection in requests (signature-level)
+- Date/time: 2026-11-27 13:27 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (`<script>alert(1)</script>` unless noted):
+  - Query `?q=<script>alert(1)</script>` → 403 block
+  - Form body `q=<script>alert(1)</script>` → 403 block
+  - JSON string `{"q":"<script>alert(1)</script>"}` → 403 block
+  - Multipart field `q=<script>alert(1)</script>` → 403 block
+  - Cookie `sess=<script>alert(1)</script>` → 403 block
+  - `?href=javascript:alert(1)` → 403 block
+  - HTML entity `?q=&lt;script&gt;` (inert) → **403 block (false positive)**; plain word `?q=script` → 200 pass
+- WAF response: active script content blocked in every tested location; inert entity-encoded text also blocked
+- Incident: DROP events at 13:27:30/33 (XSS DROPS family)
+- Origin reached? Active forms no; entity probe blocked too
+- Expected vs actual: Expected: active script mitigated in all inspected locations; encoded inert text allowed. Actual: active script blocked everywhere; encoded inert text is BLOCKED (FP)
+- Status: PP
+- Notes: False positive on `&lt;script&gt;` (entity-encoded) — relevant to WAF-173 (rich text / HTML editor content).

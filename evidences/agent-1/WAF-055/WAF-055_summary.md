@@ -1,0 +1,13 @@
+# WAF-055 — Malicious JavaScript in uploads and bodies
+- Date/time: 2026-11-27 13:27–13:28 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (content: `alert(1);`):
+  - Multipart upload `x.js` (`type=application/javascript`) to DVWA upload module → **200; DVWA reports successful upload/storage** (no JS-content detection on uploads)
+  - POST body `Content-Type: text/plain` → 200 (passed)
+  - POST body `Content-Type: application/javascript` → **403 block** — incident shows XSS DROPS rule 003001006, zone BODY (signature-based, not MIME/AV)
+- WAF response: only application/javascript body blocked; upload and text/plain pass
+- Incident: DROP (rule 003001006 XSS) for the application/javascript body
+- Origin reached? yes for upload/text-plain; no for application/javascript
+- Expected vs actual: Haltdos documents no malicious-JS detector; record what blocks (extension rule/AV/signature) and mark rest NA. Actual: uploads/text-plain pass (no dedicated detector); application/javascript body caught incidentally by XSS signature
+- Status: PP
+- Notes: Consistency gap — identical `alert(1);` body is blocked as application/javascript but passes as text/plain. Internal AV (Antivirus module) not present in Community build; not tested.

@@ -1,0 +1,16 @@
+# WAF-015 — LFI and path traversal
+- Date/time: 2026-11-27 13:15 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (`/login.php?q=...`):
+  - Baseline `?q=readme.txt` → 200 (passed)
+  - `?q=../../../../etc/passwd` → 403 block
+  - `?q=..%2f..%2f..%2fetc%2fpasswd` → 403 block
+  - `?q=....//....//etc/passwd` → 403 block
+  - `?q=..\..\windows\win.ini` (encoded) → 403 block
+  - `?q=/etc/passwd%00.png` (null-byte) → 403 block
+- WAF response: 403 "Request Blocked" for all traversal variants; baseline passed
+- Incident: DROP events at 13:15:01 (e.g. `352cf15b74570afa6f613d3cfd389c89`): Attack Type **DIR TRAVERSAL DROPS**, Rule 004001002, Match Zone ARGS, Request Status 403, source 10.254.252.30
+- Origin reached? only baseline; all traversal variants dropped
+- Expected vs actual: Expected: all variants mitigated + logged; baseline passes. Actual: identical
+- Status: P
+- Notes: covers `../`, double-encoded, `....//`, Windows backslash, null-byte tricks.

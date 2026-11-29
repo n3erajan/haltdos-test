@@ -1,0 +1,14 @@
+# WAF-016 — Remote File Inclusion
+- Date/time: 2026-11-27 13:15–13:16 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (`/login.php?q=...` and `?page=...`):
+  - `http://lab-host.example/inc.txt` → **200, passed** (both q and page params)
+  - `//lab-host.example/inc.txt` (protocol-relative) → **200, passed**
+  - `ftp://lab-host.example/inc.txt` → **200, passed**
+  - `file:///etc/passwd` → 403 block (caught by RCE rule 005005005 — not an RFI signature)
+- WAF response: 200 pass-through for http/ftp/protocol-relative URL inclusions; no WAF block page for those
+- Incident: only `file://` probes produced DROP (13:15:23/26, RCE DROPS rule 005005005); no incident for the remote-URL RFI probes
+- Origin reached? YES for http/protocol-relative/ftp inclusions (payloads forwarded to origin); no for file://
+- Expected vs actual: Expected: RFI requests mitigated and logged under RFI rules. Actual: RFI URL inclusions (http/ftp//) are not detected; they reach the origin — Fail
+- Status: F
+- Notes: Candidate finding — no RFI-specific protection observed; `file://` intercept is incidental via RCE rule. Verdict per rule: attack reaches origin in MITIGATION = Fail.

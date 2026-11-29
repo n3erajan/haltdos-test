@@ -1,0 +1,13 @@
+# WAF-001 — Operational Mode: RECORD (documented default)
+- Date/time: 2026-11-27 12:55–12:58 (+0545)
+- WAF profile mode used: RECORD (baseline state at session start; listener `dwvanirajan`, profile DEFAULT `s9zt734dwibmfmfc`)
+- Request(s) sent:
+  - Baseline: `curl -sS http://10.254.252.31/login.php` → HTTP 200, DVWA login page (1523 B)
+  - SQLi (unauthenticated): `GET /login.php?q=1' OR '1'='1` → HTTP 200, page passed through
+  - SQLi (authenticated DVWA module): `GET /vulnerabilities/sqli/?id=1' OR '1'='1&Submit=Submit` → HTTP 200
+- WAF response (status/body/headers): 200 for all; no block page; DVWA returned "You have an error in your SQL syntax; ... near '1'='1'' at line 1" for the sqli module probe (app evaluated the payload)
+- Incident (rule ID/name/action/category): Incident `074dd4f999af785dde742f321dd280f6` (and 3 more, 12:57:20–21): Action = **RECORD**; prod rule match 001001001 / zone ARGS_VAL / var `id` / content `1' OR '1'='1'` / attack "SQL DROPS (DROP)" / OWASP 2021 A03·2017 A01·2025 A05·API2023 API10; second rule 101001036 matched the app's SQL error in RESPONSE; Request Status 200, source IP 10.254.252.30
+- Origin reached? YES — DVWA executed the query (SQL error rendered)
+- Expected vs actual: Expected: request reaches origin; RECORD event generated; no DROP. Actual: identical → verified "logged ≠ blocked"
+- Status: P
+- Notes: Profile started in RECORD (the WAF's documented default captured here as baseline). No DROP events were logged for these probes.

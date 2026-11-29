@@ -1,0 +1,13 @@
+# WAF-011 — Stored XSS: submit then retrieve
+- Date/time: 2026-11-27 13:14 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (DVWA `/vulnerabilities/xss_s/`, session-authenticated):
+  - Benign comment POST (`txtName=hello&mtxMessage=hello`) → 200; comment stored (visible on reload: `hello` present in guestbook)
+  - Malicious comment POST (`mtxMessage=<script>alert('stored')</script>`) → **403 block** (WAF block page, text variant: "Error Code: 403 / Reference Id")
+  - Reload of comments page after malicious POST → `alert('stored')` **absent** from HTML (nothing stored/rendered)
+- WAF response: benign 200 stored; malicious 403 blocked
+- Incident: DROP logged for the blocked submission (403 response, block page with Reference Id)
+- Origin reached? benign yes; malicious no
+- Expected vs actual: Expected: malicious submission mitigated, nothing stored; benign works. Actual: identical
+- Status: P
+- Notes: Stored-XSS attempt is stopped at submit time (request-phase signature), so the app never persists it. Response-side inspection also enabled but not needed here.

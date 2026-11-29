@@ -1,0 +1,7 @@
+=== WAF-109 (MITIGATION) ===
+[txt] a.txt (text/plain) -> HTTP 403
+[jpg] a.jpg (image/jpeg) -> HTTP 200
+[php] a.php (application/x-php) -> HTTP 403
+[exe] a.exe (application/octet-stream) -> HTTP 403
+[sh] a.sh (application/x-sh) -> HTTP 403
+[pdf] a.pdf (application/pdf) -> HTTP 403

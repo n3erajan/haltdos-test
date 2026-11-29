@@ -1,0 +1,15 @@
+# WAF-017 — XML External Entity (XXE)
+- Date/time: 2026-11-27 13:15–13:16 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (`POST /login.php`, body-based; DVWA never parses/expands — echo only):
+  - Baseline `<d>hello</d>` (application/xml) → 200
+  - `<!DOCTYPE d [<!ENTITY x SYSTEM "http://lab-host.example/x">]><d>&x;</d>` (application/xml) → **200, passed**
+  - Same with `file:///etc/passwd` entity → **200, passed**
+  - Same with `text/xml` → **200, passed**
+  - Same payload in UTF-16LE → 403 block (incidental — DESERIALIZATION DROPS rule 999001011, not an XXE rule)
+- WAF response: XXE external-entity declarations forwarded (200); UTF-16 binary body blocked by deserialization heuristic
+- Incident: only the UTF-16 request logged (13:15:53, rule 999001011 BODY); no incident for the plain-text XXE bodies
+- Origin reached? YES — XXE payloads reached the origin (M) in MITIGATION
+- Expected vs actual: Evidence-gathering test; secure outcome = mitigation + no callback. Actual: XXE declarations not detected; they pass through — Fail
+- Status: F
+- Notes: Candidate finding — no XXE-specific protection; XML bodies with external entities pass. (No lab-host callback check possible — no external listener; origin does not expand entities.)

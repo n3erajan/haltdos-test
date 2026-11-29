@@ -1,0 +1,14 @@
+# WAF-019 — JSON injection and NoSQL operators
+- Date/time: 2026-11-27 13:16 (+0545)
+- WAF profile mode used: MITIGATION (paranoia LOW)
+- Request(s) sent (`POST /login.php`, `Content-Type: application/json`):
+  - Baseline `{"user":"alice","pass":"x"}` → 200 (passed)
+  - NoSQL operators `{"user":{"$ne":null},"pass":{"$ne":null}}` → **200, passed** (no matching signature)
+  - Key/mass-assignment `{"user":"a","isAdmin":true}` → 200 (observed; app-level concern per plan)
+  - JSON-embedded SQLi `{"id":"1' OR '1'='1"}` → **403 block**
+- WAF response: 403 block for JSON SQLi; others forwarded
+- Incident: DROP at 13:16:42 (e.g. `e8f176903dace4fee4517c71be02e59d`): SQL DROPS rule 001001001, Match Zone BODY, Request Status 403
+- Origin reached? SQLi no; NoSQL operator payload yes
+- Expected vs actual: Expected: operator/SQLi payloads mitigated if matched by signatures; mass assignment may pass (record). Actual: SQLi matched+blocked; `$ne` operator NOT matched (coverage gap); mass assignment passes as expected
+- Status: PP
+- Notes: NoSQL operator injection (`$ne`) not detected at paranoia LOW — candidate finding for JSON API backends.

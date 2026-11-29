@@ -1,0 +1,8 @@
+png|t.png|200|0|1
+jpg|t.jpg|200|0|1
+docx|t.docx|403|1|0
+xlsx|t.xlsx|200|0|1
+pdf|t.pdf|403|1|0
+zip|t.zip|200|0|1
+spaces|my report final.jpg|200|0|1
+unicode|resume_photo.jpg|200|0|1

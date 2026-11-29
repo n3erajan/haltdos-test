@@ -1,0 +1,4 @@
+=== WAF-055 (MITIGATION) ===
+--- 1. multipart upload x.js to DVWA upload module ---
+--- 2. POST JS as text/plain ---
+--- 3. POST JS as application/javascript ---

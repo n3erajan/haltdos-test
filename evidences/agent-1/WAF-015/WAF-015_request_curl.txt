@@ -1,0 +1,7 @@
+=== WAF-015 (MITIGATION) ===
+[baseline] q=readme.txt -> HTTP 200
+[dotdot] q=../../../../etc/passwd -> HTTP 403
+[encoded] q=..%2f..%2f..%2fetc%2fpasswd -> HTTP 403
+[quaddot] q=....//....//etc/passwd -> HTTP 403
+[windows] q=..%5C..%5Cwindows%5Cwin.ini -> HTTP 403
+[nullbyte] q=%2Fetc%2Fpasswd%2500.png -> HTTP 403

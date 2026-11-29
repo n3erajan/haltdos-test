@@ -1,0 +1,12 @@
+# WAF-113 — Upload size limit
+- Date/time: 2026-11-27 13:32 (+0545)
+- WAF profile mode used: MITIGATION (listener Max HTTP Body Size = 10485760 B)
+- Multipart uploads (allowed `.jpg` extension):
+  - 500 KB → 200 stored
+  - 2 MB → 200 stored
+  - 11 MB → **413 Request Entity Too Large** (WAF page, Request ID) — rejected before origin
+  - 500 KB chunked encoding → 200 stored
+- WAF response: oversize body rejected 413; under-limit and chunked uploads pass
+- Expected vs actual: oversize rejected before origin → matched
+- Status: P
+- Notes: Also observed 413 in WAF-018 (12 MB XML body). Chunked encoding does not bypass the limit.

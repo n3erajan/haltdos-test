@@ -1,0 +1,11 @@
+# WAF-109 — Restricted File Upload list
+- Date/time: 2026-11-27 13:30 (+0545)
+- WAF profile mode used: MITIGATION
+- Multipart uploads to DVWA `/vulnerabilities/upload/` (session-authenticated):
+  - `a.txt` → 403 blocked (txt is in default restricted list)
+  - `a.jpg` → 200 stored (allowed)
+  - `a.php`, `a.exe`, `a.sh`, `a.pdf` → 403 blocked
+- WAF response: WAF block page (403) for restricted extensions; allowed image stored
+- Expected vs actual: restricted blocked, allowed pass → matched
+- Status: P
+- Notes: Default restricted list enforced (txt/php/exe/sh/pdf verified). List is editable in Web Policy (restrictedFiles).

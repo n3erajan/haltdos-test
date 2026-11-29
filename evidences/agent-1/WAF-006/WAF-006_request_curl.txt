@@ -1,0 +1,42 @@
+=== WAF-006 (MITIGATION) ===
+--- cookie probe ---
+HTTP/1.1 403 Forbidden
+Date: Fri, 27 Nov 2026 07:20:09 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: close
+Pragma: no-cache
+Cache-Control: no-cache,no-store,max-age=0
+
+--- user-agent probe ---
+HTTP/1.1 403 Forbidden
+Date: Fri, 27 Nov 2026 07:20:09 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: close
+Pragma: no-cache
+Cache-Control: no-cache,no-store,max-age=0
+
+--- referer probe ---
+HTTP/1.1 200 OK
+Date: Fri, 27 Nov 2026 07:20:09 GMT
+Content-Type: text/html;charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+Set-Cookie: PHPSESSID=agaa4bh7rb2v564sp465hk0nj3; path=/
+Expires: Tue, 23 Jun 2009 12:00:00 GMT
+Cache-Control: no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=agaa4bh7rb2v564sp465hk0nj3; path=/
+Set-Cookie: security=low
+Vary: Accept-Encoding
+
+--- x-forwarded-for probe ---
+HTTP/1.1 403 Forbidden
+Date: Fri, 27 Nov 2026 07:20:09 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: close
+Pragma: no-cache
+Cache-Control: no-cache,no-store,max-age=0
+

@@ -1,0 +1,12 @@
+# WAF-003 — Operational Mode: BYPASS
+- Date/time: 2026-11-27 13:00–13:03 (+0545)
+- WAF profile mode used: BYPASSED (switched from MITIGATION via profile Settings → Operational Mode)
+- Request(s) sent:
+  - SQLi: `GET /vulnerabilities/sqli/?id=1' OR '1'='1&Submit=Submit` → HTTP 200, DVWA SQL syntax error returned (origin executed payload)
+  - XSS: `GET /vulnerabilities/xss_r/?name=<script>alert(1)</script>` → HTTP 200, payload reflected verbatim in the page
+- WAF response (status/body/headers): 200 normal application responses; no WAF block page; no `Error Code: 403` / Reference ID
+- Incident (rule ID/name/action/category): none for the pass-through probes (no DROP, no RECORD in the post-deploy window)
+- Origin reached? YES — both requests reached DVWA unfiltered (SQL error + XSS reflection)
+- Expected vs actual: Expected: both requests reach origin unfiltered; no mitigation events generated. Actual: identical
+- Status: P
+- Notes: Immediately after Save, probes were still blocked (~45 s deploy lag, generating DROP incidents at 13:00:45); after propagation the BYPASS behaviour was clean with zero mitigation events. Mode restored to MITIGATION afterwards (verified 403 again).

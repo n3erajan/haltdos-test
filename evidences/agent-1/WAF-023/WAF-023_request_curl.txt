@@ -1,0 +1,6 @@
+=== WAF-023 (MITIGATION) ===
+--- Log4Shell JNDI (CVE-2021-44228) in UA ---
+--- ShellShock (CVE-2014-6271) in UA ---
+--- Struts2 OGNL (CVE-2017-5638) in Content-Type ---
+--- Spring4Shell (CVE-2022-22965) marker ---
+--- CVE-2021-41773 (Apache path traversal) ---
