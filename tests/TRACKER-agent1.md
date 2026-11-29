@@ -78,14 +78,14 @@ Operational Mode = **MITIGATION** (restore after mode tests WAF-001/003).
 
 | ID | Test | Status | Notes |
 |---|---|---|---|
-| WAF-136 | Health monitors: all types | [ ] NT | needs to toggle origin /health |
-| WAF-137 | Load balancing algorithms | [ ] NT | needs 2nd origin instance |
-| WAF-138 | Failover and backup servers (KB 1027) | [ ] NT | needs 2nd origin instance |
-| WAF-139 | Soft down (KB 1026) | [ ] NT | needs 2nd origin instance |
-| WAF-140 | Session persistence | [ ] NT | needs 2nd origin instance |
-| WAF-141 | Caching | [ ] NT | needs origin hit counts |
-| WAF-142 | Compression | [ ] NT | needs origin hit counts |
-| WAF-143 | Upstream connection handling | [ ] NT | needs origin control |
-| WAF-144 | High availability and config sync | [ ] NT | needs 2nd WAF node |
-| WAF-193 | Caching and compression benefit | [ ] NT | needs origin telemetry |
-| WAF-196 | Availability: origin failure and recovery | [ ] NT | needs origin stop/start |
+| WAF-136 | Health monitors: all types | [x] PP | Monitor config UI/API not completable (DEFAULT group no edit path; API writes rejected). Failover shows practical down-detection |
+| WAF-137 | Load balancing algorithms | [x] PP | Round Robin runtime-verified (8/8 A,B alternation); LEAST_CONNECTIONS/IP_HASH/PERSISTENT_HASH switches blocked on group-write |
+| WAF-138 | Failover and backup servers (KB 1027) | [x] P | A stopped ? all requests served by B (200s, no error window); A restart ? mixing resumes |
+| WAF-139 | Soft down (KB 1026) | [x] PP | DRAIN/SOFT_DOWN + group-write blocked; behavior not exerciseable |
+| WAF-140 | Session persistence | [x] PP | sessionCookie/sessionDuration fields exist; enabling blocked on group-write |
+| WAF-141 | Caching | [x] PP | Caching enabled by default but empty MIME/URI filters ? no cache hits observed (8/8 origin hits on same URL) |
+| WAF-142 | Compression | [x] P | gzip + Vary on 300KB (2439B delivery); <1KB excluded |
+| WAF-143 | Upstream connection handling | [x] PP | timeout/retry fields present; tuning writes blocked; no timeout event reproduced |
+| WAF-144 | High availability and config sync | [x] NA | Single node (STANDALONE) — no second WAF node |
+| WAF-193 | Caching and compression benefit | [x] PP | ~99% bandwidth reduction via compression proven; caching benefit pending filters |
+| WAF-196 | Availability: origin failure and recovery | [x] P | zero client-visible errors during A-down; recovery in seconds |
